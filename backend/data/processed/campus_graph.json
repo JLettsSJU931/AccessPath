@@ -1,0 +1,2794 @@
+{
+  "nodes": [
+    {
+      "id": "merion_f0_hall_main",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Basement Main Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 420.0
+    },
+    {
+      "id": "merion_f0_elev",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion Elevator (Basement)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 280.0
+    },
+    {
+      "id": "merion_f0_stairs_e",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion East Stairs (Basement)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 965.0,
+      "canvas_y": 330.0
+    },
+    {
+      "id": "merion_f1_entrance",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Main Accessible Entrance",
+      "type": "entrance",
+      "accessible": true,
+      "canvas_x": 420.0,
+      "canvas_y": 450.0
+    },
+    {
+      "id": "merion_f1_hall_nw",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Floor 1 NW Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 250.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_hall_ne",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Floor 1 NE Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_hall_mid_e",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Floor 1 Elevator Lobby",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 340.0
+    },
+    {
+      "id": "merion_f1_hall_se",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Floor 1 SE Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 850.0,
+      "canvas_y": 650.0
+    },
+    {
+      "id": "merion_f1_hall_s",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Floor 1 South Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 620.0,
+      "canvas_y": 730.0
+    },
+    {
+      "id": "merion_f1_elev",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Elevator (Floor 1)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 785.0,
+      "canvas_y": 325.0
+    },
+    {
+      "id": "merion_f1_stairs_nw",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion NW Stairs (Floor 1)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 165.0,
+      "canvas_y": 215.0
+    },
+    {
+      "id": "merion_f1_stairs_se",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion SE Stairs (Floor 1)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 775.0,
+      "canvas_y": 815.0
+    },
+    {
+      "id": "merion_f2_hall_nw",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Floor 2 NW Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 250.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_hall_ne",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Floor 2 NE Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_hall_mid_e",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Floor 2 Elevator Lobby",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 340.0
+    },
+    {
+      "id": "merion_f2_hall_se",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Floor 2 SE Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 850.0,
+      "canvas_y": 650.0
+    },
+    {
+      "id": "merion_f2_hall_s",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Floor 2 South Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 620.0,
+      "canvas_y": 730.0
+    },
+    {
+      "id": "merion_f2_elev",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Elevator (Floor 2)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 785.0,
+      "canvas_y": 325.0
+    },
+    {
+      "id": "merion_f2_stairs_nw",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion NW Stairs (Floor 2)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 180.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_stairs_se",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion SE Stairs (Floor 2)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 780.0,
+      "canvas_y": 815.0
+    },
+    {
+      "id": "merion_f3_hall_nw",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Floor 3 NW Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 230.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_hall_n",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Floor 3 North Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 550.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_hall_mid_e",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Floor 3 Elevator Lobby",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 340.0
+    },
+    {
+      "id": "merion_f3_hall_se",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Floor 3 SE Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 815.0,
+      "canvas_y": 650.0
+    },
+    {
+      "id": "merion_f3_elev",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Elevator (Floor 3)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 785.0,
+      "canvas_y": 325.0
+    },
+    {
+      "id": "merion_f3_stairs_nw",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion NW Stairs (Floor 3)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 175.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "mandeville_f1_hall_w",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 220.0,
+      "canvas_y": 615.0
+    },
+    {
+      "id": "mandeville_f1_entrance",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Central Lobby Entrance",
+      "type": "entrance",
+      "accessible": true,
+      "canvas_x": 510.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_elev",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Central Elevators (Floor 1)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 595.0,
+      "canvas_y": 510.0
+    },
+    {
+      "id": "mandeville_f1_hall_e",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 720.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_ramp",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Auditorium Accessible Ramp",
+      "type": "ramp",
+      "accessible": true,
+      "canvas_x": 860.0,
+      "canvas_y": 240.0
+    },
+    {
+      "id": "mandeville_f1_lift",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Auditorium Stage Platform Lift",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 945.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "mandeville_f2_hall_w",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 220.0,
+      "canvas_y": 615.0
+    },
+    {
+      "id": "mandeville_f2_lobby",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Central Bridge",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 510.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f2_elev",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Central Elevators (Floor 2)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 595.0,
+      "canvas_y": 510.0
+    },
+    {
+      "id": "mandeville_f2_hall_e",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 510.0
+    },
+    {
+      "id": "mandeville_f3_hall_w",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 220.0,
+      "canvas_y": 615.0
+    },
+    {
+      "id": "mandeville_f3_lobby",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Central Bridge",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 510.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f3_elev",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Central Elevators (Floor 3)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 595.0,
+      "canvas_y": 510.0
+    },
+    {
+      "id": "mandeville_f3_hall_e",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 510.0
+    },
+    {
+      "id": "merion_f1_110B",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 110B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 508.19,
+      "canvas_y": 651.13
+    },
+    {
+      "id": "merion_f1_112",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 112",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 482.05,
+      "canvas_y": 674.26
+    },
+    {
+      "id": "merion_f1_113",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 113",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 480.79,
+      "canvas_y": 712.5
+    },
+    {
+      "id": "merion_f1_115",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 115",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 480.79,
+      "canvas_y": 793.7
+    },
+    {
+      "id": "merion_f1_117",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 117",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 547.24,
+      "canvas_y": 819.19
+    },
+    {
+      "id": "merion_f1_122",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 122",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 614.32,
+      "canvas_y": 885.28
+    },
+    {
+      "id": "merion_f1_123",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 123",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 646.12,
+      "canvas_y": 885.28
+    },
+    {
+      "id": "merion_f1_125",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 125",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 702.12,
+      "canvas_y": 888.59
+    },
+    {
+      "id": "merion_f1_126",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 126",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 715.01,
+      "canvas_y": 833.27
+    },
+    {
+      "id": "merion_f1_132",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 132",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 676.04,
+      "canvas_y": 551.87
+    },
+    {
+      "id": "merion_f1_133",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 133",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 708.48,
+      "canvas_y": 557.66
+    },
+    {
+      "id": "merion_f1_134",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 134",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 708.79,
+      "canvas_y": 601.09
+    },
+    {
+      "id": "merion_f1_135",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 135",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 712.26,
+      "canvas_y": 645.94
+    },
+    {
+      "id": "merion_f1_140",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 140",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 562.04,
+      "canvas_y": 696.45
+    },
+    {
+      "id": "merion_f1_144E",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 144E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 620.85,
+      "canvas_y": 631.43
+    },
+    {
+      "id": "merion_f1_146",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 146",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 581.25,
+      "canvas_y": 515.99
+    },
+    {
+      "id": "merion_f1_148H",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 148H",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 571.8,
+      "canvas_y": 328.1
+    },
+    {
+      "id": "merion_f1_150",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 150",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 667.85,
+      "canvas_y": 397.02
+    },
+    {
+      "id": "merion_f1_160",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 160",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 580.94,
+      "canvas_y": 188.83
+    },
+    {
+      "id": "merion_f1_161A",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 161A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 517.64,
+      "canvas_y": 188.83
+    },
+    {
+      "id": "merion_f1_161B",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 161B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 454.97,
+      "canvas_y": 188.36
+    },
+    {
+      "id": "merion_f1_162",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 162",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 505.04,
+      "canvas_y": 302.13
+    },
+    {
+      "id": "merion_f1_172",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 172",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 412.14,
+      "canvas_y": 171.84
+    },
+    {
+      "id": "merion_f1_173",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 173",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 373.3,
+      "canvas_y": 157.96
+    },
+    {
+      "id": "merion_f1_174",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 174",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 300.59,
+      "canvas_y": 145.0
+    },
+    {
+      "id": "merion_f1_175",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 175",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 211.72,
+      "canvas_y": 180.11
+    },
+    {
+      "id": "merion_f1_180B",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 180B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 269.95,
+      "canvas_y": 375.67
+    },
+    {
+      "id": "merion_f1_184",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 184",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 286.48,
+      "canvas_y": 450.84
+    },
+    {
+      "id": "merion_f1_185",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 185",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 253.51,
+      "canvas_y": 452.14
+    },
+    {
+      "id": "merion_f1_186",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion 186",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 240.7,
+      "canvas_y": 403.67
+    },
+    {
+      "id": "merion_f2_206",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 206",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 427.57,
+      "canvas_y": 153.43
+    },
+    {
+      "id": "merion_f2_210",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 210",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 565.19,
+      "canvas_y": 776.23
+    },
+    {
+      "id": "merion_f2_212",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 212",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 594.48,
+      "canvas_y": 825.8
+    },
+    {
+      "id": "merion_f2_213",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 213",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 557.63,
+      "canvas_y": 828.16
+    },
+    {
+      "id": "merion_f2_214",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 214",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 527.08,
+      "canvas_y": 826.74
+    },
+    {
+      "id": "merion_f2_215",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 215",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 497.17,
+      "canvas_y": 828.16
+    },
+    {
+      "id": "merion_f2_216",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 216",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 497.48,
+      "canvas_y": 763.01
+    },
+    {
+      "id": "merion_f2_218",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 218",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 499.69,
+      "canvas_y": 680.4
+    },
+    {
+      "id": "merion_f2_219",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 219",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 500.94,
+      "canvas_y": 638.85
+    },
+    {
+      "id": "merion_f2_221",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 221",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 630.87,
+      "canvas_y": 849.15
+    },
+    {
+      "id": "merion_f2_222",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 222",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 636.05,
+      "canvas_y": 897.56
+    },
+    {
+      "id": "merion_f2_223",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 223",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 665.65,
+      "canvas_y": 897.56
+    },
+    {
+      "id": "merion_f2_224",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 224",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 695.57,
+      "canvas_y": 897.56
+    },
+    {
+      "id": "merion_f2_228",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 228",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 731.72,
+      "canvas_y": 775.18
+    },
+    {
+      "id": "merion_f2_229",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 229",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 732.0,
+      "canvas_y": 733.81
+    },
+    {
+      "id": "merion_f2_230",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 230",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 693.33,
+      "canvas_y": 713.7
+    },
+    {
+      "id": "merion_f2_231",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 231",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 732.0,
+      "canvas_y": 690.35
+    },
+    {
+      "id": "merion_f2_244E",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 244E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 643.92,
+      "canvas_y": 644.99
+    },
+    {
+      "id": "merion_f2_250",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 250",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 678.56,
+      "canvas_y": 445.26
+    },
+    {
+      "id": "merion_f2_254",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 254",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 711.94,
+      "canvas_y": 433.03
+    },
+    {
+      "id": "merion_f2_255",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 255",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 711.94,
+      "canvas_y": 479.29
+    },
+    {
+      "id": "merion_f2_260",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 260",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 494.96,
+      "canvas_y": 186.95
+    },
+    {
+      "id": "merion_f2_261",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 261",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 555.74,
+      "canvas_y": 151.54
+    },
+    {
+      "id": "merion_f2_263",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 263",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 504.09,
+      "canvas_y": 151.07
+    },
+    {
+      "id": "merion_f2_264",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 264",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 482.36,
+      "canvas_y": 150.12
+    },
+    {
+      "id": "merion_f2_265",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 265",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 454.97,
+      "canvas_y": 152.48
+    },
+    {
+      "id": "merion_f2_270",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 270",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 563.61,
+      "canvas_y": 300.72
+    },
+    {
+      "id": "merion_f2_274",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 274",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 319.82,
+      "canvas_y": 164.64
+    },
+    {
+      "id": "merion_f2_275",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 275",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 229.83,
+      "canvas_y": 176.76
+    },
+    {
+      "id": "merion_f2_276",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 276",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 231.23,
+      "canvas_y": 241.12
+    },
+    {
+      "id": "merion_f2_280",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 280",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 329.29,
+      "canvas_y": 414.53
+    },
+    {
+      "id": "merion_f2_280S",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 280S",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 287.22,
+      "canvas_y": 404.09
+    },
+    {
+      "id": "merion_f2_281",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 281",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 372.47,
+      "canvas_y": 456.34
+    },
+    {
+      "id": "merion_f2_282",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 282",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 337.65,
+      "canvas_y": 457.99
+    },
+    {
+      "id": "merion_f2_283",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 283",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 307.56,
+      "canvas_y": 458.85
+    },
+    {
+      "id": "merion_f2_284",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 284",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 271.9,
+      "canvas_y": 460.1
+    },
+    {
+      "id": "merion_f2_285",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 285",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 263.54,
+      "canvas_y": 418.3
+    },
+    {
+      "id": "merion_f2_292L",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion 292L",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 376.09,
+      "canvas_y": 279.98
+    },
+    {
+      "id": "merion_f3_312",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 312",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 584.4,
+      "canvas_y": 798.89
+    },
+    {
+      "id": "merion_f3_313",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 313",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 637.31,
+      "canvas_y": 878.67
+    },
+    {
+      "id": "merion_f3_314",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 314",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 720.58,
+      "canvas_y": 880.07
+    },
+    {
+      "id": "merion_f3_316A",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 316A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 720.3,
+      "canvas_y": 591.34
+    },
+    {
+      "id": "merion_f3_320",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 320",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 620.57,
+      "canvas_y": 529.87
+    },
+    {
+      "id": "merion_f3_330",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 330",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 620.29,
+      "canvas_y": 462.17
+    },
+    {
+      "id": "merion_f3_332",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 332",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 587.55,
+      "canvas_y": 442.47
+    },
+    {
+      "id": "merion_f3_341F",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 341F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 586.92,
+      "canvas_y": 645.46
+    },
+    {
+      "id": "merion_f3_344E",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 344E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 647.7,
+      "canvas_y": 640.74
+    },
+    {
+      "id": "merion_f3_350",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 350",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 691.79,
+      "canvas_y": 511.39
+    },
+    {
+      "id": "merion_f3_362",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 362",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 565.19,
+      "canvas_y": 150.12
+    },
+    {
+      "id": "merion_f3_370",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 370",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 484.57,
+      "canvas_y": 288.44
+    },
+    {
+      "id": "merion_f3_370C",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 370C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 529.6,
+      "canvas_y": 272.39
+    },
+    {
+      "id": "merion_f3_372",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 372",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 533.7,
+      "canvas_y": 325.27
+    },
+    {
+      "id": "merion_f3_375",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 375",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 458.12,
+      "canvas_y": 325.74
+    },
+    {
+      "id": "merion_f3_376",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 376",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 430.09,
+      "canvas_y": 326.21
+    },
+    {
+      "id": "merion_f3_380",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 380",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 362.16,
+      "canvas_y": 437.1
+    },
+    {
+      "id": "merion_f3_381",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 381",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 292.79,
+      "canvas_y": 437.94
+    },
+    {
+      "id": "merion_f3_383",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 383",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 234.85,
+      "canvas_y": 173.42
+    },
+    {
+      "id": "merion_f3_384",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 384",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 323.72,
+      "canvas_y": 138.32
+    },
+    {
+      "id": "merion_f3_392E",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion 392E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 380.96,
+      "canvas_y": 279.47
+    },
+    {
+      "id": "mandeville_f1_107",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville 107",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 233.18,
+      "canvas_y": 482.9
+    },
+    {
+      "id": "mandeville_f1_111",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville 111",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 344.05,
+      "canvas_y": 483.33
+    },
+    {
+      "id": "mandeville_f1_120",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville 120",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 69.92,
+      "canvas_y": 661.71
+    },
+    {
+      "id": "mandeville_f1_148",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville 148",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 427.25,
+      "canvas_y": 669.2
+    },
+    {
+      "id": "mandeville_f1_155",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville 155",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 330.96,
+      "canvas_y": 679.79
+    },
+    {
+      "id": "mandeville_f1_168",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville 168",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 118.4,
+      "canvas_y": 661.71
+    },
+    {
+      "id": "mandeville_f2_210",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 210",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 386.63,
+      "canvas_y": 515.48
+    },
+    {
+      "id": "mandeville_f2_216",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 216",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 448.35,
+      "canvas_y": 550.68
+    },
+    {
+      "id": "mandeville_f2_220",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 220",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 629.2,
+      "canvas_y": 392.95
+    },
+    {
+      "id": "mandeville_f2_222",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 222",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 658.45,
+      "canvas_y": 351.2
+    },
+    {
+      "id": "mandeville_f2_224",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 224",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 691.47,
+      "canvas_y": 351.71
+    },
+    {
+      "id": "mandeville_f2_225",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 225",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 706.59,
+      "canvas_y": 350.74
+    },
+    {
+      "id": "mandeville_f2_254",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 254",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 867.11,
+      "canvas_y": 496.67
+    },
+    {
+      "id": "mandeville_f2_262",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 262",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 229.0,
+      "canvas_y": 638.47
+    },
+    {
+      "id": "mandeville_f2_274",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 274",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 689.9,
+      "canvas_y": 528.62
+    },
+    {
+      "id": "mandeville_f2_282",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 282",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 441.11,
+      "canvas_y": 679.91
+    },
+    {
+      "id": "mandeville_f2_285",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville 285",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 827.28,
+      "canvas_y": 388.21
+    },
+    {
+      "id": "mandeville_f3_317",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 317",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 323.44,
+      "canvas_y": 661.71
+    },
+    {
+      "id": "mandeville_f3_325",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 325",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 708.79,
+      "canvas_y": 381.39
+    },
+    {
+      "id": "mandeville_f3_372",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 372",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 418.12,
+      "canvas_y": 653.15
+    },
+    {
+      "id": "mandeville_f3_375",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 375",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 368.57,
+      "canvas_y": 658.27
+    },
+    {
+      "id": "mandeville_f3_376",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 376",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 346.56,
+      "canvas_y": 661.28
+    },
+    {
+      "id": "mandeville_f3_379",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 379",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 306.44,
+      "canvas_y": 663.01
+    },
+    {
+      "id": "mandeville_f3_381",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 381",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 281.93,
+      "canvas_y": 661.71
+    },
+    {
+      "id": "mandeville_f3_383",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville 383",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 257.13,
+      "canvas_y": 663.44
+    }
+  ],
+  "edges": [
+    {
+      "source": "merion_f0_hall_main",
+      "target": "merion_f0_elev",
+      "distance": 140.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_hall_main",
+      "target": "merion_f0_stairs_e",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_entrance",
+      "target": "merion_f1_hall_nw",
+      "distance": 286.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_entrance",
+      "target": "merion_f1_hall_s",
+      "distance": 344.09,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_nw",
+      "target": "merion_f1_hall_ne",
+      "distance": 530.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_ne",
+      "target": "merion_f1_hall_mid_e",
+      "distance": 120.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_mid_e",
+      "target": "merion_f1_elev",
+      "distance": 15.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_mid_e",
+      "target": "merion_f1_hall_se",
+      "distance": 317.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_se",
+      "target": "merion_f1_hall_s",
+      "distance": 243.52,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_nw",
+      "target": "merion_f1_stairs_nw",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_hall_s",
+      "target": "merion_f1_stairs_se",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_nw",
+      "target": "merion_f2_hall_ne",
+      "distance": 530.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_ne",
+      "target": "merion_f2_hall_mid_e",
+      "distance": 120.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_mid_e",
+      "target": "merion_f2_elev",
+      "distance": 15.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_mid_e",
+      "target": "merion_f2_hall_se",
+      "distance": 317.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_se",
+      "target": "merion_f2_hall_s",
+      "distance": 243.52,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_nw",
+      "target": "merion_f2_stairs_nw",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_hall_s",
+      "target": "merion_f2_stairs_se",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_hall_nw",
+      "target": "merion_f3_hall_n",
+      "distance": 320.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_hall_n",
+      "target": "merion_f3_hall_mid_e",
+      "distance": 259.42,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_hall_mid_e",
+      "target": "merion_f3_elev",
+      "distance": 15.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_hall_mid_e",
+      "target": "merion_f3_hall_se",
+      "distance": 311.97,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_hall_nw",
+      "target": "merion_f3_stairs_nw",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_elev",
+      "target": "merion_f1_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_elev",
+      "target": "merion_f2_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_elev",
+      "target": "merion_f3_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_stairs_nw",
+      "target": "merion_f2_stairs_nw",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_stairs_nw",
+      "target": "merion_f3_stairs_nw",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_stairs_se",
+      "target": "merion_f2_stairs_se",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_hall_w",
+      "target": "mandeville_f1_entrance",
+      "distance": 299.54,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_entrance",
+      "target": "mandeville_f1_elev",
+      "distance": 90.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_elev",
+      "target": "mandeville_f1_hall_e",
+      "distance": 128.55,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_hall_e",
+      "target": "mandeville_f1_ramp",
+      "distance": 331.06,
+      "edge_type": "ramp",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_ramp",
+      "target": "mandeville_f1_lift",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_hall_w",
+      "target": "mandeville_f2_lobby",
+      "distance": 299.54,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_lobby",
+      "target": "mandeville_f2_elev",
+      "distance": 90.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_elev",
+      "target": "mandeville_f2_hall_e",
+      "distance": 185.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_hall_w",
+      "target": "mandeville_f3_lobby",
+      "distance": 299.54,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_lobby",
+      "target": "mandeville_f3_elev",
+      "distance": 90.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_elev",
+      "target": "mandeville_f3_hall_e",
+      "distance": 185.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_elev",
+      "target": "mandeville_f2_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_elev",
+      "target": "mandeville_f3_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_110B",
+      "target": "merion_f1_hall_s",
+      "distance": 136.83,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_112",
+      "target": "merion_f1_hall_s",
+      "distance": 148.79,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_113",
+      "target": "merion_f1_hall_s",
+      "distance": 140.31,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_115",
+      "target": "merion_f1_hall_s",
+      "distance": 153.09,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_117",
+      "target": "merion_f1_hall_s",
+      "distance": 115.1,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_122",
+      "target": "merion_f1_hall_s",
+      "distance": 155.38,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_123",
+      "target": "merion_f1_hall_s",
+      "distance": 157.46,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_125",
+      "target": "merion_f1_hall_s",
+      "distance": 178.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_126",
+      "target": "merion_f1_hall_s",
+      "distance": 140.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_132",
+      "target": "merion_f1_hall_s",
+      "distance": 186.74,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_133",
+      "target": "merion_f1_hall_se",
+      "distance": 168.98,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_134",
+      "target": "merion_f1_hall_se",
+      "distance": 149.44,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_135",
+      "target": "merion_f1_hall_s",
+      "distance": 124.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_140",
+      "target": "merion_f1_hall_s",
+      "distance": 66.97,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_144E",
+      "target": "merion_f1_hall_s",
+      "distance": 98.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_146",
+      "target": "merion_f1_entrance",
+      "distance": 174.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_148H",
+      "target": "merion_f1_entrance",
+      "distance": 194.69,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_150",
+      "target": "merion_f1_hall_mid_e",
+      "distance": 125.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_160",
+      "target": "merion_f1_hall_ne",
+      "distance": 201.49,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_161A",
+      "target": "merion_f1_hall_ne",
+      "distance": 264.21,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_161B",
+      "target": "merion_f1_hall_nw",
+      "distance": 207.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_162",
+      "target": "merion_f1_entrance",
+      "distance": 170.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_172",
+      "target": "merion_f1_hall_nw",
+      "distance": 169.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_173",
+      "target": "merion_f1_hall_nw",
+      "distance": 138.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_174",
+      "target": "merion_f1_hall_nw",
+      "distance": 90.47,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_175",
+      "target": "merion_f1_hall_nw",
+      "distance": 55.29,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_180B",
+      "target": "merion_f1_hall_nw",
+      "distance": 156.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_184",
+      "target": "merion_f1_entrance",
+      "distance": 133.52,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_185",
+      "target": "merion_f1_entrance",
+      "distance": 166.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_186",
+      "target": "merion_f1_hall_nw",
+      "distance": 183.91,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_206",
+      "target": "merion_f2_hall_nw",
+      "distance": 189.64,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_210",
+      "target": "merion_f2_hall_s",
+      "distance": 71.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_212",
+      "target": "merion_f2_hall_s",
+      "distance": 99.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_213",
+      "target": "merion_f2_hall_s",
+      "distance": 116.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_214",
+      "target": "merion_f2_hall_s",
+      "distance": 134.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_215",
+      "target": "merion_f2_hall_s",
+      "distance": 157.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_216",
+      "target": "merion_f2_hall_s",
+      "distance": 126.89,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_218",
+      "target": "merion_f2_hall_s",
+      "distance": 130.13,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_219",
+      "target": "merion_f2_hall_s",
+      "distance": 149.95,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_221",
+      "target": "merion_f2_hall_s",
+      "distance": 119.64,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_222",
+      "target": "merion_f2_hall_s",
+      "distance": 168.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_223",
+      "target": "merion_f2_hall_s",
+      "distance": 173.67,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_224",
+      "target": "merion_f2_hall_s",
+      "distance": 183.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_228",
+      "target": "merion_f2_hall_s",
+      "distance": 120.51,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_229",
+      "target": "merion_f2_hall_s",
+      "distance": 112.06,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_230",
+      "target": "merion_f2_hall_s",
+      "distance": 75.12,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_231",
+      "target": "merion_f2_hall_s",
+      "distance": 118.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_244E",
+      "target": "merion_f2_hall_s",
+      "distance": 88.31,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_250",
+      "target": "merion_f2_hall_mid_e",
+      "distance": 146.18,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_254",
+      "target": "merion_f2_hall_mid_e",
+      "distance": 115.27,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_255",
+      "target": "merion_f2_hall_mid_e",
+      "distance": 155.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_260",
+      "target": "merion_f2_hall_nw",
+      "distance": 247.18,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_261",
+      "target": "merion_f2_hall_ne",
+      "distance": 234.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_263",
+      "target": "merion_f2_hall_nw",
+      "distance": 263.27,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_264",
+      "target": "merion_f2_hall_nw",
+      "distance": 242.64,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_265",
+      "target": "merion_f2_hall_nw",
+      "distance": 215.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_270",
+      "target": "merion_f2_hall_mid_e",
+      "distance": 219.93,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_274",
+      "target": "merion_f2_hall_nw",
+      "distance": 89.1,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_275",
+      "target": "merion_f2_hall_nw",
+      "distance": 47.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_276",
+      "target": "merion_f2_hall_nw",
+      "distance": 28.26,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_280",
+      "target": "merion_f2_hall_nw",
+      "distance": 210.07,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_280S",
+      "target": "merion_f2_hall_nw",
+      "distance": 187.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_281",
+      "target": "merion_f2_hall_nw",
+      "distance": 266.19,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_282",
+      "target": "merion_f2_hall_nw",
+      "distance": 253.62,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_283",
+      "target": "merion_f2_hall_nw",
+      "distance": 245.69,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_284",
+      "target": "merion_f2_hall_nw",
+      "distance": 241.1,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_285",
+      "target": "merion_f2_hall_nw",
+      "distance": 198.76,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_292L",
+      "target": "merion_f2_hall_nw",
+      "distance": 139.63,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_312",
+      "target": "merion_f3_hall_se",
+      "distance": 274.49,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_313",
+      "target": "merion_f3_hall_se",
+      "distance": 289.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_314",
+      "target": "merion_f3_hall_se",
+      "distance": 248.69,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_316A",
+      "target": "merion_f3_hall_se",
+      "distance": 111.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_320",
+      "target": "merion_f3_hall_se",
+      "distance": 228.55,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_330",
+      "target": "merion_f3_hall_mid_e",
+      "distance": 201.08,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_332",
+      "target": "merion_f3_hall_mid_e",
+      "distance": 218.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_341F",
+      "target": "merion_f3_hall_se",
+      "distance": 228.13,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_344E",
+      "target": "merion_f3_hall_se",
+      "distance": 167.56,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_350",
+      "target": "merion_f3_hall_se",
+      "distance": 185.45,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_362",
+      "target": "merion_f3_hall_n",
+      "distance": 71.51,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_370",
+      "target": "merion_f3_hall_n",
+      "distance": 94.68,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_370C",
+      "target": "merion_f3_hall_n",
+      "distance": 56.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_372",
+      "target": "merion_f3_hall_n",
+      "distance": 106.52,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_375",
+      "target": "merion_f3_hall_n",
+      "distance": 140.08,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_376",
+      "target": "merion_f3_hall_n",
+      "distance": 160.18,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_380",
+      "target": "merion_f3_hall_nw",
+      "distance": 254.16,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_381",
+      "target": "merion_f3_hall_nw",
+      "distance": 226.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_383",
+      "target": "merion_f3_hall_nw",
+      "distance": 46.83,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_384",
+      "target": "merion_f3_hall_nw",
+      "distance": 124.32,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_392E",
+      "target": "merion_f3_hall_nw",
+      "distance": 162.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_107",
+      "target": "mandeville_f1_hall_w",
+      "distance": 132.76,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_111",
+      "target": "mandeville_f1_entrance",
+      "distance": 175.36,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_120",
+      "target": "mandeville_f1_hall_w",
+      "distance": 157.18,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_148",
+      "target": "mandeville_f1_entrance",
+      "distance": 153.43,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_155",
+      "target": "mandeville_f1_hall_w",
+      "distance": 128.49,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_168",
+      "target": "mandeville_f1_hall_w",
+      "distance": 111.82,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_210",
+      "target": "mandeville_f2_lobby",
+      "distance": 125.78,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_216",
+      "target": "mandeville_f2_lobby",
+      "distance": 62.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_220",
+      "target": "mandeville_f2_lobby",
+      "distance": 189.29,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_222",
+      "target": "mandeville_f2_hall_e",
+      "distance": 199.98,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_224",
+      "target": "mandeville_f2_hall_e",
+      "distance": 181.37,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_225",
+      "target": "mandeville_f2_hall_e",
+      "distance": 175.36,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_254",
+      "target": "mandeville_f2_hall_e",
+      "distance": 88.12,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_262",
+      "target": "mandeville_f2_hall_w",
+      "distance": 25.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_274",
+      "target": "mandeville_f2_hall_e",
+      "distance": 92.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_282",
+      "target": "mandeville_f2_lobby",
+      "distance": 155.95,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_285",
+      "target": "mandeville_f2_hall_e",
+      "distance": 130.65,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_317",
+      "target": "mandeville_f3_hall_w",
+      "distance": 113.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_325",
+      "target": "mandeville_f3_hall_e",
+      "distance": 147.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_372",
+      "target": "mandeville_f3_lobby",
+      "distance": 145.76,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_375",
+      "target": "mandeville_f3_hall_w",
+      "distance": 154.74,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_376",
+      "target": "mandeville_f3_hall_w",
+      "distance": 134.76,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_379",
+      "target": "mandeville_f3_hall_w",
+      "distance": 98.88,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_381",
+      "target": "mandeville_f3_hall_w",
+      "distance": 77.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_383",
+      "target": "mandeville_f3_hall_w",
+      "distance": 61.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "bellarmine_f0_G10",
+    "building": "Bellarmine",
+    "floor": 0,
+    "label": "Bellarmine G10",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 622.52,
+    "canvas_y": 544.91
+  },
+  {
+    "id": "bellarmine_f0_G14",
+    "building": "Bellarmine",
+    "floor": 0,
+    "label": "Bellarmine G14",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 667.0,
+    "canvas_y": 623.49
+  },
+  {
+    "id": "bellarmine_f0_G30",
+    "building": "Bellarmine",
+    "floor": 0,
+    "label": "Bellarmine G30",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 626.35,
+    "canvas_y": 839.12
+  },
+  {
+    "id": "bellarmine_f0_G50",
+    "building": "Bellarmine",
+    "floor": 0,
+    "label": "Bellarmine G50",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 401.34,
+    "canvas_y": 750.94
+  },
+  {
+    "id": "bellarmine_f0_G61",
+    "building": "Bellarmine",
+    "floor": 0,
+    "label": "Bellarmine G61",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 389.09,
+    "canvas_y": 468.88
+  },
+  {
+    "id": "bellarmine_f1_101C",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 101C",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 674.75,
+    "canvas_y": 173.84
+  },
+  {
+    "id": "bellarmine_f1_102C",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 102C",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 674.1,
+    "canvas_y": 270.78
+  },
+  {
+    "id": "bellarmine_f1_105A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 105A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 643.13,
+    "canvas_y": 389.04
+  },
+  {
+    "id": "bellarmine_f1_105B",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 105B",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 643.13,
+    "canvas_y": 420.39
+  },
+  {
+    "id": "bellarmine_f1_106A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 106A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 641.84,
+    "canvas_y": 459.27
+  },
+  {
+    "id": "bellarmine_f1_107A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 107A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 641.19,
+    "canvas_y": 505.23
+  },
+  {
+    "id": "bellarmine_f1_108A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 108A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 639.93,
+    "canvas_y": 547.42
+  },
+  {
+    "id": "bellarmine_f1_109A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 109A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 639.9,
+    "canvas_y": 591.73
+  },
+  {
+    "id": "bellarmine_f1_110A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 110A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 640.54,
+    "canvas_y": 635.19
+  },
+  {
+    "id": "bellarmine_f1_111A",
+    "building": "Bellarmine",
+    "floor": 1,
+    "label": "Bellarmine 111A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 639.9,
+    "canvas_y": 679.91
+  }
+]

@@ -53,9 +53,51 @@ INFRASTRUCTURE_NODES = [
     {"id": "mandeville_f3_lobby", "building": "Mandeville", "floor": 3, "label": "Mandeville Floor 3 Central Bridge", "type": "hallway", "accessible": True, "canvas_x": 510.0, "canvas_y": 540.0},
     {"id": "mandeville_f3_elev", "building": "Mandeville", "floor": 3, "label": "Mandeville Central Elevators (Floor 3)", "type": "elevator", "accessible": True, "canvas_x": 595.0, "canvas_y": 510.0},
     {"id": "mandeville_f3_hall_e", "building": "Mandeville", "floor": 3, "label": "Mandeville Floor 3 East Corridor", "type": "hallway", "accessible": True, "canvas_x": 780.0, "canvas_y": 510.0},
+
+    # --- BARBELIN HALL (Floors 0=Ground, 1=1st, 2=2nd, 3=Mezzanine, 4=3rd) ---
+    {"id": "barbelin_f0_hall_w", "building": "Barbelin", "floor": 0, "label": "Barbelin Ground West Corridor", "type": "hallway", "accessible": True, "canvas_x": 350.0, "canvas_y": 320.0},
+    {"id": "barbelin_f0_hall_c", "building": "Barbelin", "floor": 0, "label": "Barbelin Ground Central Corridor", "type": "hallway", "accessible": True, "canvas_x": 500.0, "canvas_y": 320.0},
+    {"id": "barbelin_f0_hall_e", "building": "Barbelin", "floor": 0, "label": "Barbelin Ground East Corridor", "type": "hallway", "accessible": True, "canvas_x": 680.0, "canvas_y": 320.0},
+    {"id": "barbelin_f0_elev", "building": "Barbelin", "floor": 0, "label": "Barbelin Elevator (Ground)", "type": "elevator", "accessible": True, "canvas_x": 500.0, "canvas_y": 290.0},
+    {"id": "barbelin_f0_stairs", "building": "Barbelin", "floor": 0, "label": "Barbelin Main Stairs (Ground)", "type": "stairs", "accessible": False, "canvas_x": 450.0, "canvas_y": 290.0},
+
+    {"id": "barbelin_f1_entrance", "building": "Barbelin", "floor": 1, "label": "Barbelin Main Accessible Entrance", "type": "entrance", "accessible": True, "canvas_x": 500.0, "canvas_y": 420.0},
+    {"id": "barbelin_f1_hall_w", "building": "Barbelin", "floor": 1, "label": "Barbelin Floor 1 West Corridor", "type": "hallway", "accessible": True, "canvas_x": 320.0, "canvas_y": 350.0},
+    {"id": "barbelin_f1_hall_c", "building": "Barbelin", "floor": 1, "label": "Barbelin Floor 1 Central Lobby", "type": "hallway", "accessible": True, "canvas_x": 500.0, "canvas_y": 350.0},
+    {"id": "barbelin_f1_hall_e", "building": "Barbelin", "floor": 1, "label": "Barbelin Floor 1 East Corridor", "type": "hallway", "accessible": True, "canvas_x": 680.0, "canvas_y": 350.0},
+    {"id": "barbelin_f1_elev", "building": "Barbelin", "floor": 1, "label": "Barbelin Elevator (Floor 1)", "type": "elevator", "accessible": True, "canvas_x": 500.0, "canvas_y": 290.0},
+    {"id": "barbelin_f1_stairs", "building": "Barbelin", "floor": 1, "label": "Barbelin Main Stairs (Floor 1)", "type": "stairs", "accessible": False, "canvas_x": 450.0, "canvas_y": 290.0},
+
+    {"id": "barbelin_f2_hall_w", "building": "Barbelin", "floor": 2, "label": "Barbelin Floor 2 West Corridor", "type": "hallway", "accessible": True, "canvas_x": 320.0, "canvas_y": 350.0},
+    {"id": "barbelin_f2_hall_c", "building": "Barbelin", "floor": 2, "label": "Barbelin Floor 2 Central Corridor", "type": "hallway", "accessible": True, "canvas_x": 500.0, "canvas_y": 350.0},
+    {"id": "barbelin_f2_hall_e", "building": "Barbelin", "floor": 2, "label": "Barbelin Floor 2 East Corridor", "type": "hallway", "accessible": True, "canvas_x": 680.0, "canvas_y": 350.0},
+    {"id": "barbelin_f2_elev", "building": "Barbelin", "floor": 2, "label": "Barbelin Elevator (Floor 2)", "type": "elevator", "accessible": True, "canvas_x": 500.0, "canvas_y": 290.0},
+    {"id": "barbelin_f2_stairs", "building": "Barbelin", "floor": 2, "label": "Barbelin Main Stairs (Floor 2)", "type": "stairs", "accessible": False, "canvas_x": 450.0, "canvas_y": 290.0},
+
+    {"id": "barbelin_f3_hall_c", "building": "Barbelin", "floor": 3, "label": "Barbelin Mezzanine Corridor", "type": "hallway", "accessible": True, "canvas_x": 500.0, "canvas_y": 350.0},
+    {"id": "barbelin_f3_elev", "building": "Barbelin", "floor": 3, "label": "Barbelin Elevator (Mezzanine)", "type": "elevator", "accessible": True, "canvas_x": 500.0, "canvas_y": 290.0},
+
+    {"id": "barbelin_f4_hall_w", "building": "Barbelin", "floor": 4, "label": "Barbelin Floor 3 West Corridor", "type": "hallway", "accessible": True, "canvas_x": 350.0, "canvas_y": 350.0},
+    {"id": "barbelin_f4_hall_c", "building": "Barbelin", "floor": 4, "label": "Barbelin Floor 3 Central Corridor", "type": "hallway", "accessible": True, "canvas_x": 500.0, "canvas_y": 350.0},
+    {"id": "barbelin_f4_hall_e", "building": "Barbelin", "floor": 4, "label": "Barbelin Floor 3 East Corridor", "type": "hallway", "accessible": True, "canvas_x": 650.0, "canvas_y": 350.0},
+    {"id": "barbelin_f4_elev", "building": "Barbelin", "floor": 4, "label": "Barbelin Elevator (Floor 3)", "type": "elevator", "accessible": True, "canvas_x": 500.0, "canvas_y": 290.0},
+
+    # --- BELLARMINE HALL (Floors 0=Ground, 1=1st) ---
+    {"id": "bellarmine_f0_entrance", "building": "Bellarmine", "floor": 0, "label": "Bellarmine Ground Accessible Entrance", "type": "entrance", "accessible": True, "canvas_x": 500.0, "canvas_y": 520.0},
+    {"id": "bellarmine_f0_hall_w", "building": "Bellarmine", "floor": 0, "label": "Bellarmine Ground West Corridor", "type": "hallway", "accessible": True, "canvas_x": 350.0, "canvas_y": 540.0},
+    {"id": "bellarmine_f0_hall_e", "building": "Bellarmine", "floor": 0, "label": "Bellarmine Ground East Corridor", "type": "hallway", "accessible": True, "canvas_x": 650.0, "canvas_y": 540.0},
+    {"id": "bellarmine_f0_elev", "building": "Bellarmine", "floor": 0, "label": "Bellarmine Elevator (Ground)", "type": "elevator", "accessible": True, "canvas_x": 520.0, "canvas_y": 480.0},
+    {"id": "bellarmine_f0_stairs", "building": "Bellarmine", "floor": 0, "label": "Bellarmine Stairs (Ground)", "type": "stairs", "accessible": False, "canvas_x": 480.0, "canvas_y": 480.0},
+
+    {"id": "bellarmine_f1_hall_w", "building": "Bellarmine", "floor": 1, "label": "Bellarmine Floor 1 West Corridor", "type": "hallway", "accessible": True, "canvas_x": 350.0, "canvas_y": 540.0},
+    {"id": "bellarmine_f1_hall_c", "building": "Bellarmine", "floor": 1, "label": "Bellarmine Floor 1 Central Corridor", "type": "hallway", "accessible": True, "canvas_x": 500.0, "canvas_y": 520.0},
+    {"id": "bellarmine_f1_hall_e", "building": "Bellarmine", "floor": 1, "label": "Bellarmine Floor 1 East Corridor", "type": "hallway", "accessible": True, "canvas_x": 650.0, "canvas_y": 540.0},
+    {"id": "bellarmine_f1_elev", "building": "Bellarmine", "floor": 1, "label": "Bellarmine Elevator (Floor 1)", "type": "elevator", "accessible": True, "canvas_x": 520.0, "canvas_y": 480.0},
+    {"id": "bellarmine_f1_stairs", "building": "Bellarmine", "floor": 1, "label": "Bellarmine Stairs (Floor 1)", "type": "stairs", "accessible": False, "canvas_x": 480.0, "canvas_y": 480.0},
 ]
 
 MANUAL_EDGES = [
+    # Merion
     ("merion_f0_hall_main", "merion_f0_elev", "hallway", True),
     ("merion_f0_hall_main", "merion_f0_stairs_e", "stairs", False),
     ("merion_f1_entrance", "merion_f1_hall_nw", "hallway", True),
@@ -85,6 +127,8 @@ MANUAL_EDGES = [
     ("merion_f1_stairs_nw", "merion_f2_stairs_nw", "stairs", False),
     ("merion_f2_stairs_nw", "merion_f3_stairs_nw", "stairs", False),
     ("merion_f1_stairs_se", "merion_f2_stairs_se", "stairs", False),
+
+    # Mandeville
     ("mandeville_f1_hall_w", "mandeville_f1_entrance", "hallway", True),
     ("mandeville_f1_entrance", "mandeville_f1_elev", "hallway", True),
     ("mandeville_f1_elev", "mandeville_f1_hall_e", "hallway", True),
@@ -98,6 +142,49 @@ MANUAL_EDGES = [
     ("mandeville_f3_elev", "mandeville_f3_hall_e", "hallway", True),
     ("mandeville_f1_elev", "mandeville_f2_elev", "elevator", True),
     ("mandeville_f2_elev", "mandeville_f3_elev", "elevator", True),
+
+    # Barbelin
+    ("barbelin_f0_hall_w", "barbelin_f0_hall_c", "hallway", True),
+    ("barbelin_f0_hall_c", "barbelin_f0_hall_e", "hallway", True),
+    ("barbelin_f0_hall_c", "barbelin_f0_elev", "hallway", True),
+    ("barbelin_f0_hall_c", "barbelin_f0_stairs", "stairs", False),
+    ("barbelin_f1_entrance", "barbelin_f1_hall_c", "hallway", True),
+    ("barbelin_f1_hall_w", "barbelin_f1_hall_c", "hallway", True),
+    ("barbelin_f1_hall_c", "barbelin_f1_hall_e", "hallway", True),
+    ("barbelin_f1_hall_c", "barbelin_f1_elev", "hallway", True),
+    ("barbelin_f1_hall_c", "barbelin_f1_stairs", "stairs", False),
+    ("barbelin_f2_hall_w", "barbelin_f2_hall_c", "hallway", True),
+    ("barbelin_f2_hall_c", "barbelin_f2_hall_e", "hallway", True),
+    ("barbelin_f2_hall_c", "barbelin_f2_elev", "hallway", True),
+    ("barbelin_f2_hall_c", "barbelin_f2_stairs", "stairs", False),
+    ("barbelin_f3_hall_c", "barbelin_f3_elev", "hallway", True),
+    ("barbelin_f4_hall_w", "barbelin_f4_hall_c", "hallway", True),
+    ("barbelin_f4_hall_c", "barbelin_f4_hall_e", "hallway", True),
+    ("barbelin_f4_hall_c", "barbelin_f4_elev", "hallway", True),
+    ("barbelin_f0_elev", "barbelin_f1_elev", "elevator", True),
+    ("barbelin_f1_elev", "barbelin_f2_elev", "elevator", True),
+    ("barbelin_f2_elev", "barbelin_f3_elev", "elevator", True),
+    ("barbelin_f3_elev", "barbelin_f4_elev", "elevator", True),
+    ("barbelin_f0_stairs", "barbelin_f1_stairs", "stairs", False),
+    ("barbelin_f1_stairs", "barbelin_f2_stairs", "stairs", False),
+
+    # Bellarmine
+    ("bellarmine_f0_entrance", "bellarmine_f0_hall_w", "hallway", True),
+    ("bellarmine_f0_entrance", "bellarmine_f0_hall_e", "hallway", True),
+    ("bellarmine_f0_entrance", "bellarmine_f0_elev", "hallway", True),
+    ("bellarmine_f0_entrance", "bellarmine_f0_stairs", "stairs", False),
+    ("bellarmine_f1_hall_w", "bellarmine_f1_hall_c", "hallway", True),
+    ("bellarmine_f1_hall_c", "bellarmine_f1_hall_e", "hallway", True),
+    ("bellarmine_f1_hall_c", "bellarmine_f1_elev", "hallway", True),
+    ("bellarmine_f1_hall_c", "bellarmine_f1_stairs", "stairs", False),
+    ("bellarmine_f0_elev", "bellarmine_f1_elev", "elevator", True),
+    ("bellarmine_f0_stairs", "bellarmine_f1_stairs", "stairs", False),
+
+    # Outdoor Accessible Campus Pathways between Building Entrances
+    ("barbelin_f1_entrance", "bellarmine_f0_entrance", "outdoor_path", True),
+    ("barbelin_f1_entrance", "merion_f1_entrance", "outdoor_path", True),
+    ("merion_f1_entrance", "mandeville_f1_entrance", "outdoor_path", True),
+    ("bellarmine_f0_entrance", "merion_f1_entrance", "outdoor_path", True),
 ]
 
 def euclidean(n1: dict, n2: dict) -> float:
@@ -105,7 +192,7 @@ def euclidean(n1: dict, n2: dict) -> float:
 
 def build_campus_graph():
     nodes = list(INFRASTRUCTURE_NODES)
-    for bldg_file in ["merion_nodes.json", "mandeville_nodes.json"]:
+    for bldg_file in ["merion_nodes.json", "mandeville_nodes.json", "barbelin_nodes.json", "bellarmine_nodes.json"]:
         path = os.path.join(PROCESSED_DIR, bldg_file)
         if os.path.exists(path):
             with open(path) as f:
@@ -116,7 +203,12 @@ def build_campus_graph():
 
     for src, dst, edge_type, accessible in MANUAL_EDGES:
         if src in node_map and dst in node_map:
-            dist = 35.0 if edge_type in ("elevator", "stairs") else round(euclidean(node_map[src], node_map[dst]), 2)
+            if edge_type in ("elevator", "stairs"):
+                dist = 35.0
+            elif edge_type == "outdoor_path":
+                dist = 180.0
+            else:
+                dist = round(euclidean(node_map[src], node_map[dst]), 2)
             edges.append({
                 "source": src,
                 "target": dst,
@@ -151,7 +243,7 @@ def build_campus_graph():
     with open(out_path, "w") as f:
         json.dump(graph, f, indent=2)
 
-    print(f"Built campus_graph.json with {len(nodes)} nodes and {len(edges)} bidirectional edges!")
+    print(f"Built campus_graph.json with {len(nodes)} nodes and {len(edges)} bidirectional edges across all 4 buildings!")
 
 if __name__ == "__main__":
     build_campus_graph()

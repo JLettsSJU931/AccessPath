@@ -1,7 +1,7 @@
 import os
 import re
 import json
-import pymupdf  # replaces deprecated fitz import
+import pymupdf
 import Quartz
 import Vision
 from Foundation import NSURL
@@ -33,19 +33,55 @@ def ocr_tile_vision(image_path: str) -> list[tuple[str, float, float]]:
         detections.append((text, cx, cy))
     return detections
 
-def parse_pdf_pages(pdf_filename: str, building: str, floor_map: dict[int, int]) -> list[dict]:
+def parse_vector_pdf(pdf_filename: str, building: str, floor_patterns: dict[int, tuple[int, str]]) -> list[dict]:
+    """Fast exact extraction for CAD PDFs with embedded vector room labels (e.g., Barbelin)."""
     pdf_path = os.path.join(RAW_DIR, pdf_filename)
     doc = pymupdf.open(pdf_path)
     extracted_nodes = []
 
-    # 3 columns x 2 rows with 15% overlap so rooms on tile borders aren't split
-    cols, rows, overlap = 3, 2, 0.15
-
-    for page_idx, floor_num in floor_map.items():
+    for page_idx, (floor_num, pattern) in floor_patterns.items():
         page = doc.load_page(page_idx)
         rect = page.rect
 
-        # Save clean 150 DPI full-floor PNG for the React Native Expo frontend
+        web_png = os.path.join(OUT_DIR, f"{building.lower()}_floor_{floor_num}.png")
+        page.get_pixmap(dpi=150).save(web_png)
+
+        seen_ids = set()
+        for x0, y0, x1, y1, text, *_ in page.get_text("words"):
+            clean = re.sub(r"[^A-Z0-9]", "", text.strip().upper())
+            if clean == "XXX" or not re.match(pattern, clean):
+                continue
+            node_id = f"{building.lower()}_f{floor_num}_{clean}"
+            if node_id in seen_ids:
+                continue
+            seen_ids.add(node_id)
+
+            cx = (x0 + x1) / 2.0
+            cy = (y0 + y1) / 2.0
+            extracted_nodes.append({
+                "id": node_id,
+                "building": building,
+                "floor": floor_num,
+                "label": f"{building} {clean}",
+                "type": "room",
+                "accessible": True,
+                "canvas_x": round((cx / rect.width) * 1000, 2),
+                "canvas_y": round((cy / rect.height) * 1000, 2),
+            })
+
+    return extracted_nodes
+
+def parse_ocr_pdf(pdf_filename: str, building: str, floor_patterns: dict[int, tuple[int, str]]) -> list[dict]:
+    """Tiled 400 DPI Apple Vision OCR for CAD-stroke PDFs (Merion, Mandeville, Bellarmine)."""
+    pdf_path = os.path.join(RAW_DIR, pdf_filename)
+    doc = pymupdf.open(pdf_path)
+    extracted_nodes = []
+    cols, rows, overlap = 3, 2, 0.15
+
+    for page_idx, (floor_num, pattern) in floor_patterns.items():
+        page = doc.load_page(page_idx)
+        rect = page.rect
+
         web_png = os.path.join(OUT_DIR, f"{building.lower()}_floor_{floor_num}.png")
         page.get_pixmap(dpi=150).save(web_png)
 
@@ -69,14 +105,12 @@ def parse_pdf_pages(pdf_filename: str, building: str, floor_map: dict[int, int])
                 for raw_text, tx, ty in detections:
                     for token in raw_text.split():
                         clean = re.sub(r"[^A-Z0-9]", "", token.upper())
-                        # Enforce first digit matches floor_num (0=Basement, 1=1st, 2=2nd, 3=3rd)
-                        if re.match(rf"^{floor_num}\d{{2}}[A-Z]?$", clean):
+                        if re.match(pattern, clean):
                             node_id = f"{building.lower()}_f{floor_num}_{clean}"
                             if node_id in seen_ids:
                                 continue
                             seen_ids.add(node_id)
 
-                            # Map tile-relative coordinate back to full-page 0-1000 canvas
                             page_x = x0 + tx * (x1 - x0)
                             page_y = y0 + ty * (y1 - y0)
                             extracted_nodes.append({
@@ -100,11 +134,22 @@ def save_building_nodes(building: str, nodes: list[dict]):
     print(f"Saved {len(nodes)} total nodes for {building} -> {out_json}")
 
 if __name__ == "__main__":
-    merion_nodes = parse_pdf_pages("Merion_Combined Floor Plans.pdf", "Merion", {0: 0, 1: 1, 2: 2, 3: 3})
-    save_building_nodes("Merion", merion_nodes)
+    # 1. Barbelin Hall (Vector PDF: Ground=0, 1st=1, 2nd=2, Mezzanine=3, 3rd=4)
+    barbelin_nodes = parse_vector_pdf(
+        "23031_SJU_BarbelinHall_Survey_230317.pdf",
+        "Barbelin",
+        {
+            0: (0, r"^G\d{2}[A-Z]?$"),
+            1: (1, r"^1\d{2}[A-Z]?$"),
+            2: (2, r"^2\d{2}[A-Z]?$"),
+            3: (3, r"^M\d{3}[A-Z]?$"),
+            4: (4, r"^3\d{2}[A-Z]?$"),
+        },
+    )
+    save_building_nodes("Barbelin", barbelin_nodes)
 
-    mandeville_nodes = []
-    mandeville_nodes.extend(parse_pdf_pages("Mandeville_01.pdf", "Mandeville", {0: 1}))
-    mandeville_nodes.extend(parse_pdf_pages("Mandeville_02.pdf", "Mandeville", {0: 2}))
-    mandeville_nodes.extend(parse_pdf_pages("Mandeville_03.pdf", "Mandeville", {0: 3}))
-    save_building_nodes("Mandeville", mandeville_nodes)
+    # 2. Bellarmine Hall (OCR PDF: Ground=0, 1st=1)
+    bellarmine_nodes = []
+    bellarmine_nodes.extend(parse_ocr_pdf("Bellarmine_FloorPlan_Ground.pdf", "Bellarmine", {0: (0, r"^(G|0)\d{2}[A-Z]?$")}))
+    bellarmine_nodes.extend(parse_ocr_pdf("Bellarmine_FloorPlan_01.pdf", "Bellarmine", {0: (1, r"^1\d{2}[A-Z]?$")}))
+    save_building_nodes("Bellarmine", bellarmine_nodes)

@@ -401,6 +401,326 @@
       "canvas_y": 510.0
     },
     {
+      "id": "barbelin_f0_hall_w",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Ground West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 350.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_hall_c",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Ground Central Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_hall_e",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Ground East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 680.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_elev",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Elevator (Ground)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f0_stairs",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Main Stairs (Ground)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 450.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f1_entrance",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Main Accessible Entrance",
+      "type": "entrance",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 420.0
+    },
+    {
+      "id": "barbelin_f1_hall_w",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 320.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_hall_c",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Central Lobby",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_hall_e",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 680.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_elev",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Elevator (Floor 1)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f1_stairs",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Main Stairs (Floor 1)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 450.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f2_hall_w",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 320.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_hall_c",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Central Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_hall_e",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 680.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_elev",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Elevator (Floor 2)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f2_stairs",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Main Stairs (Floor 2)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 450.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f3_hall_c",
+      "building": "Barbelin",
+      "floor": 3,
+      "label": "Barbelin Mezzanine Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f3_elev",
+      "building": "Barbelin",
+      "floor": 3,
+      "label": "Barbelin Elevator (Mezzanine)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "barbelin_f4_hall_w",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 3 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 350.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_hall_c",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 3 Central Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_hall_e",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 3 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 650.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_elev",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Elevator (Floor 3)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 290.0
+    },
+    {
+      "id": "bellarmine_f0_entrance",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Ground Accessible Entrance",
+      "type": "entrance",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 520.0
+    },
+    {
+      "id": "bellarmine_f0_hall_w",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Ground West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 350.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "bellarmine_f0_hall_e",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Ground East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 650.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "bellarmine_f0_elev",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Elevator (Ground)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 520.0,
+      "canvas_y": 480.0
+    },
+    {
+      "id": "bellarmine_f0_stairs",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Stairs (Ground)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 480.0,
+      "canvas_y": 480.0
+    },
+    {
+      "id": "bellarmine_f1_hall_w",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 West Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 350.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "bellarmine_f1_hall_c",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Central Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 520.0
+    },
+    {
+      "id": "bellarmine_f1_hall_e",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 East Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 650.0,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "bellarmine_f1_elev",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Elevator (Floor 1)",
+      "type": "elevator",
+      "accessible": true,
+      "canvas_x": 520.0,
+      "canvas_y": 480.0
+    },
+    {
+      "id": "bellarmine_f1_stairs",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Stairs (Floor 1)",
+      "type": "stairs",
+      "accessible": false,
+      "canvas_x": 480.0,
+      "canvas_y": 480.0
+    },
+    {
       "id": "merion_f1_110B",
       "building": "Merion",
       "floor": 1,
@@ -1539,6 +1859,2136 @@
       "accessible": true,
       "canvas_x": 257.13,
       "canvas_y": 663.44
+    },
+    {
+      "id": "barbelin_f0_G02",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G02",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 560.72,
+      "canvas_y": 262.45
+    },
+    {
+      "id": "barbelin_f0_G08",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 408.5,
+      "canvas_y": 244.72
+    },
+    {
+      "id": "barbelin_f0_G08A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 463.72,
+      "canvas_y": 220.06
+    },
+    {
+      "id": "barbelin_f0_G08B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 499.48,
+      "canvas_y": 221.39
+    },
+    {
+      "id": "barbelin_f0_G08C",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 513.6,
+      "canvas_y": 221.39
+    },
+    {
+      "id": "barbelin_f0_G08D",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 525.3,
+      "canvas_y": 286.39
+    },
+    {
+      "id": "barbelin_f0_G08E",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 491.74,
+      "canvas_y": 280.78
+    },
+    {
+      "id": "barbelin_f0_G08F",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G08F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 463.85,
+      "canvas_y": 282.28
+    },
+    {
+      "id": "barbelin_f0_G09",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G09",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 409.25,
+      "canvas_y": 213.5
+    },
+    {
+      "id": "barbelin_f0_G10",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G10",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 361.4,
+      "canvas_y": 249.33
+    },
+    {
+      "id": "barbelin_f0_G10B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G10B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 328.44,
+      "canvas_y": 290.56
+    },
+    {
+      "id": "barbelin_f0_G10D",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G10D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 365.66,
+      "canvas_y": 292.11
+    },
+    {
+      "id": "barbelin_f0_G12A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G12A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 324.87,
+      "canvas_y": 260.67
+    },
+    {
+      "id": "barbelin_f0_G12B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G12B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 278.76,
+      "canvas_y": 259.0
+    },
+    {
+      "id": "barbelin_f0_G15",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G15",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 269.97,
+      "canvas_y": 436.78
+    },
+    {
+      "id": "barbelin_f0_G20",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G20",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 218.26,
+      "canvas_y": 532.78
+    },
+    {
+      "id": "barbelin_f0_G20A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G20A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 191.9,
+      "canvas_y": 530.06
+    },
+    {
+      "id": "barbelin_f0_G22A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G22A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 207.13,
+      "canvas_y": 647.5
+    },
+    {
+      "id": "barbelin_f0_G22B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G22B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 125.03,
+      "canvas_y": 573.89
+    },
+    {
+      "id": "barbelin_f0_G22C",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G22C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 185.14,
+      "canvas_y": 575.83
+    },
+    {
+      "id": "barbelin_f0_G26",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G26",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 247.03,
+      "canvas_y": 746.45
+    },
+    {
+      "id": "barbelin_f0_G30",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G30",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 344.81,
+      "canvas_y": 468.0
+    },
+    {
+      "id": "barbelin_f0_G30A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G30A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 295.15,
+      "canvas_y": 667.28
+    },
+    {
+      "id": "barbelin_f0_G31",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G31",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 284.29,
+      "canvas_y": 551.11
+    },
+    {
+      "id": "barbelin_f0_G31A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G31A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 300.59,
+      "canvas_y": 442.67
+    },
+    {
+      "id": "barbelin_f0_G31B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G31B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 300.11,
+      "canvas_y": 462.83
+    },
+    {
+      "id": "barbelin_f0_G31C",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G31C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 306.49,
+      "canvas_y": 504.22
+    },
+    {
+      "id": "barbelin_f0_G32",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G32",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 303.54,
+      "canvas_y": 642.84
+    },
+    {
+      "id": "barbelin_f0_G34",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G34",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 328.22,
+      "canvas_y": 662.45
+    },
+    {
+      "id": "barbelin_f0_G36B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G36B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 412.89,
+      "canvas_y": 624.61
+    },
+    {
+      "id": "barbelin_f0_G36C",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G36C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 432.92,
+      "canvas_y": 624.61
+    },
+    {
+      "id": "barbelin_f0_G36D",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G36D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 445.54,
+      "canvas_y": 624.61
+    },
+    {
+      "id": "barbelin_f0_G36E",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G36E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 472.93,
+      "canvas_y": 624.61
+    },
+    {
+      "id": "barbelin_f0_G44",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G44",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 575.05,
+      "canvas_y": 720.78
+    },
+    {
+      "id": "barbelin_f0_G44A",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G44A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 544.83,
+      "canvas_y": 640.28
+    },
+    {
+      "id": "barbelin_f0_G44B",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin G44B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 574.99,
+      "canvas_y": 610.39
+    },
+    {
+      "id": "barbelin_f1_102",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 102",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 521.36,
+      "canvas_y": 227.78
+    },
+    {
+      "id": "barbelin_f1_104",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 104",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 498.06,
+      "canvas_y": 279.56
+    },
+    {
+      "id": "barbelin_f1_108",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 451.87,
+      "canvas_y": 252.06
+    },
+    {
+      "id": "barbelin_f1_108A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 368.84,
+      "canvas_y": 281.22
+    },
+    {
+      "id": "barbelin_f1_108B",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 374.75,
+      "canvas_y": 239.61
+    },
+    {
+      "id": "barbelin_f1_108C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 404.98,
+      "canvas_y": 233.5
+    },
+    {
+      "id": "barbelin_f1_108D",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 427.52,
+      "canvas_y": 233.5
+    },
+    {
+      "id": "barbelin_f1_108E",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 466.06,
+      "canvas_y": 233.5
+    },
+    {
+      "id": "barbelin_f1_108F",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 493.05,
+      "canvas_y": 239.61
+    },
+    {
+      "id": "barbelin_f1_108G",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 108G",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 472.87,
+      "canvas_y": 274.17
+    },
+    {
+      "id": "barbelin_f1_110",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 300.32,
+      "canvas_y": 254.5
+    },
+    {
+      "id": "barbelin_f1_110A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 265.35,
+      "canvas_y": 279.06
+    },
+    {
+      "id": "barbelin_f1_110B",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 253.52,
+      "canvas_y": 274.17
+    },
+    {
+      "id": "barbelin_f1_110C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 251.01,
+      "canvas_y": 223.22
+    },
+    {
+      "id": "barbelin_f1_110D",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 283.51,
+      "canvas_y": 234.22
+    },
+    {
+      "id": "barbelin_f1_110E",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 304.91,
+      "canvas_y": 232.67
+    },
+    {
+      "id": "barbelin_f1_110F",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 330.2,
+      "canvas_y": 234.22
+    },
+    {
+      "id": "barbelin_f1_110G",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110G",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 342.87,
+      "canvas_y": 223.22
+    },
+    {
+      "id": "barbelin_f1_110H",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110H",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 344.07,
+      "canvas_y": 272.17
+    },
+    {
+      "id": "barbelin_f1_110J",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 110J",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 321.44,
+      "canvas_y": 273.06
+    },
+    {
+      "id": "barbelin_f1_119",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 119",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 269.45,
+      "canvas_y": 477.11
+    },
+    {
+      "id": "barbelin_f1_119A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 119A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 267.57,
+      "canvas_y": 447.17
+    },
+    {
+      "id": "barbelin_f1_119B",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 119B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 299.08,
+      "canvas_y": 446.0
+    },
+    {
+      "id": "barbelin_f1_119C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 119C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 301.45,
+      "canvas_y": 504.78
+    },
+    {
+      "id": "barbelin_f1_119D",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 119D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 297.64,
+      "canvas_y": 546.72
+    },
+    {
+      "id": "barbelin_f1_119E",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 119E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 274.44,
+      "canvas_y": 542.78
+    },
+    {
+      "id": "barbelin_f1_121",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 652.59,
+      "canvas_y": 528.17
+    },
+    {
+      "id": "barbelin_f1_121A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 606.74,
+      "canvas_y": 535.0
+    },
+    {
+      "id": "barbelin_f1_121C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 629.23,
+      "canvas_y": 491.11
+    },
+    {
+      "id": "barbelin_f1_121D",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 646.33,
+      "canvas_y": 466.06
+    },
+    {
+      "id": "barbelin_f1_121G",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121G",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 684.7,
+      "canvas_y": 506.06
+    },
+    {
+      "id": "barbelin_f1_121H",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121H",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 715.14,
+      "canvas_y": 481.11
+    },
+    {
+      "id": "barbelin_f1_121I",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121I",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 728.73,
+      "canvas_y": 481.11
+    },
+    {
+      "id": "barbelin_f1_121J",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121J",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 755.05,
+      "canvas_y": 498.72
+    },
+    {
+      "id": "barbelin_f1_121K",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121K",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 752.41,
+      "canvas_y": 537.72
+    },
+    {
+      "id": "barbelin_f1_121L",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 121L",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 690.92,
+      "canvas_y": 537.67
+    },
+    {
+      "id": "barbelin_f1_122",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 217.43,
+      "canvas_y": 641.22
+    },
+    {
+      "id": "barbelin_f1_122A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 224.36,
+      "canvas_y": 671.83
+    },
+    {
+      "id": "barbelin_f1_122B",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 227.45,
+      "canvas_y": 698.39
+    },
+    {
+      "id": "barbelin_f1_122C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 203.24,
+      "canvas_y": 741.89
+    },
+    {
+      "id": "barbelin_f1_122D",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 185.42,
+      "canvas_y": 706.95
+    },
+    {
+      "id": "barbelin_f1_122E",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 181.26,
+      "canvas_y": 674.34
+    },
+    {
+      "id": "barbelin_f1_122F",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 185.39,
+      "canvas_y": 640.67
+    },
+    {
+      "id": "barbelin_f1_122G",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122G",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 188.35,
+      "canvas_y": 582.0
+    },
+    {
+      "id": "barbelin_f1_122H",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122H",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 158.47,
+      "canvas_y": 586.84
+    },
+    {
+      "id": "barbelin_f1_122J",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122J",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 138.7,
+      "canvas_y": 586.84
+    },
+    {
+      "id": "barbelin_f1_122K",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122K",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 114.63,
+      "canvas_y": 586.84
+    },
+    {
+      "id": "barbelin_f1_122L",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122L",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 95.44,
+      "canvas_y": 586.84
+    },
+    {
+      "id": "barbelin_f1_122M",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122M",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 78.5,
+      "canvas_y": 590.95
+    },
+    {
+      "id": "barbelin_f1_122N",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122N",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 75.9,
+      "canvas_y": 542.45
+    },
+    {
+      "id": "barbelin_f1_122P",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122P",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 111.06,
+      "canvas_y": 523.61
+    },
+    {
+      "id": "barbelin_f1_122Q",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122Q",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 131.76,
+      "canvas_y": 523.61
+    },
+    {
+      "id": "barbelin_f1_122R",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122R",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 153.12,
+      "canvas_y": 521.11
+    },
+    {
+      "id": "barbelin_f1_122S",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122S",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 179.12,
+      "canvas_y": 525.5
+    },
+    {
+      "id": "barbelin_f1_122T",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122T",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 203.61,
+      "canvas_y": 525.5
+    },
+    {
+      "id": "barbelin_f1_122U",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 122U",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 218.2,
+      "canvas_y": 524.06
+    },
+    {
+      "id": "barbelin_f1_124",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 124",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 277.23,
+      "canvas_y": 633.83
+    },
+    {
+      "id": "barbelin_f1_124A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 124A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 337.57,
+      "canvas_y": 680.33
+    },
+    {
+      "id": "barbelin_f1_124C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 124C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 290.74,
+      "canvas_y": 710.28
+    },
+    {
+      "id": "barbelin_f1_124D",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 124D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 271.53,
+      "canvas_y": 712.17
+    },
+    {
+      "id": "barbelin_f1_125",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 125",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 304.25,
+      "canvas_y": 600.33
+    },
+    {
+      "id": "barbelin_f1_126",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 126",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 367.94,
+      "canvas_y": 683.61
+    },
+    {
+      "id": "barbelin_f1_140",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 140",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 455.96,
+      "canvas_y": 703.72
+    },
+    {
+      "id": "barbelin_f1_144",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 144",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 559.21,
+      "canvas_y": 660.95
+    },
+    {
+      "id": "barbelin_f1_144A",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 144A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 579.95,
+      "canvas_y": 744.06
+    },
+    {
+      "id": "barbelin_f1_144B",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 144B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 551.02,
+      "canvas_y": 761.06
+    },
+    {
+      "id": "barbelin_f1_144C",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 144C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 531.01,
+      "canvas_y": 758.83
+    },
+    {
+      "id": "barbelin_f1_146",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin 146",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 575.32,
+      "canvas_y": 622.11
+    },
+    {
+      "id": "barbelin_f2_211",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 331.83,
+      "canvas_y": 269.89
+    },
+    {
+      "id": "barbelin_f2_211A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 273.09,
+      "canvas_y": 265.28
+    },
+    {
+      "id": "barbelin_f2_211B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 319.36,
+      "canvas_y": 240.67
+    },
+    {
+      "id": "barbelin_f2_211C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 340.54,
+      "canvas_y": 244.89
+    },
+    {
+      "id": "barbelin_f2_211D",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 360.46,
+      "canvas_y": 239.28
+    },
+    {
+      "id": "barbelin_f2_211E",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 388.29,
+      "canvas_y": 236.89
+    },
+    {
+      "id": "barbelin_f2_211F",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 427.3,
+      "canvas_y": 260.61
+    },
+    {
+      "id": "barbelin_f2_211G",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211G",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 444.34,
+      "canvas_y": 239.28
+    },
+    {
+      "id": "barbelin_f2_211H",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211H",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 466.13,
+      "canvas_y": 244.89
+    },
+    {
+      "id": "barbelin_f2_211J",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211J",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 489.78,
+      "canvas_y": 244.89
+    },
+    {
+      "id": "barbelin_f2_211K",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211K",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 498.37,
+      "canvas_y": 262.95
+    },
+    {
+      "id": "barbelin_f2_211L",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211L",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 519.81,
+      "canvas_y": 286.45
+    },
+    {
+      "id": "barbelin_f2_211M",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211M",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 490.05,
+      "canvas_y": 286.45
+    },
+    {
+      "id": "barbelin_f2_211N",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211N",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 466.61,
+      "canvas_y": 286.45
+    },
+    {
+      "id": "barbelin_f2_211P",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211P",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 451.26,
+      "canvas_y": 309.17
+    },
+    {
+      "id": "barbelin_f2_211Q",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211Q",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 425.57,
+      "canvas_y": 298.95
+    },
+    {
+      "id": "barbelin_f2_211R",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211R",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 395.54,
+      "canvas_y": 285.95
+    },
+    {
+      "id": "barbelin_f2_211S",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211S",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 371.7,
+      "canvas_y": 286.45
+    },
+    {
+      "id": "barbelin_f2_211T",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211T",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 349.17,
+      "canvas_y": 286.45
+    },
+    {
+      "id": "barbelin_f2_211U",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 211U",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 327.6,
+      "canvas_y": 286.45
+    },
+    {
+      "id": "barbelin_f2_220",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 220",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 212.31,
+      "canvas_y": 529.45
+    },
+    {
+      "id": "barbelin_f2_222",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 213.46,
+      "canvas_y": 610.78
+    },
+    {
+      "id": "barbelin_f2_222A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 247.13,
+      "canvas_y": 643.61
+    },
+    {
+      "id": "barbelin_f2_222B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 204.04,
+      "canvas_y": 787.22
+    },
+    {
+      "id": "barbelin_f2_222C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 186.37,
+      "canvas_y": 724.67
+    },
+    {
+      "id": "barbelin_f2_222D",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 181.65,
+      "canvas_y": 688.72
+    },
+    {
+      "id": "barbelin_f2_222E",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 181.66,
+      "canvas_y": 648.33
+    },
+    {
+      "id": "barbelin_f2_222F",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 166.78,
+      "canvas_y": 606.89
+    },
+    {
+      "id": "barbelin_f2_222G",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222G",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 150.77,
+      "canvas_y": 616.67
+    },
+    {
+      "id": "barbelin_f2_222H",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222H",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 129.35,
+      "canvas_y": 618.33
+    },
+    {
+      "id": "barbelin_f2_222J",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222J",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 109.26,
+      "canvas_y": 618.33
+    },
+    {
+      "id": "barbelin_f2_222K",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222K",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 82.33,
+      "canvas_y": 603.0
+    },
+    {
+      "id": "barbelin_f2_222L",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222L",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 77.51,
+      "canvas_y": 574.89
+    },
+    {
+      "id": "barbelin_f2_222M",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222M",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 79.77,
+      "canvas_y": 547.83
+    },
+    {
+      "id": "barbelin_f2_222N",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222N",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 110.5,
+      "canvas_y": 526.33
+    },
+    {
+      "id": "barbelin_f2_222P",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222P",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 132.25,
+      "canvas_y": 527.78
+    },
+    {
+      "id": "barbelin_f2_222Q",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222Q",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 155.61,
+      "canvas_y": 523.61
+    },
+    {
+      "id": "barbelin_f2_222R",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222R",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 175.7,
+      "canvas_y": 526.33
+    },
+    {
+      "id": "barbelin_f2_222S",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222S",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 188.33,
+      "canvas_y": 545.72
+    },
+    {
+      "id": "barbelin_f2_222T",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 222T",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 207.14,
+      "canvas_y": 577.06
+    },
+    {
+      "id": "barbelin_f2_224",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 224",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 220.44,
+      "canvas_y": 678.06
+    },
+    {
+      "id": "barbelin_f2_225",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 225",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 280.88,
+      "canvas_y": 513.5
+    },
+    {
+      "id": "barbelin_f2_226",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 226",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 288.42,
+      "canvas_y": 668.06
+    },
+    {
+      "id": "barbelin_f2_226A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 226A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 303.25,
+      "canvas_y": 699.56
+    },
+    {
+      "id": "barbelin_f2_226B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 226B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 275.39,
+      "canvas_y": 713.5
+    },
+    {
+      "id": "barbelin_f2_226C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 226C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 264.23,
+      "canvas_y": 672.67
+    },
+    {
+      "id": "barbelin_f2_227",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 227",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 951.47,
+      "canvas_y": 173.69
+    },
+    {
+      "id": "barbelin_f2_228",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 228",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 308.7,
+      "canvas_y": 632.22
+    },
+    {
+      "id": "barbelin_f2_230",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 230",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 348.54,
+      "canvas_y": 668.28
+    },
+    {
+      "id": "barbelin_f2_230A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 230A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 366.34,
+      "canvas_y": 704.89
+    },
+    {
+      "id": "barbelin_f2_230B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 230B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 334.75,
+      "canvas_y": 701.0
+    },
+    {
+      "id": "barbelin_f2_230C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 230C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 328.16,
+      "canvas_y": 668.28
+    },
+    {
+      "id": "barbelin_f2_232",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 232",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 378.74,
+      "canvas_y": 670.89
+    },
+    {
+      "id": "barbelin_f2_232A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 232A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 378.92,
+      "canvas_y": 714.0
+    },
+    {
+      "id": "barbelin_f2_234",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 234",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 392.9,
+      "canvas_y": 677.61
+    },
+    {
+      "id": "barbelin_f2_236",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 236",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 409.33,
+      "canvas_y": 670.72
+    },
+    {
+      "id": "barbelin_f2_236A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 236A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 423.4,
+      "canvas_y": 680.78
+    },
+    {
+      "id": "barbelin_f2_236B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 236B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 417.37,
+      "canvas_y": 700.83
+    },
+    {
+      "id": "barbelin_f2_236C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 236C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 400.74,
+      "canvas_y": 712.06
+    },
+    {
+      "id": "barbelin_f2_238",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 238",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 460.64,
+      "canvas_y": 668.11
+    },
+    {
+      "id": "barbelin_f2_238A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 238A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 471.7,
+      "canvas_y": 709.67
+    },
+    {
+      "id": "barbelin_f2_238B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 238B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 450.43,
+      "canvas_y": 700.83
+    },
+    {
+      "id": "barbelin_f2_238C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 238C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 441.69,
+      "canvas_y": 669.67
+    },
+    {
+      "id": "barbelin_f2_240",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 240",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 485.52,
+      "canvas_y": 668.28
+    },
+    {
+      "id": "barbelin_f2_244",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 556.48,
+      "canvas_y": 735.83
+    },
+    {
+      "id": "barbelin_f2_244A",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 574.36,
+      "canvas_y": 662.28
+    },
+    {
+      "id": "barbelin_f2_244B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 581.3,
+      "canvas_y": 756.61
+    },
+    {
+      "id": "barbelin_f2_244C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 553.36,
+      "canvas_y": 761.78
+    },
+    {
+      "id": "barbelin_f2_244D",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 535.9,
+      "canvas_y": 749.28
+    },
+    {
+      "id": "barbelin_f2_244E",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244E",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 532.06,
+      "canvas_y": 723.33
+    },
+    {
+      "id": "barbelin_f2_244F",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 244F",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 537.94,
+      "canvas_y": 703.67
+    },
+    {
+      "id": "barbelin_f2_246",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 246",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 577.07,
+      "canvas_y": 622.78
+    },
+    {
+      "id": "barbelin_f2_247",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 247",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 600.84,
+      "canvas_y": 548.45
+    },
+    {
+      "id": "barbelin_f2_253",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 253",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 668.66,
+      "canvas_y": 570.28
+    },
+    {
+      "id": "barbelin_f2_255",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 255",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 685.05,
+      "canvas_y": 574.28
+    },
+    {
+      "id": "barbelin_f2_257",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 257",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 697.94,
+      "canvas_y": 574.28
+    },
+    {
+      "id": "barbelin_f2_259",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 259",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 710.21,
+      "canvas_y": 574.28
+    },
+    {
+      "id": "barbelin_f2_263",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 263",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 732.59,
+      "canvas_y": 574.28
+    },
+    {
+      "id": "barbelin_f2_264",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 264",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 648.58,
+      "canvas_y": 554.17
+    },
+    {
+      "id": "barbelin_f2_265",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 265",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 707.19,
+      "canvas_y": 500.78
+    },
+    {
+      "id": "barbelin_f2_273",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 273",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 805.36,
+      "canvas_y": 550.83
+    },
+    {
+      "id": "barbelin_f2_273B",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 273B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 772.57,
+      "canvas_y": 475.83
+    },
+    {
+      "id": "barbelin_f2_273C",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 273C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 797.4,
+      "canvas_y": 492.39
+    },
+    {
+      "id": "barbelin_f2_273D",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin 273D",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 816.06,
+      "canvas_y": 506.33
+    },
+    {
+      "id": "barbelin_f3_M347A",
+      "building": "Barbelin",
+      "floor": 3,
+      "label": "Barbelin M347A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 597.31,
+      "canvas_y": 542.28
+    },
+    {
+      "id": "barbelin_f3_M347B",
+      "building": "Barbelin",
+      "floor": 3,
+      "label": "Barbelin M347B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 613.31,
+      "canvas_y": 559.5
+    },
+    {
+      "id": "barbelin_f4_332",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 332",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 941.57,
+      "canvas_y": 915.66
+    },
+    {
+      "id": "barbelin_f4_349",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 349",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 598.54,
+      "canvas_y": 534.72
+    },
+    {
+      "id": "barbelin_f4_352",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 352",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 604.18,
+      "canvas_y": 574.67
+    },
+    {
+      "id": "barbelin_f4_353",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 353",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 635.52,
+      "canvas_y": 531.06
+    },
+    {
+      "id": "barbelin_f4_354",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 354",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 640.96,
+      "canvas_y": 587.39
+    },
+    {
+      "id": "barbelin_f4_356",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 356",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 663.94,
+      "canvas_y": 587.39
+    },
+    {
+      "id": "barbelin_f4_357",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 357",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 714.97,
+      "canvas_y": 544.5
+    },
+    {
+      "id": "barbelin_f4_361",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin 361",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 774.17,
+      "canvas_y": 500.56
+    },
+    {
+      "id": "bellarmine_f0_G10",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine G10",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 622.52,
+      "canvas_y": 544.91
+    },
+    {
+      "id": "bellarmine_f0_G14",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine G14",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 667.0,
+      "canvas_y": 623.49
+    },
+    {
+      "id": "bellarmine_f0_G30",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine G30",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 626.35,
+      "canvas_y": 839.12
+    },
+    {
+      "id": "bellarmine_f0_G50",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine G50",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 401.34,
+      "canvas_y": 750.94
+    },
+    {
+      "id": "bellarmine_f0_G61",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine G61",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 389.09,
+      "canvas_y": 468.88
+    },
+    {
+      "id": "bellarmine_f1_101C",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 101C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 674.75,
+      "canvas_y": 173.84
+    },
+    {
+      "id": "bellarmine_f1_102C",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 102C",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 674.1,
+      "canvas_y": 270.78
+    },
+    {
+      "id": "bellarmine_f1_105A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 105A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 643.13,
+      "canvas_y": 389.04
+    },
+    {
+      "id": "bellarmine_f1_105B",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 105B",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 643.13,
+      "canvas_y": 420.39
+    },
+    {
+      "id": "bellarmine_f1_106A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 106A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 641.84,
+      "canvas_y": 459.27
+    },
+    {
+      "id": "bellarmine_f1_107A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 107A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 641.19,
+      "canvas_y": 505.23
+    },
+    {
+      "id": "bellarmine_f1_108A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 108A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 639.93,
+      "canvas_y": 547.42
+    },
+    {
+      "id": "bellarmine_f1_109A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 109A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 639.9,
+      "canvas_y": 591.73
+    },
+    {
+      "id": "bellarmine_f1_110A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 110A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 640.54,
+      "canvas_y": 635.19
+    },
+    {
+      "id": "bellarmine_f1_111A",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine 111A",
+      "type": "room",
+      "accessible": true,
+      "canvas_x": 639.9,
+      "canvas_y": 679.91
     }
   ],
   "edges": [
@@ -1875,6 +4325,302 @@
       "target": "mandeville_f3_elev",
       "distance": 35.0,
       "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_hall_w",
+      "target": "barbelin_f0_hall_c",
+      "distance": 150.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_hall_c",
+      "target": "barbelin_f0_hall_e",
+      "distance": 180.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_hall_c",
+      "target": "barbelin_f0_elev",
+      "distance": 30.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_hall_c",
+      "target": "barbelin_f0_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_entrance",
+      "target": "barbelin_f1_hall_c",
+      "distance": 70.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_hall_w",
+      "target": "barbelin_f1_hall_c",
+      "distance": 180.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_hall_c",
+      "target": "barbelin_f1_hall_e",
+      "distance": 180.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_hall_c",
+      "target": "barbelin_f1_elev",
+      "distance": 60.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_hall_c",
+      "target": "barbelin_f1_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_hall_w",
+      "target": "barbelin_f2_hall_c",
+      "distance": 180.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_hall_c",
+      "target": "barbelin_f2_hall_e",
+      "distance": 180.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_hall_c",
+      "target": "barbelin_f2_elev",
+      "distance": 60.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_hall_c",
+      "target": "barbelin_f2_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f3_hall_c",
+      "target": "barbelin_f3_elev",
+      "distance": 60.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_hall_w",
+      "target": "barbelin_f4_hall_c",
+      "distance": 150.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_hall_c",
+      "target": "barbelin_f4_hall_e",
+      "distance": 150.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_hall_c",
+      "target": "barbelin_f4_elev",
+      "distance": 60.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_elev",
+      "target": "barbelin_f1_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_elev",
+      "target": "barbelin_f2_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_elev",
+      "target": "barbelin_f3_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f3_elev",
+      "target": "barbelin_f4_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_stairs",
+      "target": "barbelin_f1_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_stairs",
+      "target": "barbelin_f2_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_hall_w",
+      "distance": 151.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_hall_e",
+      "distance": 151.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_elev",
+      "distance": 44.72,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_hall_w",
+      "target": "bellarmine_f1_hall_c",
+      "distance": 151.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_hall_c",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 151.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_hall_c",
+      "target": "bellarmine_f1_elev",
+      "distance": 44.72,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_hall_c",
+      "target": "bellarmine_f1_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_elev",
+      "target": "bellarmine_f1_elev",
+      "distance": 35.0,
+      "edge_type": "elevator",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_stairs",
+      "target": "bellarmine_f1_stairs",
+      "distance": 35.0,
+      "edge_type": "stairs",
+      "accessible": false,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_entrance",
+      "target": "bellarmine_f0_entrance",
+      "distance": 180.0,
+      "edge_type": "outdoor_path",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_entrance",
+      "target": "merion_f1_entrance",
+      "distance": 180.0,
+      "edge_type": "outdoor_path",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_entrance",
+      "target": "mandeville_f1_entrance",
+      "distance": 180.0,
+      "edge_type": "outdoor_path",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_entrance",
+      "target": "merion_f1_entrance",
+      "distance": 180.0,
+      "edge_type": "outdoor_path",
       "accessible": true,
       "is_active": true
     },
@@ -2786,6 +5532,1710 @@
       "source": "mandeville_f3_383",
       "target": "mandeville_f3_hall_w",
       "distance": 61.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G02",
+      "target": "barbelin_f0_hall_c",
+      "distance": 83.66,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08",
+      "target": "barbelin_f0_hall_w",
+      "distance": 95.34,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08A",
+      "target": "barbelin_f0_hall_c",
+      "distance": 106.32,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08B",
+      "target": "barbelin_f0_hall_c",
+      "distance": 98.61,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08C",
+      "target": "barbelin_f0_hall_c",
+      "distance": 99.54,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08D",
+      "target": "barbelin_f0_hall_c",
+      "distance": 42.07,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08E",
+      "target": "barbelin_f0_hall_c",
+      "distance": 40.08,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G08F",
+      "target": "barbelin_f0_hall_c",
+      "distance": 52.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G09",
+      "target": "barbelin_f0_hall_w",
+      "distance": 121.87,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G10",
+      "target": "barbelin_f0_hall_w",
+      "distance": 71.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G10B",
+      "target": "barbelin_f0_hall_w",
+      "distance": 36.49,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G10D",
+      "target": "barbelin_f0_hall_w",
+      "distance": 31.99,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G12A",
+      "target": "barbelin_f0_hall_w",
+      "distance": 64.43,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G12B",
+      "target": "barbelin_f0_hall_w",
+      "distance": 93.79,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G15",
+      "target": "barbelin_f0_hall_w",
+      "distance": 141.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G20",
+      "target": "barbelin_f0_hall_w",
+      "distance": 250.26,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G20A",
+      "target": "barbelin_f0_hall_w",
+      "distance": 262.91,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G22A",
+      "target": "barbelin_f0_hall_w",
+      "distance": 357.31,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G22B",
+      "target": "barbelin_f0_hall_w",
+      "distance": 339.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G22C",
+      "target": "barbelin_f0_hall_w",
+      "distance": 304.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G26",
+      "target": "barbelin_f0_hall_w",
+      "distance": 438.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G30",
+      "target": "barbelin_f0_hall_w",
+      "distance": 148.09,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G30A",
+      "target": "barbelin_f0_hall_w",
+      "distance": 351.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G31",
+      "target": "barbelin_f0_hall_w",
+      "distance": 240.27,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G31A",
+      "target": "barbelin_f0_hall_w",
+      "distance": 132.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G31B",
+      "target": "barbelin_f0_hall_w",
+      "distance": 151.29,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G31C",
+      "target": "barbelin_f0_hall_w",
+      "distance": 189.29,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G32",
+      "target": "barbelin_f0_hall_w",
+      "distance": 326.17,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G34",
+      "target": "barbelin_f0_hall_w",
+      "distance": 343.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G36B",
+      "target": "barbelin_f0_hall_w",
+      "distance": 311.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G36C",
+      "target": "barbelin_f0_hall_c",
+      "distance": 311.91,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G36D",
+      "target": "barbelin_f0_hall_c",
+      "distance": 309.44,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G36E",
+      "target": "barbelin_f0_hall_c",
+      "distance": 305.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G44",
+      "target": "barbelin_f0_hall_c",
+      "distance": 407.75,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G44A",
+      "target": "barbelin_f0_hall_c",
+      "distance": 323.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_G44B",
+      "target": "barbelin_f0_hall_c",
+      "distance": 299.92,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_102",
+      "target": "barbelin_f1_hall_c",
+      "distance": 124.07,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_104",
+      "target": "barbelin_f1_hall_c",
+      "distance": 70.47,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108",
+      "target": "barbelin_f1_hall_c",
+      "distance": 109.13,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108A",
+      "target": "barbelin_f1_hall_w",
+      "distance": 84.36,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108B",
+      "target": "barbelin_f1_hall_w",
+      "distance": 123.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108C",
+      "target": "barbelin_f1_hall_w",
+      "distance": 144.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108D",
+      "target": "barbelin_f1_hall_c",
+      "distance": 137.21,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108E",
+      "target": "barbelin_f1_hall_c",
+      "distance": 121.34,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108F",
+      "target": "barbelin_f1_hall_c",
+      "distance": 110.61,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_108G",
+      "target": "barbelin_f1_hall_c",
+      "distance": 80.54,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110",
+      "target": "barbelin_f1_hall_w",
+      "distance": 97.51,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110A",
+      "target": "barbelin_f1_hall_w",
+      "distance": 89.55,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110B",
+      "target": "barbelin_f1_hall_w",
+      "distance": 100.85,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110C",
+      "target": "barbelin_f1_hall_w",
+      "distance": 144.34,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110D",
+      "target": "barbelin_f1_hall_w",
+      "distance": 121.39,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110E",
+      "target": "barbelin_f1_hall_w",
+      "distance": 118.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110F",
+      "target": "barbelin_f1_hall_w",
+      "distance": 116.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110G",
+      "target": "barbelin_f1_hall_w",
+      "distance": 128.83,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110H",
+      "target": "barbelin_f1_hall_w",
+      "distance": 81.47,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_110J",
+      "target": "barbelin_f1_hall_w",
+      "distance": 76.95,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_119",
+      "target": "barbelin_f1_hall_w",
+      "distance": 136.79,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_119A",
+      "target": "barbelin_f1_hall_w",
+      "distance": 110.41,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_119B",
+      "target": "barbelin_f1_hall_w",
+      "distance": 98.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_119C",
+      "target": "barbelin_f1_hall_w",
+      "distance": 155.89,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_119D",
+      "target": "barbelin_f1_hall_w",
+      "distance": 197.99,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_119E",
+      "target": "barbelin_f1_hall_w",
+      "distance": 198.09,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121",
+      "target": "barbelin_f1_hall_e",
+      "distance": 180.27,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121A",
+      "target": "barbelin_f1_entrance",
+      "distance": 156.9,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121C",
+      "target": "barbelin_f1_entrance",
+      "distance": 147.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121D",
+      "target": "barbelin_f1_hall_e",
+      "distance": 120.85,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121G",
+      "target": "barbelin_f1_hall_e",
+      "distance": 156.13,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121H",
+      "target": "barbelin_f1_hall_e",
+      "distance": 135.74,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121I",
+      "target": "barbelin_f1_hall_e",
+      "distance": 139.87,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121J",
+      "target": "barbelin_f1_hall_e",
+      "distance": 166.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121K",
+      "target": "barbelin_f1_hall_e",
+      "distance": 201.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_121L",
+      "target": "barbelin_f1_hall_e",
+      "distance": 187.99,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122",
+      "target": "barbelin_f1_hall_w",
+      "distance": 308.76,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122A",
+      "target": "barbelin_f1_hall_w",
+      "distance": 335.74,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122B",
+      "target": "barbelin_f1_hall_w",
+      "distance": 360.47,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122C",
+      "target": "barbelin_f1_hall_w",
+      "distance": 408.91,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122D",
+      "target": "barbelin_f1_hall_w",
+      "distance": 381.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122E",
+      "target": "barbelin_f1_hall_w",
+      "distance": 352.77,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122F",
+      "target": "barbelin_f1_hall_w",
+      "distance": 320.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122G",
+      "target": "barbelin_f1_hall_w",
+      "distance": 266.75,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122H",
+      "target": "barbelin_f1_hall_w",
+      "distance": 286.68,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122J",
+      "target": "barbelin_f1_hall_w",
+      "distance": 298.27,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122K",
+      "target": "barbelin_f1_hall_w",
+      "distance": 313.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122L",
+      "target": "barbelin_f1_hall_w",
+      "distance": 326.37,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122M",
+      "target": "barbelin_f1_hall_w",
+      "distance": 341.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122N",
+      "target": "barbelin_f1_hall_w",
+      "distance": 310.84,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122P",
+      "target": "barbelin_f1_hall_w",
+      "distance": 271.65,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122Q",
+      "target": "barbelin_f1_hall_w",
+      "distance": 256.08,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122R",
+      "target": "barbelin_f1_hall_w",
+      "distance": 239.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122S",
+      "target": "barbelin_f1_hall_w",
+      "distance": 225.05,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122T",
+      "target": "barbelin_f1_hall_w",
+      "distance": 210.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_122U",
+      "target": "barbelin_f1_hall_w",
+      "distance": 201.64,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_124",
+      "target": "barbelin_f1_hall_w",
+      "distance": 287.03,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_124A",
+      "target": "barbelin_f1_entrance",
+      "distance": 306.85,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_124C",
+      "target": "barbelin_f1_entrance",
+      "distance": 357.84,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_124D",
+      "target": "barbelin_f1_hall_w",
+      "distance": 365.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_125",
+      "target": "barbelin_f1_hall_w",
+      "distance": 250.82,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_126",
+      "target": "barbelin_f1_entrance",
+      "distance": 294.84,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_140",
+      "target": "barbelin_f1_entrance",
+      "distance": 287.12,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_144",
+      "target": "barbelin_f1_entrance",
+      "distance": 248.12,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_144A",
+      "target": "barbelin_f1_entrance",
+      "distance": 333.78,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_144B",
+      "target": "barbelin_f1_entrance",
+      "distance": 344.85,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_144C",
+      "target": "barbelin_f1_entrance",
+      "distance": 340.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_146",
+      "target": "barbelin_f1_entrance",
+      "distance": 215.69,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211",
+      "target": "barbelin_f2_hall_w",
+      "distance": 80.98,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211A",
+      "target": "barbelin_f2_hall_w",
+      "distance": 96.84,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211B",
+      "target": "barbelin_f2_hall_w",
+      "distance": 109.33,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211C",
+      "target": "barbelin_f2_hall_w",
+      "distance": 107.1,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211D",
+      "target": "barbelin_f2_hall_w",
+      "distance": 117.88,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211E",
+      "target": "barbelin_f2_hall_w",
+      "distance": 132.13,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211F",
+      "target": "barbelin_f2_hall_c",
+      "distance": 115.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211G",
+      "target": "barbelin_f2_hall_c",
+      "distance": 123.92,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211H",
+      "target": "barbelin_f2_hall_c",
+      "distance": 110.43,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211J",
+      "target": "barbelin_f2_hall_c",
+      "distance": 105.61,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211K",
+      "target": "barbelin_f2_hall_c",
+      "distance": 87.07,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211L",
+      "target": "barbelin_f2_hall_c",
+      "distance": 66.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211M",
+      "target": "barbelin_f2_hall_c",
+      "distance": 64.32,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211N",
+      "target": "barbelin_f2_hall_c",
+      "distance": 71.79,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211P",
+      "target": "barbelin_f2_hall_c",
+      "distance": 63.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211Q",
+      "target": "barbelin_f2_hall_c",
+      "distance": 90.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211R",
+      "target": "barbelin_f2_hall_w",
+      "distance": 99.04,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211S",
+      "target": "barbelin_f2_hall_w",
+      "distance": 81.92,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211T",
+      "target": "barbelin_f2_hall_w",
+      "distance": 69.92,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_211U",
+      "target": "barbelin_f2_hall_w",
+      "distance": 64.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_220",
+      "target": "barbelin_f2_hall_w",
+      "distance": 209.28,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222",
+      "target": "barbelin_f2_hall_w",
+      "distance": 281.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222A",
+      "target": "barbelin_f2_hall_w",
+      "distance": 302.52,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222B",
+      "target": "barbelin_f2_hall_w",
+      "distance": 452.34,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222C",
+      "target": "barbelin_f2_hall_w",
+      "distance": 397.79,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222D",
+      "target": "barbelin_f2_hall_w",
+      "distance": 365.89,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222E",
+      "target": "barbelin_f2_hall_w",
+      "distance": 328.84,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222F",
+      "target": "barbelin_f2_hall_w",
+      "distance": 299.11,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222G",
+      "target": "barbelin_f2_hall_w",
+      "distance": 315.83,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222H",
+      "target": "barbelin_f2_hall_w",
+      "distance": 329.16,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222J",
+      "target": "barbelin_f2_hall_w",
+      "distance": 341.19,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222K",
+      "target": "barbelin_f2_hall_w",
+      "distance": 347.13,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222L",
+      "target": "barbelin_f2_hall_w",
+      "distance": 330.72,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222M",
+      "target": "barbelin_f2_hall_w",
+      "distance": 311.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222N",
+      "target": "barbelin_f2_hall_w",
+      "distance": 273.83,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222P",
+      "target": "barbelin_f2_hall_w",
+      "distance": 258.56,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222Q",
+      "target": "barbelin_f2_hall_w",
+      "distance": 239.09,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222R",
+      "target": "barbelin_f2_hall_w",
+      "distance": 227.85,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222S",
+      "target": "barbelin_f2_hall_w",
+      "distance": 235.89,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_222T",
+      "target": "barbelin_f2_hall_w",
+      "distance": 253.56,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_224",
+      "target": "barbelin_f2_hall_w",
+      "distance": 342.83,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_225",
+      "target": "barbelin_f2_hall_w",
+      "distance": 168.11,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_226",
+      "target": "barbelin_f2_hall_w",
+      "distance": 319.62,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_226A",
+      "target": "barbelin_f2_hall_w",
+      "distance": 349.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_226B",
+      "target": "barbelin_f2_hall_w",
+      "distance": 366.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_226C",
+      "target": "barbelin_f2_hall_w",
+      "distance": 327.45,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_227",
+      "target": "barbelin_f2_hall_e",
+      "distance": 323.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_228",
+      "target": "barbelin_f2_hall_w",
+      "distance": 282.45,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_230",
+      "target": "barbelin_f2_hall_w",
+      "distance": 319.56,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_230A",
+      "target": "barbelin_f2_hall_w",
+      "distance": 357.9,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_230B",
+      "target": "barbelin_f2_hall_w",
+      "distance": 351.31,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_230C",
+      "target": "barbelin_f2_hall_w",
+      "distance": 318.38,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_232",
+      "target": "barbelin_f2_hall_w",
+      "distance": 326.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_232A",
+      "target": "barbelin_f2_hall_w",
+      "distance": 368.74,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_234",
+      "target": "barbelin_f2_hall_w",
+      "distance": 335.62,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_236",
+      "target": "barbelin_f2_hall_w",
+      "distance": 332.93,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_236A",
+      "target": "barbelin_f2_hall_c",
+      "distance": 339.53,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_236B",
+      "target": "barbelin_f2_hall_c",
+      "distance": 360.43,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_236C",
+      "target": "barbelin_f2_hall_w",
+      "distance": 370.95,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_238",
+      "target": "barbelin_f2_hall_c",
+      "distance": 320.54,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_238A",
+      "target": "barbelin_f2_hall_c",
+      "distance": 360.78,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_238B",
+      "target": "barbelin_f2_hall_c",
+      "distance": 354.31,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_238C",
+      "target": "barbelin_f2_hall_c",
+      "distance": 324.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_240",
+      "target": "barbelin_f2_hall_c",
+      "distance": 318.61,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244",
+      "target": "barbelin_f2_hall_c",
+      "distance": 389.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244A",
+      "target": "barbelin_f2_hall_c",
+      "distance": 321.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244B",
+      "target": "barbelin_f2_hall_c",
+      "distance": 414.66,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244C",
+      "target": "barbelin_f2_hall_c",
+      "distance": 415.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244D",
+      "target": "barbelin_f2_hall_c",
+      "distance": 400.89,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244E",
+      "target": "barbelin_f2_hall_c",
+      "distance": 374.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_244F",
+      "target": "barbelin_f2_hall_c",
+      "distance": 355.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_246",
+      "target": "barbelin_f2_hall_c",
+      "distance": 283.46,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_247",
+      "target": "barbelin_f2_hall_e",
+      "distance": 213.66,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_253",
+      "target": "barbelin_f2_hall_e",
+      "distance": 220.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_255",
+      "target": "barbelin_f2_hall_e",
+      "distance": 224.34,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_257",
+      "target": "barbelin_f2_hall_e",
+      "distance": 225.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_259",
+      "target": "barbelin_f2_hall_e",
+      "distance": 226.31,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_263",
+      "target": "barbelin_f2_hall_e",
+      "distance": 230.36,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_264",
+      "target": "barbelin_f2_hall_e",
+      "distance": 206.57,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_265",
+      "target": "barbelin_f2_hall_e",
+      "distance": 153.21,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_273",
+      "target": "barbelin_f2_hall_e",
+      "distance": 236.74,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_273B",
+      "target": "barbelin_f2_hall_e",
+      "distance": 156.21,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_273C",
+      "target": "barbelin_f2_hall_e",
+      "distance": 184.55,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_273D",
+      "target": "barbelin_f2_hall_e",
+      "distance": 207.25,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f3_M347A",
+      "target": "barbelin_f3_hall_c",
+      "distance": 215.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f3_M347B",
+      "target": "barbelin_f3_hall_c",
+      "distance": 238.18,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_332",
+      "target": "barbelin_f4_hall_e",
+      "distance": 636.38,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_349",
+      "target": "barbelin_f4_hall_e",
+      "distance": 191.75,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_352",
+      "target": "barbelin_f4_hall_e",
+      "distance": 229.29,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_353",
+      "target": "barbelin_f4_hall_e",
+      "distance": 181.64,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_354",
+      "target": "barbelin_f4_hall_e",
+      "distance": 237.56,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_356",
+      "target": "barbelin_f4_hall_e",
+      "distance": 237.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_357",
+      "target": "barbelin_f4_hall_e",
+      "distance": 205.06,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_361",
+      "target": "barbelin_f4_hall_e",
+      "distance": 195.16,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_G10",
+      "target": "bellarmine_f0_hall_e",
+      "distance": 27.92,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_G14",
+      "target": "bellarmine_f0_hall_e",
+      "distance": 85.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_G30",
+      "target": "bellarmine_f0_hall_e",
+      "distance": 300.05,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_G50",
+      "target": "bellarmine_f0_hall_w",
+      "distance": 217.1,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_G61",
+      "target": "bellarmine_f0_hall_w",
+      "distance": 81.15,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_101C",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 367.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_102C",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 270.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_105A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 151.12,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_105B",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 119.81,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_106A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 81.14,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_107A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 35.87,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_108A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 12.51,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_109A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 52.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_110A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 95.66,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_111A",
+      "target": "bellarmine_f1_hall_e",
+      "distance": 140.27,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true

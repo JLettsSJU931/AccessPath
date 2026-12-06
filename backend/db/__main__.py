@@ -5,7 +5,9 @@
     python -m db close merion_f2_elev          # close a node (elevator out of service)
     python -m db close merion_f1_hall_nw merion_f1_hall_ne   # close the edge between two nodes
     python -m db open merion_f2_elev           # reopen it (same arguments as close)
-    python -m db route merion_f1_entrance merion_f3_hall_nw --accessible   # route using DB data
+
+To find a route using the database, use the routing command with --db:
+    python -m routing merion_f1_entrance merion_f3_hall_nw --accessible --db
 """
 
 import argparse
@@ -53,10 +55,6 @@ def main(argv=None) -> int:
     for name in ("close", "open"):
         sp = sub.add_parser(name, help=f"{name} a node (1 id) or an edge (2 ids)")
         sp.add_argument("ids", nargs="+", metavar="NODE_ID")
-    rp = sub.add_parser("route", help="find a route using the database graph")
-    rp.add_argument("start")
-    rp.add_argument("goal")
-    rp.add_argument("--accessible", action="store_true")
     args = p.parse_args(argv)
 
     if args.cmd == "seed":
@@ -69,19 +67,6 @@ def main(argv=None) -> int:
         if len(args.ids) > 2:
             p.error("give 1 node id, or 2 node ids for an edge")
         set_active(args.ids, args.cmd == "open")
-    elif args.cmd == "route":
-        from routing import RouteError, find_route
-        from .loader import load_graph
-        try:
-            r = find_route(load_graph(), args.start, args.goal, accessible=args.accessible)
-        except RouteError as e:
-            sys.exit(f"Error: {e}")
-        if not r["found"]:
-            print("No route found.")
-            return 1
-        for i, step in enumerate(r["directions"], 1):
-            print(f"{i}. {step}")
-        print(f"\nDistance: {r['distance']}")
     return 0
 
 

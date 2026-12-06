@@ -4,6 +4,7 @@
     python -m routing merion_f1_entrance merion_f3_hall_nw --accessible
     python -m routing merion_f1_entrance merion_f3_hall_nw --accessible --block merion_f1_elev
     python -m routing --list merion          # list node ids containing "merion"
+    python -m routing merion_f1_entrance merion_f3_hall_nw --accessible --db   # use the database
 """
 
 import argparse  # reads the words typed after "python -m routing"
@@ -20,11 +21,19 @@ def main(argv=None) -> int:
     p.add_argument("--dijkstra", action="store_true", help="use Dijkstra instead of A*")
     p.add_argument("--block", action="append", default=[], metavar="NODE_ID",
                    help="block a node for this route (repeatable)")  # can be given more than once
-    p.add_argument("--graph", help="path to campus_graph.json")  # use a different graph file
+    source = p.add_mutually_exclusive_group()  # load the graph from a file OR the database, not both
+    source.add_argument("--graph", help="path to campus_graph.json")  # use a different graph file
+    source.add_argument("--db", action="store_true",
+                        help="load the graph from the PostGIS database (see db/README.md)")
     p.add_argument("--list", metavar="TEXT", help="list node ids containing TEXT")  # search mode
     args = p.parse_args(argv)  # read what the user typed
 
-    graph = CampusGraph.from_json(args.graph)  # load the campus graph
+    if args.db:  # read nodes/edges from the database (closed elevators etc. are avoided)
+        graph = _graph_from_db()
+        if graph is None:  # couldn't connect; the error was already printed
+            return 3  # exit code 3 = database problem
+    else:
+        graph = CampusGraph.from_json(args.graph)  # load the campus graph from the JSON file
 
     if args.list is not None:  # user wants to search node ids
         for nid, n in graph.nodes.items():  # every node
@@ -51,6 +60,25 @@ def main(argv=None) -> int:
     print(f"\nDistance: {r['distance']}  |  nodes on path: {len(r['path'])}"
           f"  |  nodes expanded: {r['nodes_expanded']}")  # summary line
     return 0  # exit code 0 = success
+
+
+def _graph_from_db():
+    """Load the graph from the database, or print what's wrong and return None."""
+    try:
+        from db import database_url, load_graph  # only needed with --db, so imported here
+    except ImportError:  # psycopg isn't installed
+        print("Error: the database driver isn't installed. Run: pip install -r requirements.txt",
+              file=sys.stderr)
+        return None
+    try:
+        return load_graph()  # read nodes and edges from PostGIS
+    except Exception as e:  # database not running, wrong port/password, or not seeded
+        where = database_url().rsplit("@", 1)[-1]  # host:port/name, without the password
+        print(f"Error: couldn't load the graph from the database at {where}.\n"
+              f"  Is it running? (docker compose up -d)  Is it seeded? (python -m db seed)\n"
+              f"  Details: {str(e).strip().splitlines()[0] if str(e).strip() else type(e).__name__}",
+              file=sys.stderr)
+        return None
 
 
 if __name__ == "__main__":  # only runs when started from the terminal

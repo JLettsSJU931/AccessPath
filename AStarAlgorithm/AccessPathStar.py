@@ -3,6 +3,7 @@ import tkinter as tk
 from queue import PriorityQueue
 import heapq
 import math
+import json
 
 class Cell:
     #### Initially, all maze cells have g() = inf and h() = 0
@@ -539,6 +540,20 @@ class AStar_AP:
 #### Modify the wall cells to experiment with different maze
 #### configurations.
 ############################################################
+map_id = input("Input map ID:")
+linestr = []
+nodes = []
+with open("backend\data\processed\campus_graph.json", "r", encoding="utf-8") as file:
+    data = json.load(file)
+nodes = data["nodes"]
+map = ""
+floor = 0
+for i in range(len(nodes)):
+    if nodes[i]["id"] == map_id:
+        map = nodes[i]["building"]
+        floor = nodes[i]["floor"]
+print(map)
+print(floor)
 map = [
      [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
      [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1],
@@ -605,9 +620,8 @@ priority_map = [
 ############################################################
 root = tk.Tk()
 root.title("A* AccessPath")
-
-game = AStar_AP(root, map, priority_map)
-root.bind("<KeyPress>", game.move_agent)
-root.bind("<Button-1>", game.change_wall)
+# game = AStar_AP(root, map, priority_map)
+# root.bind("<KeyPress>", game.move_agent)
+# root.bind("<Button-1>", game.change_wall)
 
 root.mainloop()

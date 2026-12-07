@@ -34,6 +34,7 @@ export default function App() {
   const [route, setRoute] = useState(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+  const [activeNodeId, setActiveNodeId] = useState(null)
 
   // --------------------------------
   // LOAD INITIAL BACKEND DATA
@@ -124,7 +125,9 @@ export default function App() {
           algorithm,
           avoid
         })
-
+        console.log('Full route response:', result)
+        console.log('Directions:', result.directions)
+        console.log('Direction node IDs:', result.direction_node_ids)
         if (!cancelled) {
           setRoute(result)
         }
@@ -189,7 +192,16 @@ export default function App() {
       'Barrier reporting will be implemented in a future step.'
     )
   }
+  function handleActiveNodeChange(nodeId) {
+    setActiveNodeId(nodeId)
 
+    const node = nodes.find(item => item.id === nodeId)
+
+   if (!node) return
+
+    setSelectedBuilding(node.building)
+    setSelectedFloor(node.floor)
+}
   // --------------------------------
   // RENDER APPLICATION
   // --------------------------------
@@ -211,6 +223,7 @@ export default function App() {
         loading={loading}
         closures={closures}
         onReportBarrier={handleReportBarrier}
+        onActiveNodeChange={handleActiveNodeChange}
       />
 
       <main className="main-content">
@@ -248,7 +261,7 @@ export default function App() {
 
           <div className="toolbar-group">
             <label htmlFor="building-select">
-              Building
+              Building: 
             </label>
 
             <select
@@ -270,7 +283,7 @@ export default function App() {
 
           <div className="toolbar-group">
             <label htmlFor="floor-select">
-              Floor
+              Floor: 
             </label>
 
             <select
@@ -315,7 +328,8 @@ export default function App() {
               closures={closures}
               start={start}
               goal={goal}
-/>
+              activeNodeId={activeNodeId}
+            />
           ) : (
             <div className="map-placeholder">
               {buildings.length === 0
@@ -334,11 +348,11 @@ export default function App() {
             </span>
 
             <span>
-              Connections: {health.edges}
+              - -Connections: {health.edges}
             </span>
 
             <span>
-              Active Closures: {health.closures}
+              - -Active Closures: {health.closures}
             </span>
           </footer>
         )}

@@ -40,6 +40,7 @@ class Route(BaseModel):
     path: list[Node]  # every stop from start to goal, with positions for drawing
     edges: list[str]  # type of each hop between consecutive path nodes ("hallway", "elevator", ...)
     directions: list[str]  # human-readable steps
+    direction_node_ids: list[str] = []
     nodes_expanded: int  # how much searching it took (A* vs Dijkstra comparison)
 
 

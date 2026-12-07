@@ -87,7 +87,11 @@ function LocationSearch({
 
 
 // Route directions
-function RouteDirections({ route, loading }) {
+function RouteDirections({
+  route,
+  loading,
+  onActiveNodeChange
+}) {
   const [currentStep, setCurrentStep] = useState(0)
 
   const directions = route?.directions || []
@@ -138,7 +142,13 @@ function RouteDirections({ route, loading }) {
                 className={`direction-step ${
                   currentStep === index ? 'active-step' : ''
                 }`}
-                onClick={() => setCurrentStep(index)}
+                onClick={() => {
+                  setCurrentStep(index)
+
+                  onActiveNodeChange?.(
+                    route.direction_node_ids?.[index] ?? null
+                  )
+                }}
               >
                 <strong>Step {index + 1}:</strong>
                 <span>{direction}</span>
@@ -149,10 +159,16 @@ function RouteDirections({ route, loading }) {
           <div className="direction-navigation">
             <button
               type="button"
-              disabled={currentStep === 0}
-              onClick={() =>
-                setCurrentStep(step => step - 1)
-              }
+              disabled={currentStep <= 0}
+              onClick={() => {
+                const previousStep = Math.max(0, currentStep - 1)
+                setCurrentStep(previousStep)
+
+                const nodeId = route.direction_node_ids?.[previousStep] ?? null
+                onActiveNodeChange?.(nodeId)
+
+                console.log('Previous step:', previousStep, 'Node:', nodeId)
+              }}
             >
               ← Back
             </button>
@@ -163,10 +179,16 @@ function RouteDirections({ route, loading }) {
 
             <button
               type="button"
-              disabled={currentStep === directions.length - 1}
-              onClick={() =>
-                setCurrentStep(step => step + 1)
-              }
+              disabled={currentStep >= directions.length - 1}
+              onClick={() => {
+                const nextStep = Math.min(directions.length - 1, currentStep + 1)
+                setCurrentStep(nextStep)
+
+                const nodeId = route.direction_node_ids?.[nextStep] ?? null
+                onActiveNodeChange?.(nodeId)
+
+                console.log('Next step:', nextStep, 'Node:', nodeId)
+              }}
             >
               Next →
             </button>
@@ -196,7 +218,8 @@ export default function Sidebar({
   loading = false,
 
   closures = [],
-  onReportBarrier
+  onReportBarrier,
+  onActiveNodeChange
 }) {
   const startNode = nodes.find(node => node.id === start)
   const goalNode = nodes.find(node => node.id === goal)
@@ -321,9 +344,9 @@ export default function Sidebar({
 
       {/* Route Directions */}
       <RouteDirections
-        key={route?.path?.map(node => node.id).join('-') || 'no-route'}
         route={route}
         loading={loading}
+        onActiveNodeChange={onActiveNodeChange}
       />
 
       {/* Current Closures */}

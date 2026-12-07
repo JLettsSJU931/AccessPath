@@ -298,7 +298,7 @@ export default function Sidebar({
         </div>
 
         <div className="legend-item">
-          <span className="legend-marker closed-marker">●</span>
+          <span className="legend-marker closed-marker">✕</span>
           <span>Closed Location</span>
         </div>
       </section>

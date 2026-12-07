@@ -225,11 +225,13 @@ export default function CampusMap({
                 const isOnRoute = routeIds.has(node.id)
                 const isClosed = isNodeClosed(node)
                 const isHovered = hoveredNode?.id === node.id
-                const isWaypoint = node.type === 'hallway'
+                const isWaypoint = node.type === 'hallway' || node.type === 'waypoint'
+                const isStairs = node.type === 'stairs'
                 const isTransition =
                   node.type === 'elevator' ||
                   node.type === 'ramp' ||
-                  node.type === 'entrance'
+                  node.type === 'entrance' ||
+                  isStairs
 
                 if (
                   !showGraphMesh &&
@@ -262,14 +264,18 @@ export default function CampusMap({
                   fill = '#2563eb'
                   opacity = 1
                   radius = isWaypoint ? 3.5 : 6.5
+                } else if (isStairs) {
+                  fill = '#d97706'
+                  opacity = 0.9
+                  radius = 5.5
                 } else if (isTransition) {
                   fill = '#4f46e5'
                   opacity = 0.9
                   radius = 6
                 } else if (isWaypoint) {
-                  fill = '#94a3b8'
-                  opacity = 0.45
-                  radius = 2.5
+                  fill = '#0d9488'
+                  opacity = 0.9
+                  radius = 4.5
                 }
 
                 if (isHovered) {

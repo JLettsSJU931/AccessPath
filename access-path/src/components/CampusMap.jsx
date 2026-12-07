@@ -172,22 +172,12 @@ export default function CampusMap({
       )}
 
       <div className="map-canvas">
-
-        {/* Floor plan image determines the map's aspect ratio */}
-        {planUrl ? (
+        <div className={building === "Bellarmine" ? "map-rotated" : ""}>
           <img
             src={planUrl}
-            alt={`${building} floor ${floor}`}
             className="floor-plan-image"
+            alt={`${building} floor ${floor}`}
           />
-        ) : (
-          <div className="missing-floor-plan">
-            No floor-plan image is available for this floor.
-          </div>
-        )}
-
-        {/* Overlay fills the exact same displayed area as the image */}
-        {planUrl && (
           <svg
             className="map-overlay"
             viewBox="0 0 1000 1000"
@@ -241,7 +231,15 @@ export default function CampusMap({
                 }
 
                 return (
-                  <g key={node.id} className="map-node">
+                  <g
+                    key={node.id}
+                    className="map-node"
+                    transform={
+                      building === "Bellarmine"
+                        ? `rotate(90 ${node.canvas_x} ${node.canvas_y})`
+                        : undefined
+                    }
+                  >
                     {isActive && (
                       <circle
                         cx={node.canvas_x}
@@ -252,14 +250,15 @@ export default function CampusMap({
                         strokeWidth="4"
                       />
                     )}
-                    <circle
-                      cx={node.canvas_x}
-                      cy={node.canvas_y}
-                      r={isStart || isGoal ? 12 : 7}
-                      fill={fill}
-                      stroke="#ffffff"
-                      strokeWidth="2"
-                    />
+
+                  <circle
+                    cx={node.canvas_x}
+                    cy={node.canvas_y}
+                    r={isStart || isGoal ? 12 : 7}
+                    fill={fill}
+                    stroke="#ffffff"
+                    strokeWidth="2"
+                />
 
                     <title>
                       {node.label}
@@ -270,7 +269,7 @@ export default function CampusMap({
               })}
             </g>
           </svg>
-        )}
+        
 
         {/* Map labels */}
         {planUrl && (
@@ -296,5 +295,6 @@ export default function CampusMap({
         )}
       </div>
     </div>
+  </div>
   )
 }

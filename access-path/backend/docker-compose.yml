@@ -1,0 +1,19 @@
+
+services:
+  db:
+    build:
+      context: ./db
+      dockerfile: Dockerfile
+    container_name: accesspath-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: accesspath
+      POSTGRES_USER: accesspath
+      POSTGRES_PASSWORD: accesspath
+    ports:
+      - "5433:5432"
+    volumes:
+      - accesspath_data:/var/lib/postgresql/data
+
+volumes:
+  accesspath_data:

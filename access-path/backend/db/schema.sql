@@ -85,3 +85,26 @@ CREATE VIEW closures AS
 SELECT 'node' AS kind, id AS what, label AS description FROM nodes WHERE NOT is_active
 UNION ALL
 SELECT 'edge', source || ' <-> ' || target, edge_type::text FROM edges WHERE NOT is_active;
+
+------------- hazard detection ----------
+
+-- Create the hazards table (stores live student reports of broken elevators or blocked paths)
+CREATE TABLE hazards (
+    id               serial   PRIMARY KEY, -- increment id for each hazard report
+    building         text     NOT NULL,    -- building where hazard reported
+    floor            smallint NOT NULL,    -- floor number where hazard reported
+    hazard_type      text     NOT NULL,    -- hazard type (broken_elevator, blocked_entrance, construction)
+    description      text,                 -- optional note written by student
+    canvas_x         double precision NOT NULL, -- X coordinate on floor
+    canvas_y         double precision NOT NULL, -- Y coordinate on floor
+    plan_geom        geometry(Point, 0) -- convert coordinates into PostGIS point
+                     GENERATED ALWAYS AS (ST_SetSRID(ST_MakePoint(canvas_x, canvas_y), 0)) STORED,
+    affected_node_id text     REFERENCES nodes(id) ON DELETE SET NULL, -- Stores the ID of the closest node that got disabled by this hazard
+    status           text     NOT NULL DEFAULT 'active',  -- hazard status
+    created_at       timestamp DEFAULT CURRENT_TIMESTAMP, -- date and time hazard was reported
+    resolved_at      timestamp,                           -- date and time hazard was resolved  
+    FOREIGN KEY (building, floor) REFERENCES floors(building, floor) ON DELETE CASCADE -- check if hazard's building and floor exist in the floors table
+);
+
+CREATE INDEX hazards_status_idx ON hazards (status, building, floor); -- speeds up querying active hazards on a specific building and floor
+CREATE INDEX hazards_geom_idx ON hazards USING gist (plan_geom);      -- speeds up finding the closest node or elevator to a hazard report

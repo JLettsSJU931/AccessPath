@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react'
 import { getFloorEdges } from '../services/api'
 
@@ -15,8 +14,9 @@ export default function CampusMap({
   const [edges, setEdges] = useState([])
   const [loading, setLoading] = useState(false)
   const [mapError, setMapError] = useState('')
+  const [showGraphMesh, setShowGraphMesh] = useState(false)
+  const [hoveredNode, setHoveredNode] = useState(null)
 
-  // Load connections for the selected building and floor
   useEffect(() => {
     let cancelled = false
 
@@ -31,7 +31,6 @@ export default function CampusMap({
 
       try {
         const data = await getFloorEdges(building, floor)
-
         if (!cancelled) {
           setEdges(data.features || [])
         }
@@ -48,72 +47,71 @@ export default function CampusMap({
     }
 
     loadEdges()
-
     return () => {
       cancelled = true
     }
   }, [building, floor])
 
-  // Only display nodes belonging to the selected floor
-  const floorNodes = nodes.filter(node =>
-    node.building === building &&
-    node.floor === floor
+  useEffect(() => {
+    setHoveredNode(null)
+  }, [building, floor])
+
+  const floorNodes = nodes.filter(
+    node => node.building === building && node.floor === floor
   )
 
-  // Determine which nodes are part of the calculated route
   const routeNodes = route?.found ? route.path || [] : []
-
   const routeIds = new Set(routeNodes.map(node => node.id))
 
-  // Build route segments between consecutive nodes
   const routeSegments = routeNodes
     .slice(0, -1)
     .map((node, index) => ({
       from: node,
       to: routeNodes[index + 1]
     }))
-    .filter(({ from, to }) =>
-      from.building === building &&
-      from.floor === floor &&
-      to.building === building &&
-      to.floor === floor
+    .filter(
+      ({ from, to }) =>
+        from.building === building &&
+        from.floor === floor &&
+        to.building === building &&
+        to.floor === floor
     )
 
-  // Determine whether a node has been closed
   function isNodeClosed(node) {
     return (
       node.is_active === false ||
-      closures.some(closure =>
-        closure.kind === 'node' &&
-        closure.what === node.id
+      closures.some(
+        closure => closure.kind === 'node' && closure.what === node.id
       )
     )
   }
 
-  // Draw GeoJSON LineString and MultiLineString connections
+  function formatNodeType(type) {
+    if (!type) return 'Location'
+    return type.charAt(0).toUpperCase() + type.slice(1).replace('_', ' ')
+  }
+
   function renderEdge(feature, index) {
     const geometry = feature.geometry
-
     if (!geometry) return null
 
     const lines =
       geometry.type === 'LineString'
-      ? [geometry.coordinates]
-      : geometry.type === 'MultiLineString'
-      ? geometry.coordinates
-      : null
+        ? [geometry.coordinates]
+        : geometry.type === 'MultiLineString'
+        ? geometry.coordinates
+        : null
 
     if (!lines) return null
 
     return lines.map((line, lineIndex) => (
       <polyline
         key={`${index}-${lineIndex}`}
-        points={line
-          .map(([x, y]) => `${x},${y}`)
-          .join(' ')}
+        points={line.map(([x, y]) => `${x},${y}`).join(' ')}
         fill="none"
         stroke="#94a3b8"
-        strokeWidth="2.5"
+        strokeOpacity="0.25"
+        strokeWidth="1.2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -136,11 +134,30 @@ export default function CampusMap({
           <p>Floor {floor}</p>
         </div>
 
-        {loading && (
-          <span className="map-loading">
-            Loading map connections...
-          </span>
-        )}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+          {loading && (
+            <span className="map-loading">
+              Loading map connections...
+            </span>
+          )}
+          <label
+            style={{
+              fontSize: '0.82rem',
+              color: '#475569',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.35rem',
+              cursor: 'pointer'
+            }}
+          >
+            <input
+              type="checkbox"
+              checked={showGraphMesh}
+              onChange={e => setShowGraphMesh(e.target.checked)}
+            />
+            Show Graph Mesh
+          </label>
+        </div>
       </div>
 
       {mapError && (
@@ -150,8 +167,6 @@ export default function CampusMap({
       )}
 
       <div className="map-canvas">
-
-        {/* Floor plan image determines the map's aspect ratio */}
         {planUrl ? (
           <img
             src={planUrl}
@@ -164,7 +179,6 @@ export default function CampusMap({
           </div>
         )}
 
-        {/* Overlay fills the exact same displayed area as the image */}
         {planUrl && (
           <svg
             className="map-overlay"
@@ -173,64 +187,147 @@ export default function CampusMap({
             role="img"
             aria-label={`${building} floor ${floor} navigation map`}
           >
-            {/* Hallways and floor connections */}
-            <g className="map-edges">
-              {edges.map((feature, index) =>
-                renderEdge(feature, index)
-              )}
-            </g>
+            {showGraphMesh && (
+              <g className="map-edges">
+                {edges.map((feature, index) => renderEdge(feature, index))}
+              </g>
+            )}
 
-            {/* Highlighted route */}
             <g className="route-lines">
               {routeSegments.map(({ from, to }, index) => (
-                <line
-                  key={index}
-                  x1={from.canvas_x}
-                  y1={from.canvas_y}
-                  x2={to.canvas_x}
-                  y2={to.canvas_y}
-                  stroke="#2563eb"
-                  strokeWidth="12"
-                  strokeLinecap="round"
-                />
+                <g key={index}>
+                  <line
+                    x1={from.canvas_x}
+                    y1={from.canvas_y}
+                    x2={to.canvas_x}
+                    y2={to.canvas_y}
+                    stroke="#ffffff"
+                    strokeWidth="12"
+                    strokeLinecap="round"
+                  />
+                  <line
+                    x1={from.canvas_x}
+                    y1={from.canvas_y}
+                    x2={to.canvas_x}
+                    y2={to.canvas_y}
+                    stroke="#2563eb"
+                    strokeWidth="7.5"
+                    strokeLinecap="round"
+                  />
+                </g>
               ))}
             </g>
 
-            {/* Campus locations */}
             <g className="map-nodes">
               {floorNodes.map(node => {
                 const isStart = node.id === start
                 const isGoal = node.id === goal
                 const isOnRoute = routeIds.has(node.id)
                 const isClosed = isNodeClosed(node)
+                const isHovered = hoveredNode?.id === node.id
+                const isWaypoint = node.type === 'hallway'
+                const isTransition =
+                  node.type === 'elevator' ||
+                  node.type === 'ramp' ||
+                  node.type === 'entrance'
+
+                if (
+                  !showGraphMesh &&
+                  !isStart &&
+                  !isGoal &&
+                  !isOnRoute &&
+                  !isClosed &&
+                  !isTransition
+                ) {
+                  return null
+                }
 
                 let fill = '#64748b'
+                let opacity = 0.85
+                let radius = 4.5
 
                 if (isClosed) {
                   fill = '#dc2626'
+                  opacity = 1
+                  radius = 9.5
                 } else if (isStart) {
                   fill = '#16a34a'
+                  opacity = 1
+                  radius = 10
                 } else if (isGoal) {
                   fill = '#dc2626'
+                  opacity = 1
+                  radius = 10
                 } else if (isOnRoute) {
                   fill = '#2563eb'
+                  opacity = 1
+                  radius = isWaypoint ? 3.5 : 6.5
+                } else if (isTransition) {
+                  fill = '#4f46e5'
+                  opacity = 0.9
+                  radius = 6
+                } else if (isWaypoint) {
+                  fill = '#94a3b8'
+                  opacity = 0.45
+                  radius = 2.5
+                }
+
+                if (isHovered) {
+                  radius += 2.5
+                  opacity = 1
                 }
 
                 return (
-                  <g key={node.id} className="map-node">
+                  <g
+                    key={node.id}
+                    className="map-node"
+                    style={{ pointerEvents: 'auto', cursor: 'pointer' }}
+                    onMouseEnter={() => setHoveredNode(node)}
+                    onMouseLeave={() => setHoveredNode(null)}
+                  >
+                    {/* Invisible larger hit target so small dots are easy to hover */}
                     <circle
                       cx={node.canvas_x}
                       cy={node.canvas_y}
-                      r={isStart || isGoal ? 12 : 7}
-                      fill={fill}
-                      stroke="#ffffff"
-                      strokeWidth="2"
+                      r={Math.max(radius + 6, 10)}
+                      fill="transparent"
                     />
-
-                    <title>
-                      {node.label}
-                      {isClosed ? ' (Closed)' : ''}
-                    </title>
+                    {(isStart || isGoal || isClosed || isHovered) && (
+                      <circle
+                        cx={node.canvas_x}
+                        cy={node.canvas_y}
+                        r={radius + 4}
+                        fill="none"
+                        stroke={isHovered && !isStart && !isGoal && !isClosed ? '#0f172a' : fill}
+                        strokeOpacity="0.4"
+                        strokeWidth="2.5"
+                      />
+                    )}
+                    <circle
+                      cx={node.canvas_x}
+                      cy={node.canvas_y}
+                      r={radius}
+                      fill={fill}
+                      fillOpacity={opacity}
+                      stroke="#ffffff"
+                      strokeWidth={isWaypoint && !isOnRoute ? '0.8' : '1.8'}
+                    />
+                    {isClosed && (
+                      <g stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round">
+                        <line
+                          x1={node.canvas_x - 4.5}
+                          y1={node.canvas_y - 4.5}
+                          x2={node.canvas_x + 4.5}
+                          y2={node.canvas_y + 4.5}
+                        />
+                        <line
+                          x1={node.canvas_x + 4.5}
+                          y1={node.canvas_y - 4.5}
+                          x2={node.canvas_x - 4.5}
+                          y2={node.canvas_y + 4.5}
+                        />
+                      </g>
+                    )}
                   </g>
                 )
               })}
@@ -238,7 +335,65 @@ export default function CampusMap({
           </svg>
         )}
 
-        {/* Map labels */}
+        {planUrl && hoveredNode && (
+          <div
+            style={{
+              position: 'absolute',
+              left: `${Math.min(Math.max(hoveredNode.canvas_x / 10, 12), 82)}%`,
+              top: `${Math.max(hoveredNode.canvas_y / 10 - 3, 6)}%`,
+              transform:
+                hoveredNode.canvas_y < 160
+                  ? 'translate(-50%, 16px)'
+                  : 'translate(-50%, -100%)',
+              background: 'rgba(15, 23, 42, 0.95)',
+              color: '#f8fafc',
+              padding: '8px 12px',
+              borderRadius: '8px',
+              boxShadow: '0 8px 20px rgba(0, 0, 0, 0.25)',
+              pointerEvents: 'none',
+              zIndex: 30,
+              minWidth: '175px',
+              fontSize: '0.8rem',
+              lineHeight: 1.4
+            }}
+          >
+            <div style={{ fontWeight: 700, fontSize: '0.88rem', color: '#ffffff' }}>
+              {hoveredNode.label}
+            </div>
+            <div style={{ color: '#cbd5e1', marginTop: '2px' }}>
+              {hoveredNode.building} • Floor {hoveredNode.floor} • {formatNodeType(hoveredNode.type)}
+            </div>
+            <div style={{ marginTop: '4px', display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+              <span
+                style={{
+                  padding: '1px 6px',
+                  borderRadius: '4px',
+                  fontSize: '0.72rem',
+                  fontWeight: 600,
+                  background: hoveredNode.accessible ? '#14532d' : '#78350f',
+                  color: hoveredNode.accessible ? '#86efac' : '#fde68a'
+                }}
+              >
+                {hoveredNode.accessible ? 'ADA Accessible' : 'Non-Accessible'}
+              </span>
+              {isNodeClosed(hoveredNode) && (
+                <span
+                  style={{
+                    padding: '1px 6px',
+                    borderRadius: '4px',
+                    fontSize: '0.72rem',
+                    fontWeight: 600,
+                    background: '#7f1d1d',
+                    color: '#fca5a5'
+                  }}
+                >
+                  Closed
+                </span>
+              )}
+            </div>
+          </div>
+        )}
+
         {planUrl && (
           <>
             <div className="map-label start-label">
@@ -257,9 +412,7 @@ export default function CampusMap({
       <div className="map-footer">
         <span>{floorNodes.length} locations</span>
         <span>{edges.length} map connections</span>
-        {route?.found && (
-          <span>{routeNodes.length} route stops</span>
-        )}
+        {route?.found && <span>{routeNodes.length} route stops</span>}
       </div>
     </div>
   )

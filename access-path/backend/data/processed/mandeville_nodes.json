@@ -1,13 +1,33 @@
 [
   {
+    "id": "mandeville_f1_103",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 103",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 101.64,
+    "canvas_y": 483.61
+  },
+  {
+    "id": "mandeville_f1_105",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 105",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 143.59,
+    "canvas_y": 483.36
+  },
+  {
     "id": "mandeville_f1_107",
     "building": "Mandeville",
     "floor": 1,
     "label": "Mandeville 107",
     "type": "room",
     "accessible": true,
-    "canvas_x": 233.18,
-    "canvas_y": 482.9
+    "canvas_x": 231.91,
+    "canvas_y": 483.61
   },
   {
     "id": "mandeville_f1_111",
@@ -16,8 +36,38 @@
     "label": "Mandeville 111",
     "type": "room",
     "accessible": true,
-    "canvas_x": 344.05,
-    "canvas_y": 483.33
+    "canvas_x": 344.57,
+    "canvas_y": 483.58
+  },
+  {
+    "id": "mandeville_f1_116",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 116",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 426.64,
+    "canvas_y": 546.95
+  },
+  {
+    "id": "mandeville_f1_118",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 118",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 452.3,
+    "canvas_y": 544.15
+  },
+  {
+    "id": "mandeville_f1_119",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 119",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 474.34,
+    "canvas_y": 549.71
   },
   {
     "id": "mandeville_f1_120",
@@ -30,6 +80,36 @@
     "canvas_y": 661.71
   },
   {
+    "id": "mandeville_f1_123",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 123",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 640.3,
+    "canvas_y": 372.2
+  },
+  {
+    "id": "mandeville_f1_138",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 138",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 618.75,
+    "canvas_y": 482.05
+  },
+  {
+    "id": "mandeville_f1_146",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 146",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 446.55,
+    "canvas_y": 666.46
+  },
+  {
     "id": "mandeville_f1_148",
     "building": "Mandeville",
     "floor": 1,
@@ -40,14 +120,144 @@
     "canvas_y": 669.2
   },
   {
+    "id": "mandeville_f1_149",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 149",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 404.28,
+    "canvas_y": 669.26
+  },
+  {
+    "id": "mandeville_f1_152",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 152",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 356.25,
+    "canvas_y": 645.09
+  },
+  {
+    "id": "mandeville_f1_153",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 153",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 332.4,
+    "canvas_y": 614.57
+  },
+  {
+    "id": "mandeville_f1_154",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 154",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 332.4,
+    "canvas_y": 645.86
+  },
+  {
     "id": "mandeville_f1_155",
     "building": "Mandeville",
     "floor": 1,
     "label": "Mandeville 155",
     "type": "room",
     "accessible": true,
-    "canvas_x": 330.96,
-    "canvas_y": 679.79
+    "canvas_x": 331.58,
+    "canvas_y": 679.69
+  },
+  {
+    "id": "mandeville_f1_160",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 160",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 229.44,
+    "canvas_y": 642.55
+  },
+  {
+    "id": "mandeville_f1_160b",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 160B",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 137.99,
+    "canvas_y": 608.98
+  },
+  {
+    "id": "mandeville_f1_161",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 161",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 189.31,
+    "canvas_y": 608.72
+  },
+  {
+    "id": "mandeville_f1_162",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 162",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 261.02,
+    "canvas_y": 608.98
+  },
+  {
+    "id": "mandeville_f1_163",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 163",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 310.53,
+    "canvas_y": 672.57
+  },
+  {
+    "id": "mandeville_f1_164",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 164",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 286.35,
+    "canvas_y": 672.31
+  },
+  {
+    "id": "mandeville_f1_165",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 165",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 262.83,
+    "canvas_y": 679.94
+  },
+  {
+    "id": "mandeville_f1_166",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 166",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 196.05,
+    "canvas_y": 661.12
+  },
+  {
+    "id": "mandeville_f1_167",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 167",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 159.21,
+    "canvas_y": 661.37
   },
   {
     "id": "mandeville_f1_168",
@@ -56,8 +266,118 @@
     "label": "Mandeville 168",
     "type": "room",
     "accessible": true,
-    "canvas_x": 118.4,
-    "canvas_y": 661.71
+    "canvas_x": 118.09,
+    "canvas_y": 661.37
+  },
+  {
+    "id": "mandeville_f1_170",
+    "building": "Mandeville",
+    "floor": 1,
+    "label": "Mandeville 170",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 69.74,
+    "canvas_y": 661.12
+  },
+  {
+    "id": "mandeville_f2_203",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 203",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 111.02,
+    "canvas_y": 500.91
+  },
+  {
+    "id": "mandeville_f2_204",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 204",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 162.17,
+    "canvas_y": 500.65
+  },
+  {
+    "id": "mandeville_f2_206a",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 206A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 208.55,
+    "canvas_y": 535.76
+  },
+  {
+    "id": "mandeville_f2_206b",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 206B",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 207.4,
+    "canvas_y": 498.87
+  },
+  {
+    "id": "mandeville_f2_206c",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 206C",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 206.41,
+    "canvas_y": 450.8
+  },
+  {
+    "id": "mandeville_f2_206d",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 206D",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 241.78,
+    "canvas_y": 450.8
+  },
+  {
+    "id": "mandeville_f2_206e",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 206E",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 243.09,
+    "canvas_y": 498.11
+  },
+  {
+    "id": "mandeville_f2_206f",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 206F",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 242.93,
+    "canvas_y": 535.25
+  },
+  {
+    "id": "mandeville_f2_207",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 207",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 278.62,
+    "canvas_y": 514.9
+  },
+  {
+    "id": "mandeville_f2_209",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 209",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 347.53,
+    "canvas_y": 514.39
   },
   {
     "id": "mandeville_f2_210",
@@ -66,8 +386,18 @@
     "label": "Mandeville 210",
     "type": "room",
     "accessible": true,
-    "canvas_x": 386.63,
-    "canvas_y": 515.48
+    "canvas_x": 386.35,
+    "canvas_y": 514.9
+  },
+  {
+    "id": "mandeville_f2_215",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 215",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 427.47,
+    "canvas_y": 549.96
   },
   {
     "id": "mandeville_f2_216",
@@ -76,8 +406,28 @@
     "label": "Mandeville 216",
     "type": "room",
     "accessible": true,
-    "canvas_x": 448.35,
-    "canvas_y": 550.68
+    "canvas_x": 448.03,
+    "canvas_y": 551.74
+  },
+  {
+    "id": "mandeville_f2_217",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 217",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 464.8,
+    "canvas_y": 530.67
+  },
+  {
+    "id": "mandeville_f2_218",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 218",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 494.08,
+    "canvas_y": 550.22
   },
   {
     "id": "mandeville_f2_220",
@@ -86,8 +436,18 @@
     "label": "Mandeville 220",
     "type": "room",
     "accessible": true,
-    "canvas_x": 629.2,
-    "canvas_y": 392.95
+    "canvas_x": 628.45,
+    "canvas_y": 393.82
+  },
+  {
+    "id": "mandeville_f2_221",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 221",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 676.15,
+    "canvas_y": 399.42
   },
   {
     "id": "mandeville_f2_222",
@@ -96,8 +456,8 @@
     "label": "Mandeville 222",
     "type": "room",
     "accessible": true,
-    "canvas_x": 658.45,
-    "canvas_y": 351.2
+    "canvas_x": 657.24,
+    "canvas_y": 351.34
   },
   {
     "id": "mandeville_f2_224",
@@ -106,8 +466,8 @@
     "label": "Mandeville 224",
     "type": "room",
     "accessible": true,
-    "canvas_x": 691.47,
-    "canvas_y": 351.71
+    "canvas_x": 691.12,
+    "canvas_y": 352.11
   },
   {
     "id": "mandeville_f2_225",
@@ -116,8 +476,148 @@
     "label": "Mandeville 225",
     "type": "room",
     "accessible": true,
-    "canvas_x": 706.59,
-    "canvas_y": 350.74
+    "canvas_x": 707.73,
+    "canvas_y": 351.09
+  },
+  {
+    "id": "mandeville_f2_227",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 227",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 721.55,
+    "canvas_y": 388.73
+  },
+  {
+    "id": "mandeville_f2_228",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 228",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 736.02,
+    "canvas_y": 351.34
+  },
+  {
+    "id": "mandeville_f2_229",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 229",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 752.63,
+    "canvas_y": 390.77
+  },
+  {
+    "id": "mandeville_f2_240",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 240",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 864.8,
+    "canvas_y": 350.07
+  },
+  {
+    "id": "mandeville_f2_241",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 241",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 884.7,
+    "canvas_y": 403.49
+  },
+  {
+    "id": "mandeville_f2_242",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 242",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 895.89,
+    "canvas_y": 352.36
+  },
+  {
+    "id": "mandeville_f2_244",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 244",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 914.31,
+    "canvas_y": 349.82
+  },
+  {
+    "id": "mandeville_f2_245",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 245",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 925.16,
+    "canvas_y": 409.08
+  },
+  {
+    "id": "mandeville_f2_246",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 246",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 942.6,
+    "canvas_y": 348.8
+  },
+  {
+    "id": "mandeville_f2_249",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 249",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 941.45,
+    "canvas_y": 497.35
+  },
+  {
+    "id": "mandeville_f2_250",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 250",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 937.83,
+    "canvas_y": 518.46
+  },
+  {
+    "id": "mandeville_f2_251",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 251",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 913.65,
+    "canvas_y": 528.6
+  },
+  {
+    "id": "mandeville_f2_252",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 252",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 895.23,
+    "canvas_y": 482.34
+  },
+  {
+    "id": "mandeville_f2_253",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 253",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 896.38,
+    "canvas_y": 530.67
   },
   {
     "id": "mandeville_f2_254",
@@ -126,8 +626,18 @@
     "label": "Mandeville 254",
     "type": "room",
     "accessible": true,
-    "canvas_x": 867.11,
-    "canvas_y": 496.67
+    "canvas_x": 865.46,
+    "canvas_y": 496.08
+  },
+  {
+    "id": "mandeville_f2_255",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 255",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 873.19,
+    "canvas_y": 529.14
   },
   {
     "id": "mandeville_f2_262",
@@ -136,8 +646,68 @@
     "label": "Mandeville 262",
     "type": "room",
     "accessible": true,
-    "canvas_x": 229.0,
-    "canvas_y": 638.47
+    "canvas_x": 828.13,
+    "canvas_y": 496.84
+  },
+  {
+    "id": "mandeville_f2_264",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 264",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 781.25,
+    "canvas_y": 476.24
+  },
+  {
+    "id": "mandeville_f2_266",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 266",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 759.05,
+    "canvas_y": 497.09
+  },
+  {
+    "id": "mandeville_f2_269",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 269",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 729.44,
+    "canvas_y": 496.08
+  },
+  {
+    "id": "mandeville_f2_270",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 270",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 726.48,
+    "canvas_y": 528.63
+  },
+  {
+    "id": "mandeville_f2_271",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 271",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 712.34,
+    "canvas_y": 496.08
+  },
+  {
+    "id": "mandeville_f2_272",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 272",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 711.84,
+    "canvas_y": 528.38
   },
   {
     "id": "mandeville_f2_274",
@@ -146,8 +716,58 @@
     "label": "Mandeville 274",
     "type": "room",
     "accessible": true,
-    "canvas_x": 689.9,
-    "canvas_y": 528.62
+    "canvas_x": 684.38,
+    "canvas_y": 529.14
+  },
+  {
+    "id": "mandeville_f2_275",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 275",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 667.76,
+    "canvas_y": 488.44
+  },
+  {
+    "id": "mandeville_f2_276",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 276",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 636.84,
+    "canvas_y": 486.66
+  },
+  {
+    "id": "mandeville_f2_277",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 277",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 612.17,
+    "canvas_y": 515.41
+  },
+  {
+    "id": "mandeville_f2_280b",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 280B",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 590.3,
+    "canvas_y": 525.58
+  },
+  {
+    "id": "mandeville_f2_281",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 281",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 466.61,
+    "canvas_y": 663.66
   },
   {
     "id": "mandeville_f2_282",
@@ -156,8 +776,18 @@
     "label": "Mandeville 282",
     "type": "room",
     "accessible": true,
-    "canvas_x": 441.11,
-    "canvas_y": 679.91
+    "canvas_x": 441.28,
+    "canvas_y": 679.94
+  },
+  {
+    "id": "mandeville_f2_283",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 283",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 408.72,
+    "canvas_y": 679.94
   },
   {
     "id": "mandeville_f2_285",
@@ -166,8 +796,158 @@
     "label": "Mandeville 285",
     "type": "room",
     "accessible": true,
-    "canvas_x": 827.28,
-    "canvas_y": 388.21
+    "canvas_x": 308.39,
+    "canvas_y": 667.22
+  },
+  {
+    "id": "mandeville_f2_286",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 286",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 282.57,
+    "canvas_y": 661.88
+  },
+  {
+    "id": "mandeville_f2_287b",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 287B",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 394.74,
+    "canvas_y": 644.08
+  },
+  {
+    "id": "mandeville_f2_292",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 292",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 228.78,
+    "canvas_y": 638.23
+  },
+  {
+    "id": "mandeville_f2_294",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 294",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 170.56,
+    "canvas_y": 642.81
+  },
+  {
+    "id": "mandeville_f2_295",
+    "building": "Mandeville",
+    "floor": 2,
+    "label": "Mandeville 295",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 110.69,
+    "canvas_y": 642.3
+  },
+  {
+    "id": "mandeville_f3_302",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 302",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 100.49,
+    "canvas_y": 436.3
+  },
+  {
+    "id": "mandeville_f3_303",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 303",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 123.36,
+    "canvas_y": 436.05
+  },
+  {
+    "id": "mandeville_f3_304",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 304",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 145.72,
+    "canvas_y": 436.3
+  },
+  {
+    "id": "mandeville_f3_305",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 305",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 171.38,
+    "canvas_y": 436.05
+  },
+  {
+    "id": "mandeville_f3_310",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 310",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 236.35,
+    "canvas_y": 517.44
+  },
+  {
+    "id": "mandeville_f3_311",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 311",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 304.44,
+    "canvas_y": 487.39
+  },
+  {
+    "id": "mandeville_f3_312",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 312",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 309.54,
+    "canvas_y": 527.87
+  },
+  {
+    "id": "mandeville_f3_313",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 313",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 367.93,
+    "canvas_y": 495.31
+  },
+  {
+    "id": "mandeville_f3_315",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 315",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 423.03,
+    "canvas_y": 529.4
+  },
+  {
+    "id": "mandeville_f3_316",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 316",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 441.78,
+    "canvas_y": 532.92
   },
   {
     "id": "mandeville_f3_317",
@@ -180,14 +960,474 @@
     "canvas_y": 661.71
   },
   {
+    "id": "mandeville_f3_318",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 318",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 488.32,
+    "canvas_y": 530.67
+  },
+  {
+    "id": "mandeville_f3_322",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 322",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 666.45,
+    "canvas_y": 380.09
+  },
+  {
+    "id": "mandeville_f3_323",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 323",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 648.03,
+    "canvas_y": 321.84
+  },
+  {
+    "id": "mandeville_f3_324",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 324",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 677.3,
+    "canvas_y": 321.08
+  },
+  {
     "id": "mandeville_f3_325",
     "building": "Mandeville",
     "floor": 3,
     "label": "Mandeville 325",
     "type": "room",
     "accessible": true,
-    "canvas_x": 708.79,
-    "canvas_y": 381.39
+    "canvas_x": 708.72,
+    "canvas_y": 382.12
+  },
+  {
+    "id": "mandeville_f3_326",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 326",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 700.82,
+    "canvas_y": 317.77
+  },
+  {
+    "id": "mandeville_f3_327",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 327",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 717.76,
+    "canvas_y": 315.23
+  },
+  {
+    "id": "mandeville_f3_329",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 329",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 738.49,
+    "canvas_y": 322.6
+  },
+  {
+    "id": "mandeville_f3_330",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 330",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 753.95,
+    "canvas_y": 387.72
+  },
+  {
+    "id": "mandeville_f3_331",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 331",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 760.53,
+    "canvas_y": 322.35
+  },
+  {
+    "id": "mandeville_f3_332",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 332",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 785.03,
+    "canvas_y": 387.46
+  },
+  {
+    "id": "mandeville_f3_333",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 333",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 788.16,
+    "canvas_y": 321.33
+  },
+  {
+    "id": "mandeville_f3_334",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 334",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 806.91,
+    "canvas_y": 387.46
+  },
+  {
+    "id": "mandeville_f3_335",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 335",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 811.02,
+    "canvas_y": 321.84
+  },
+  {
+    "id": "mandeville_f3_336",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 336",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 829.77,
+    "canvas_y": 385.43
+  },
+  {
+    "id": "mandeville_f3_337",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 337",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 831.74,
+    "canvas_y": 324.64
+  },
+  {
+    "id": "mandeville_f3_338",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 338",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 854.93,
+    "canvas_y": 324.64
+  },
+  {
+    "id": "mandeville_f3_339",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 339",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 883.55,
+    "canvas_y": 324.64
+  },
+  {
+    "id": "mandeville_f3_340",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 340",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 885.53,
+    "canvas_y": 381.36
+  },
+  {
+    "id": "mandeville_f3_342",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 342",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 884.05,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_342a",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 342A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 873.85,
+    "canvas_y": 523.04
+  },
+  {
+    "id": "mandeville_f3_342b",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 342B",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 850.82,
+    "canvas_y": 523.55
+  },
+  {
+    "id": "mandeville_f3_342c",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 342C",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 854.93,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_342d",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 342D",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 832.4,
+    "canvas_y": 463.26
+  },
+  {
+    "id": "mandeville_f3_343a",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 343A",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 922.86,
+    "canvas_y": 509.05
+  },
+  {
+    "id": "mandeville_f3_344",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 344",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 901.81,
+    "canvas_y": 522.78
+  },
+  {
+    "id": "mandeville_f3_345",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 345",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 833.22,
+    "canvas_y": 522.78
+  },
+  {
+    "id": "mandeville_f3_346",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 346",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 810.86,
+    "canvas_y": 523.04
+  },
+  {
+    "id": "mandeville_f3_347",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 347",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 807.4,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_348",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 348",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 786.02,
+    "canvas_y": 522.78
+  },
+  {
+    "id": "mandeville_f3_349",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 349",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 786.51,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_350",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 350",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 673.03,
+    "canvas_y": 462.75
+  },
+  {
+    "id": "mandeville_f3_351",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 351",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 763.16,
+    "canvas_y": 522.53
+  },
+  {
+    "id": "mandeville_f3_352",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 352",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 763.65,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_353",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 353",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 741.12,
+    "canvas_y": 518.97
+  },
+  {
+    "id": "mandeville_f3_354",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 354",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 742.6,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_355",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 355",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 720.39,
+    "canvas_y": 518.97
+  },
+  {
+    "id": "mandeville_f3_356",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 356",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 719.24,
+    "canvas_y": 463.01
+  },
+  {
+    "id": "mandeville_f3_357",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 357",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 697.37,
+    "canvas_y": 518.97
+  },
+  {
+    "id": "mandeville_f3_358",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 358",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 695.72,
+    "canvas_y": 462.75
+  },
+  {
+    "id": "mandeville_f3_359",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 359",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 673.36,
+    "canvas_y": 519.22
+  },
+  {
+    "id": "mandeville_f3_360",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 360",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 655.92,
+    "canvas_y": 469.88
+  },
+  {
+    "id": "mandeville_f3_361",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 361",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 625.0,
+    "canvas_y": 461.48
+  },
+  {
+    "id": "mandeville_f3_362",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 362",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 609.05,
+    "canvas_y": 483.36
+  },
+  {
+    "id": "mandeville_f3_363",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 363",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 604.44,
+    "canvas_y": 521.51
+  },
+  {
+    "id": "mandeville_f3_364",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 364",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 551.32,
+    "canvas_y": 494.51
+  },
+  {
+    "id": "mandeville_f3_365",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 365",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 555.76,
+    "canvas_y": 531.4
   },
   {
     "id": "mandeville_f3_372",
@@ -200,14 +1440,34 @@
     "canvas_y": 653.15
   },
   {
+    "id": "mandeville_f3_373",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 373",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 395.23,
+    "canvas_y": 658.07
+  },
+  {
+    "id": "mandeville_f3_374",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 374",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 347.04,
+    "canvas_y": 600.84
+  },
+  {
     "id": "mandeville_f3_375",
     "building": "Mandeville",
     "floor": 3,
     "label": "Mandeville 375",
     "type": "room",
     "accessible": true,
-    "canvas_x": 368.57,
-    "canvas_y": 658.27
+    "canvas_x": 368.75,
+    "canvas_y": 658.07
   },
   {
     "id": "mandeville_f3_376",
@@ -216,8 +1476,28 @@
     "label": "Mandeville 376",
     "type": "room",
     "accessible": true,
-    "canvas_x": 346.56,
-    "canvas_y": 661.28
+    "canvas_x": 346.71,
+    "canvas_y": 661.88
+  },
+  {
+    "id": "mandeville_f3_377",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 377",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 323.85,
+    "canvas_y": 661.63
+  },
+  {
+    "id": "mandeville_f3_378",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 378",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 326.64,
+    "canvas_y": 601.34
   },
   {
     "id": "mandeville_f3_379",
@@ -226,8 +1506,18 @@
     "label": "Mandeville 379",
     "type": "room",
     "accessible": true,
-    "canvas_x": 306.44,
-    "canvas_y": 663.01
+    "canvas_x": 306.09,
+    "canvas_y": 663.17
+  },
+  {
+    "id": "mandeville_f3_380",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 380",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 304.11,
+    "canvas_y": 601.09
   },
   {
     "id": "mandeville_f3_381",
@@ -236,8 +1526,8 @@
     "label": "Mandeville 381",
     "type": "room",
     "accessible": true,
-    "canvas_x": 281.93,
-    "canvas_y": 661.71
+    "canvas_x": 282.4,
+    "canvas_y": 661.88
   },
   {
     "id": "mandeville_f3_383",
@@ -246,7 +1536,37 @@
     "label": "Mandeville 383",
     "type": "room",
     "accessible": true,
-    "canvas_x": 257.13,
-    "canvas_y": 663.44
+    "canvas_x": 257.4,
+    "canvas_y": 663.15
+  },
+  {
+    "id": "mandeville_f3_384",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 384",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 259.05,
+    "canvas_y": 604.65
+  },
+  {
+    "id": "mandeville_f3_385",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 385",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 237.99,
+    "canvas_y": 648.91
+  },
+  {
+    "id": "mandeville_f3_386",
+    "building": "Mandeville",
+    "floor": 3,
+    "label": "Mandeville 386",
+    "type": "room",
+    "accessible": true,
+    "canvas_x": 235.69,
+    "canvas_y": 604.65
   }
 ]

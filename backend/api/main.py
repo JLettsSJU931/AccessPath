@@ -27,6 +27,8 @@ from db.seed import PROCESSED_DIR
 from routing import CampusGraph, RouteError, find_route
 
 from .models import Building, Closure, GraphInfo, Node, NodeType, Route, StatusChange
+from db import hazards as hazard_db
+from .models import Hazard, HazardCreate
 
 
 # ---------- the in-memory graph ----------
@@ -225,3 +227,41 @@ def close_edge(a: str, b: str):
 @app.post("/edges/open", response_model=StatusChange, tags=["closures"])
 def open_edge(a: str, b: str):
     return _set_edge(a, b, True)
+
+# ---------- live hazards ----------
+
+@app.get("/hazards", response_model=list[Hazard], tags=["hazards"])
+def get_hazards(
+    status: Literal["active", "resolved"] | None = "active",
+    building: str | None = None,
+    floor: int | None = None,
+):
+    """List reported hazards (defaults to active hazards)."""
+    return hazard_db.list_hazards(status=status, building=building, floor=floor)
+
+
+@app.post("/hazards", response_model=Hazard, tags=["hazards"])
+def create_hazard(payload: HazardCreate):
+    """Report a hazard on a floor plan. Automatically snaps to and closes the nearest matching node."""
+    if queries.get_floor(payload.building, payload.floor) is None:
+        raise HTTPException(404, f"Unknown floor: {payload.building} {payload.floor}")
+    created = hazard_db.report_hazard(
+        building=payload.building,
+        floor=payload.floor,
+        hazard_type=payload.hazard_type,
+        canvas_x=payload.canvas_x,
+        canvas_y=payload.canvas_y,
+        description=payload.description,
+    )
+    cache.reload()
+    return created
+
+
+@app.post("/hazards/{hazard_id}/resolve", response_model=Hazard, tags=["hazards"])
+def resolve_hazard(hazard_id: int):
+    """Mark an active hazard as resolved and re-open its snapped node."""
+    resolved = hazard_db.resolve_hazard(hazard_id)
+    if resolved is None:
+        raise HTTPException(404, f"Active hazard not found: {hazard_id}")
+    cache.reload()
+    return resolved

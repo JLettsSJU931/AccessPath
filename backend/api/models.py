@@ -60,3 +60,26 @@ class GraphInfo(BaseModel):
     edges: int
     closures: int
     loaded_at: datetime  # when the API last read the graph from the database
+
+class HazardCreate(BaseModel):
+    building: str
+    floor: int
+    canvas_x: float  # x coordinate where the hazard was reported (0 to 1000)
+    canvas_y: float  # y coordinate where the hazard was reported (0 to 1000)
+    hazard_type: str  # e.g. "broken_elevator", "blocked_entrance", "blocked_hallway"
+    description: str | None = None
+    reported_by: str | None = None
+
+
+class Hazard(BaseModel):
+    id: int
+    building: str
+    floor: int
+    canvas_x: float
+    canvas_y: float
+    hazard_type: str
+    description: str | None = None
+    status: str  # "active" or "resolved"
+    affected_node_id: str | None = None  # nearest node automatically closed if applicable
+    created_at: datetime
+    resolved_at: datetime | None = None  # set when the hazard is cleared

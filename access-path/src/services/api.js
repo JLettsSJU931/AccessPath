@@ -180,3 +180,44 @@ export function reloadGraph() {
     method: 'POST'
   })
 }
+// ------------------------------------
+// LIVE HAZARDS
+// ------------------------------------
+
+export function getHazards(filters = {}) {
+  const params = new URLSearchParams()
+  if (filters.status) params.set('status', filters.status)
+  if (filters.building) params.set('building', filters.building)
+  if (filters.floor !== undefined && filters.floor !== null) {
+    params.set('floor', filters.floor)
+  }
+  const query = params.toString()
+  return apiFetch(`/hazards${query ? `?${query}` : ''}`)
+}
+
+export function reportHazard({
+  building,
+  floor,
+  canvas_x,
+  canvas_y,
+  hazard_type,
+  description = ''
+}) {
+  return apiFetch('/hazards', {
+    method: 'POST',
+    body: JSON.stringify({
+      building,
+      floor,
+      canvas_x,
+      canvas_y,
+      hazard_type,
+      description: description || null
+    })
+  })
+}
+
+export function resolveHazard(hazardId) {
+  return apiFetch(`/hazards/${encodeURIComponent(hazardId)}/resolve`, {
+    method: 'POST'
+  })
+}

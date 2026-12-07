@@ -121,47 +121,107 @@ def _build_result(graph: CampusGraph, parent: dict, goal: str, dist: float, expa
     }
 
 
+def _turn_phrase(n_prev: dict, n_curr: dict, n_next: dict) -> str | None:
+    """Compute relative turn direction from 2D floor-plan vectors (screen Y points down)."""
+    v1x = n_curr["canvas_x"] - n_prev["canvas_x"]
+    v1y = n_curr["canvas_y"] - n_prev["canvas_y"]
+    v2x = n_next["canvas_x"] - n_curr["canvas_x"]
+    v2y = n_next["canvas_y"] - n_curr["canvas_y"]
+    mag1 = math.hypot(v1x, v1y)
+    mag2 = math.hypot(v2x, v2y)
+    if mag1 < 1e-6 or mag2 < 1e-6:
+        return None
+    cross = v1x * v2y - v1y * v2x
+    dot = v1x * v2x + v1y * v2y
+    angle = math.degrees(math.atan2(cross, dot))
+    if abs(angle) < 30:
+        return None
+    if 30 <= angle < 135:
+        return "Turn right"
+    if -135 < angle <= -30:
+        return "Turn left"
+    return "Turn around"
+
+
 def _directions(graph: CampusGraph, ids: list[str], edge_types: list[str]) -> list[str]:
-    """Turn the node list into short steps. Hallway hops are merged together."""
-    if len(ids) == 1:  # start and goal are the same place
+    """Turn the node list into detailed turn-by-turn accessible navigation steps."""
+    if len(ids) == 1:
         return [f"You are already at {graph.nodes[ids[0]]['label']}."]
 
-    steps = [f"Start at {graph.nodes[ids[0]]['label']}."]  # first step
-    i = 0  # which hop we're on
-    while i < len(edge_types):  # go through every hop
-        et = edge_types[i]  # this hop's type
+    start_node = graph.nodes[ids[0]]
+    steps = [f"Start at {start_node['label']} ({start_node['building']}, Floor {start_node['floor']})."]
+    i = 0
+
+    while i < len(edge_types):
+        et = edge_types[i]
         if et in ("elevator", "stairs"):
-            # Merge consecutive floor changes of the same kind into one step.
             j = i
-            while j + 1 < len(edge_types) and edge_types[j + 1] == et:  # next hop is the same kind
+            while j + 1 < len(edge_types) and edge_types[j + 1] == et:
                 j += 1
-            n_from, n_to = graph.nodes[ids[i]], graph.nodes[ids[j + 1]]  # where it starts and ends
-            if n_from["floor"] == n_to["floor"]:  # same floor (e.g. a platform lift)
-                steps.append(f"Use the {n_to['label']}.")
+            n_from, n_to = graph.nodes[ids[i]], graph.nodes[ids[j + 1]]
+            if n_from["floor"] == n_to["floor"]:
+                steps.append(f"Use the accessible lift at {n_to['label']}.")
             else:
-                # Use the label, not the floor number: some buildings (Barbelin)
-                # number floors 0-4 internally but label them differently.
                 word = "elevator" if et == "elevator" else "stairs"
-                way = "up" if n_to["floor"] > n_from["floor"] else "down"  # going up or down
-                steps.append(f"Take the {word} {way} to {n_to['label']}.")
-            i = j + 1  # skip past the merged hops
-        elif et == "outdoor_path":  # walking between buildings
+                way = "up" if n_to["floor"] > n_from["floor"] else "down"
+                steps.append(f"Take the {word} {way} from Floor {n_from['floor']} to {n_to['label']} (Floor {n_to['floor']}).")
+            i = j + 1
+        elif et == "outdoor_path":
             n_to = graph.nodes[ids[i + 1]]
-            steps.append(f"Go outside and follow the accessible path to {n_to['label']}.")
+            dist = round(graph.adj[ids[i]][ids[i + 1]]["distance"])
+            steps.append(f"Exit the building and follow the accessible outdoor path (~{dist} units) to {n_to['label']} ({n_to['building']}).")
             i += 1
         elif et == "ramp":
-            steps.append(f"Take the {graph.nodes[ids[i + 1]]['label']}.")
+            n_to = graph.nodes[ids[i + 1]]
+            dist = round(graph.adj[ids[i]][ids[i + 1]]["distance"])
+            steps.append(f"Follow the accessible ramp (~{dist} units) to {n_to['label']}.")
             i += 1
         else:
-            # Collapse a run of hallway hops into "walk to <last node>".
+            # Walk hallway segment by segment, breaking at significant turns or named landmarks
+            seg_start = i
+            seg_dist = 0.0
+            passed_landmarks: list[str] = []
             j = i
-            while j + 1 < len(edge_types) and edge_types[j + 1] == "hallway":  # next hop is hallway too
-                j += 1
-            steps.append(f"Walk to {graph.nodes[ids[j + 1]]['label']}.")
-            i = j + 1  # skip past the merged hops
 
-    steps.append(f"Arrive at {graph.nodes[ids[-1]]['label']}.")  # last step
-    # Drop a "Walk to X" that's immediately followed by "Arrive at X".
-    if len(steps) >= 3 and steps[-2] == f"Walk to {graph.nodes[ids[-1]]['label']}.":
-        steps.pop(-2)
+            while j < len(edge_types) and edge_types[j] == "hallway":
+                seg_dist += graph.adj[ids[j]][ids[j + 1]]["distance"]
+                mid_node = graph.nodes[ids[j + 1]]
+                is_last_hop = (j + 1 == len(ids) - 1) or (edge_types[j + 1] != "hallway")
+
+                if not is_last_hop:
+                    turn = _turn_phrase(
+                        graph.nodes[ids[j]],
+                        mid_node,
+                        graph.nodes[ids[j + 2]],
+                    )
+                    if turn:
+                        via = f" (passing {', '.join(passed_landmarks)})" if passed_landmarks else ""
+                        steps.append(
+                            f"Follow the corridor ~{round(seg_dist)} units{via} to {mid_node['label']}, then {turn.lower()}."
+                        )
+                        j += 1
+                        seg_start = j
+                        seg_dist = 0.0
+                        passed_landmarks = []
+                        continue
+                    elif mid_node.get("type") not in ("junction", "hallway"):
+                        passed_landmarks.append(mid_node["label"])
+
+                j += 1
+
+            if j > seg_start:
+                dest_node = graph.nodes[ids[j]]
+                via = f" (passing {', '.join(passed_landmarks)})" if passed_landmarks else ""
+                if j == len(ids) - 1:
+                    steps.append(
+                        f"Continue down the hallway ~{round(seg_dist)} units{via} to {dest_node['label']}."
+                    )
+                else:
+                    steps.append(
+                        f"Walk along the corridor ~{round(seg_dist)} units{via} toward {dest_node['label']}."
+                    )
+            i = j
+
+    goal_node = graph.nodes[ids[-1]]
+    steps.append(f"Arrive at {goal_node['label']} ({goal_node['building']}, Floor {goal_node['floor']}).")
     return steps

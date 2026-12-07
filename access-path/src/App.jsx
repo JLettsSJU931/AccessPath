@@ -8,36 +8,38 @@ import {
   getBuildings,
   getNodes,
   getRoute,
-  getClosures
+  getClosures,
+  getHazards,
+  reportHazard,
+  resolveHazard
 } from './services/api'
 
 import './App.css'
 
 export default function App() {
-  // Backend data
   const [health, setHealth] = useState(null)
   const [buildings, setBuildings] = useState([])
   const [nodes, setNodes] = useState([])
   const [closures, setClosures] = useState([])
+  const [hazards, setHazards] = useState([])
 
-  // Navigation settings
   const [start, setStart] = useState('')
   const [goal, setGoal] = useState('')
   const [accessible, setAccessible] = useState(true)
   const [algorithm, setAlgorithm] = useState('astar')
 
-  // Map settings
   const [selectedBuilding, setSelectedBuilding] = useState('')
   const [selectedFloor, setSelectedFloor] = useState(null)
 
-  // Route and loading states
   const [route, setRoute] = useState(null)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
-  // --------------------------------
-  // LOAD INITIAL BACKEND DATA
-  // --------------------------------
+  const [isBarrierModalOpen, setIsBarrierModalOpen] = useState(false)
+  const [barrierType, setBarrierType] = useState('broken_elevator')
+  const [barrierNodeId, setBarrierNodeId] = useState('')
+  const [barrierDescription, setBarrierDescription] = useState('')
+  const [submittingBarrier, setSubmittingBarrier] = useState(false)
 
   useEffect(() => {
     async function loadApplication() {
@@ -48,56 +50,44 @@ export default function App() {
           healthData,
           buildingData,
           nodeData,
-          closureData
+          closureData,
+          hazardData
         ] = await Promise.all([
           getHealth(),
           getBuildings(),
           getNodes(),
-          getClosures()
+          getClosures(),
+          getHazards({ status: 'active' }).catch(() => [])
         ])
 
         setHealth(healthData)
         setBuildings(buildingData)
         setNodes(nodeData)
         setClosures(closureData)
+        setHazards(hazardData)
 
-        // Select the first available building and floor
         if (buildingData.length > 0) {
           const firstBuilding = buildingData[0]
-
           setSelectedBuilding(firstBuilding.name)
-
           if (firstBuilding.floors.length > 0) {
             setSelectedFloor(firstBuilding.floors[0].floor)
           }
         }
       } catch (err) {
-        setError(
-          `Unable to connect to AccessPath: ${err.message}`
-        )
+        setError(`Unable to connect to AccessPath: ${err.message}`)
       }
     }
 
     loadApplication()
   }, [])
 
-  // --------------------------------
-  // GET SELECTED BUILDING
-  // --------------------------------
-
   const currentBuilding = buildings.find(
     building => building.name === selectedBuilding
   )
-
   const floors = currentBuilding?.floors || []
-
   const currentFloor = floors.find(
     floor => floor.floor === selectedFloor
   )
-
-  // --------------------------------
-  // CALCULATE ROUTE
-  // --------------------------------
 
   useEffect(() => {
     let cancelled = false
@@ -141,25 +131,16 @@ export default function App() {
     }
 
     calculateRoute()
-
     return () => {
       cancelled = true
     }
   }, [start, goal, accessible, algorithm, closures])
 
-  // --------------------------------
-  // CHANGE BUILDING
-  // --------------------------------
-
   function handleBuildingChange(event) {
     const buildingName = event.target.value
-
     setSelectedBuilding(buildingName)
 
-    const building = buildings.find(
-      item => item.name === buildingName
-    )
-
+    const building = buildings.find(item => item.name === buildingName)
     if (building?.floors.length > 0) {
       setSelectedFloor(building.floors[0].floor)
     } else {
@@ -167,36 +148,66 @@ export default function App() {
     }
   }
 
-  // --------------------------------
-  // REFRESH CLOSURES
-  // --------------------------------
-
   async function refreshClosures() {
     try {
-      const data = await getClosures()
-      setClosures(data)
+      const [closureData, hazardData, healthData] = await Promise.all([
+        getClosures(),
+        getHazards({ status: 'active' }).catch(() => []),
+        getHealth()
+      ])
+      setClosures(closureData)
+      setHazards(hazardData)
+      setHealth(healthData)
     } catch (err) {
       setError(`Unable to refresh closures: ${err.message}`)
     }
   }
 
-  // --------------------------------
-  // REPORT BARRIER
-  // --------------------------------
-
   function handleReportBarrier() {
-    alert(
-      'Barrier reporting will be implemented in a future step.'
+    const floorNodes = nodes.filter(
+      n => n.building === selectedBuilding && n.floor === selectedFloor
     )
+    setBarrierNodeId(floorNodes[0]?.id || '')
+    setBarrierDescription('')
+    setIsBarrierModalOpen(true)
   }
 
-  // --------------------------------
-  // RENDER APPLICATION
-  // --------------------------------
+  async function handleSubmitBarrier(event) {
+    event.preventDefault()
+    const targetNode = nodes.find(n => n.id === barrierNodeId)
+    if (!targetNode) return
+
+    setSubmittingBarrier(true)
+    setError('')
+    try {
+      await reportHazard({
+        building: targetNode.building,
+        floor: targetNode.floor,
+        canvas_x: targetNode.canvas_x,
+        canvas_y: targetNode.canvas_y,
+        hazard_type: barrierType,
+        description: barrierDescription
+      })
+      setIsBarrierModalOpen(false)
+      await refreshClosures()
+    } catch (err) {
+      setError(`Failed to report barrier: ${err.message}`)
+    } finally {
+      setSubmittingBarrier(false)
+    }
+  }
+
+  async function handleResolveHazard(hazardId) {
+    try {
+      await resolveHazard(hazardId)
+      await refreshClosures()
+    } catch (err) {
+      setError(`Failed to resolve hazard: ${err.message}`)
+    }
+  }
 
   return (
     <div className="app-container">
-
       <Sidebar
         nodes={nodes}
         start={start}
@@ -214,8 +225,6 @@ export default function App() {
       />
 
       <main className="main-content">
-
-        {/* Top navigation bar */}
         <header className="top-bar">
           <div>
             <h1>Campus Map</h1>
@@ -236,21 +245,11 @@ export default function App() {
           </div>
         </header>
 
-        {/* Error messages */}
-        {error && (
-          <div className="error-message">
-            {error}
-          </div>
-        )}
+        {error && <div className="error-message">{error}</div>}
 
-        {/* Building and floor selectors */}
         <div className="map-toolbar">
-
           <div className="toolbar-group">
-            <label htmlFor="building-select">
-              Building
-            </label>
-
+            <label htmlFor="building-select">Building</label>
             <select
               id="building-select"
               value={selectedBuilding}
@@ -258,10 +257,7 @@ export default function App() {
               disabled={buildings.length === 0}
             >
               {buildings.map(building => (
-                <option
-                  key={building.name}
-                  value={building.name}
-                >
+                <option key={building.name} value={building.name}>
                   {building.name}
                 </option>
               ))}
@@ -269,23 +265,15 @@ export default function App() {
           </div>
 
           <div className="toolbar-group">
-            <label htmlFor="floor-select">
-              Floor
-            </label>
-
+            <label htmlFor="floor-select">Floor</label>
             <select
               id="floor-select"
               value={selectedFloor ?? ''}
-              onChange={event =>
-                setSelectedFloor(Number(event.target.value))
-              }
+              onChange={event => setSelectedFloor(Number(event.target.value))}
               disabled={floors.length === 0}
             >
               {floors.map(floor => (
-                <option
-                  key={floor.floor}
-                  value={floor.floor}
-                >
+                <option key={floor.floor} value={floor.floor}>
                   {floor.label}
                 </option>
               ))}
@@ -299,12 +287,9 @@ export default function App() {
           >
             Refresh Closures
           </button>
-
         </div>
 
-        {/* Campus map */}
         <section className="map-section">
-
           {currentFloor ? (
             <CampusMap
               building={selectedBuilding}
@@ -315,7 +300,7 @@ export default function App() {
               closures={closures}
               start={start}
               goal={goal}
-/>
+            />
           ) : (
             <div className="map-placeholder">
               {buildings.length === 0
@@ -323,28 +308,142 @@ export default function App() {
                 : 'No floor plan available for this selection.'}
             </div>
           )}
-
         </section>
 
-        {/* Backend information */}
         {health && (
           <footer className="app-footer">
-            <span>
-              Nodes: {health.nodes}
-            </span>
-
-            <span>
-              Connections: {health.edges}
-            </span>
-
-            <span>
-              Active Closures: {health.closures}
-            </span>
+            <span>Nodes: {health.nodes}</span>
+            <span>Connections: {health.edges}</span>
+            <span>Active Closures: {health.closures}</span>
           </footer>
         )}
-
       </main>
 
+      {isBarrierModalOpen && (
+        <div
+          style={{
+            position: 'fixed',
+            inset: 0,
+            background: 'rgba(0,0,0,0.55)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            zIndex: 1000
+          }}
+        >
+          <form
+            onSubmit={handleSubmitBarrier}
+            style={{
+              background: '#fff',
+              padding: '1.5rem',
+              borderRadius: '10px',
+              width: '100%',
+              maxWidth: '420px',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '0.85rem'
+            }}
+          >
+            <h3 style={{ margin: 0 }}>Report Accessibility Barrier</h3>
+
+            <label>
+              Barrier Type
+              <select
+                value={barrierType}
+                onChange={e => setBarrierType(e.target.value)}
+                style={{ width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              >
+                <option value="broken_elevator">Broken Elevator</option>
+                <option value="blocked_entrance">Blocked Entrance / Ramp</option>
+                <option value="blocked_hallway">Blocked Hallway / Construction</option>
+              </select>
+            </label>
+
+            <label>
+              Nearest Location ({selectedBuilding} - Floor {selectedFloor})
+              <select
+                value={barrierNodeId}
+                onChange={e => setBarrierNodeId(e.target.value)}
+                style={{ width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              >
+                {nodes
+                  .filter(
+                    n =>
+                      n.building === selectedBuilding &&
+                      n.floor === selectedFloor
+                  )
+                  .map(n => (
+                    <option key={n.id} value={n.id}>
+                      {n.label} ({n.type})
+                    </option>
+                  ))}
+              </select>
+            </label>
+
+            <label>
+              Details (optional)
+              <input
+                type="text"
+                placeholder="e.g., Elevator out of service for maintenance"
+                value={barrierDescription}
+                onChange={e => setBarrierDescription(e.target.value)}
+                style={{ width: '100%', padding: '0.5rem', marginTop: '0.25rem' }}
+              />
+            </label>
+
+            {hazards.length > 0 && (
+              <div style={{ fontSize: '0.85rem', borderTop: '1px solid #eee', paddingTop: '0.5rem' }}>
+                <strong>Active Reported Hazards:</strong>
+                {hazards.map(h => (
+                  <div
+                    key={h.id}
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      marginTop: '0.35rem'
+                    }}
+                  >
+                    <span>
+                      {h.hazard_type.replace('_', ' ')} ({h.affected_node_id || `${h.building} F${h.floor}`})
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => handleResolveHazard(h.id)}
+                      style={{ padding: '0.2rem 0.5rem', cursor: 'pointer' }}
+                    >
+                      Resolve
+                    </button>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem', marginTop: '0.5rem' }}>
+              <button
+                type="button"
+                onClick={() => setIsBarrierModalOpen(false)}
+                style={{ padding: '0.5rem 1rem' }}
+              >
+                Cancel
+              </button>
+              <button
+                type="submit"
+                disabled={submittingBarrier || !barrierNodeId}
+                style={{
+                  padding: '0.5rem 1rem',
+                  background: '#9e1b32',
+                  color: '#fff',
+                  border: 'none',
+                  borderRadius: '6px'
+                }}
+              >
+                {submittingBarrier ? 'Submitting...' : 'Submit Barrier'}
+              </button>
+            </div>
+          </form>
+        </div>
+      )}
     </div>
   )
 }

@@ -267,8 +267,8 @@
       "label": "Mandeville Floor 1 West Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 220.0,
-      "canvas_y": 615.0
+      "canvas_x": 180.0,
+      "canvas_y": 540.0
     },
     {
       "id": "mandeville_f1_entrance",
@@ -327,8 +327,8 @@
       "label": "Mandeville Floor 2 West Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 220.0,
-      "canvas_y": 615.0
+      "canvas_x": 180.0,
+      "canvas_y": 475.0
     },
     {
       "id": "mandeville_f2_lobby",
@@ -338,7 +338,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 510.0,
-      "canvas_y": 540.0
+      "canvas_y": 475.0
     },
     {
       "id": "mandeville_f2_elev",
@@ -357,8 +357,8 @@
       "label": "Mandeville Floor 2 East Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 780.0,
-      "canvas_y": 510.0
+      "canvas_x": 855.0,
+      "canvas_y": 475.0
     },
     {
       "id": "mandeville_f3_hall_w",
@@ -367,8 +367,8 @@
       "label": "Mandeville Floor 3 West Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 220.0,
-      "canvas_y": 615.0
+      "canvas_x": 180.0,
+      "canvas_y": 475.0
     },
     {
       "id": "mandeville_f3_lobby",
@@ -378,7 +378,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 510.0,
-      "canvas_y": 540.0
+      "canvas_y": 475.0
     },
     {
       "id": "mandeville_f3_elev",
@@ -397,8 +397,8 @@
       "label": "Mandeville Floor 3 East Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 780.0,
-      "canvas_y": 510.0
+      "canvas_x": 855.0,
+      "canvas_y": 475.0
     },
     {
       "id": "barbelin_f0_hall_w",
@@ -3989,13 +3989,2893 @@
       "accessible": true,
       "canvas_x": 639.9,
       "canvas_y": 679.91
+    },
+    {
+      "id": "merion_f0_wp_1",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 396.7
+    },
+    {
+      "id": "merion_f0_wp_2",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 373.3
+    },
+    {
+      "id": "merion_f0_wp_3",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "merion_f0_wp_4",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 326.7
+    },
+    {
+      "id": "merion_f0_wp_5",
+      "building": "Merion",
+      "floor": 0,
+      "label": "Merion Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 795.0,
+      "canvas_y": 303.3
+    },
+    {
+      "id": "merion_f1_wp_6",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 404.5,
+      "canvas_y": 429.1
+    },
+    {
+      "id": "merion_f1_wp_7",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 389.1,
+      "canvas_y": 408.2
+    },
+    {
+      "id": "merion_f1_wp_8",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 373.6,
+      "canvas_y": 387.3
+    },
+    {
+      "id": "merion_f1_wp_9",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 358.2,
+      "canvas_y": 366.4
+    },
+    {
+      "id": "merion_f1_wp_10",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 342.7,
+      "canvas_y": 345.5
+    },
+    {
+      "id": "merion_f1_wp_11",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 327.3,
+      "canvas_y": 324.5
+    },
+    {
+      "id": "merion_f1_wp_12",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 311.8,
+      "canvas_y": 303.6
+    },
+    {
+      "id": "merion_f1_wp_13",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 296.4,
+      "canvas_y": 282.7
+    },
+    {
+      "id": "merion_f1_wp_14",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 280.9,
+      "canvas_y": 261.8
+    },
+    {
+      "id": "merion_f1_wp_15",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 265.5,
+      "canvas_y": 240.9
+    },
+    {
+      "id": "merion_f1_wp_16",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 434.3,
+      "canvas_y": 470.0
+    },
+    {
+      "id": "merion_f1_wp_17",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 448.6,
+      "canvas_y": 490.0
+    },
+    {
+      "id": "merion_f1_wp_18",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 462.9,
+      "canvas_y": 510.0
+    },
+    {
+      "id": "merion_f1_wp_19",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 477.1,
+      "canvas_y": 530.0
+    },
+    {
+      "id": "merion_f1_wp_20",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 491.4,
+      "canvas_y": 550.0
+    },
+    {
+      "id": "merion_f1_wp_21",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 505.7,
+      "canvas_y": 570.0
+    },
+    {
+      "id": "merion_f1_wp_22",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 520.0,
+      "canvas_y": 590.0
+    },
+    {
+      "id": "merion_f1_wp_23",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 534.3,
+      "canvas_y": 610.0
+    },
+    {
+      "id": "merion_f1_wp_24",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 548.6,
+      "canvas_y": 630.0
+    },
+    {
+      "id": "merion_f1_wp_25",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 562.9,
+      "canvas_y": 650.0
+    },
+    {
+      "id": "merion_f1_wp_26",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 577.1,
+      "canvas_y": 670.0
+    },
+    {
+      "id": "merion_f1_wp_27",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 591.4,
+      "canvas_y": 690.0
+    },
+    {
+      "id": "merion_f1_wp_28",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 605.7,
+      "canvas_y": 710.0
+    },
+    {
+      "id": "merion_f1_wp_29",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 275.2,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_30",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 300.5,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_31",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 325.7,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_32",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 351.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_33",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 376.2,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_34",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 401.4,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_35",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 426.7,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_36",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 451.9,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_37",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 477.1,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_38",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 502.4,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_39",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 527.6,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_40",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 552.9,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_41",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 578.1,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_42",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 603.3,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_43",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 628.6,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_44",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 653.8,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_45",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 679.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_46",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 704.3,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_47",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 729.5,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_48",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 754.8,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f1_wp_49",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 244.0
+    },
+    {
+      "id": "merion_f1_wp_50",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 268.0
+    },
+    {
+      "id": "merion_f1_wp_51",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 292.0
+    },
+    {
+      "id": "merion_f1_wp_52",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 316.0
+    },
+    {
+      "id": "merion_f1_wp_53",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 785.4,
+      "canvas_y": 363.8
+    },
+    {
+      "id": "merion_f1_wp_54",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 790.8,
+      "canvas_y": 387.7
+    },
+    {
+      "id": "merion_f1_wp_55",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 796.2,
+      "canvas_y": 411.5
+    },
+    {
+      "id": "merion_f1_wp_56",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 801.5,
+      "canvas_y": 435.4
+    },
+    {
+      "id": "merion_f1_wp_57",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 806.9,
+      "canvas_y": 459.2
+    },
+    {
+      "id": "merion_f1_wp_58",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 812.3,
+      "canvas_y": 483.1
+    },
+    {
+      "id": "merion_f1_wp_59",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 817.7,
+      "canvas_y": 506.9
+    },
+    {
+      "id": "merion_f1_wp_60",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 823.1,
+      "canvas_y": 530.8
+    },
+    {
+      "id": "merion_f1_wp_61",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 828.5,
+      "canvas_y": 554.6
+    },
+    {
+      "id": "merion_f1_wp_62",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 833.8,
+      "canvas_y": 578.5
+    },
+    {
+      "id": "merion_f1_wp_63",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 839.2,
+      "canvas_y": 602.3
+    },
+    {
+      "id": "merion_f1_wp_64",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 844.6,
+      "canvas_y": 626.2
+    },
+    {
+      "id": "merion_f1_wp_65",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 827.0,
+      "canvas_y": 658.0
+    },
+    {
+      "id": "merion_f1_wp_66",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 804.0,
+      "canvas_y": 666.0
+    },
+    {
+      "id": "merion_f1_wp_67",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 781.0,
+      "canvas_y": 674.0
+    },
+    {
+      "id": "merion_f1_wp_68",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 758.0,
+      "canvas_y": 682.0
+    },
+    {
+      "id": "merion_f1_wp_69",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 735.0,
+      "canvas_y": 690.0
+    },
+    {
+      "id": "merion_f1_wp_70",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 712.0,
+      "canvas_y": 698.0
+    },
+    {
+      "id": "merion_f1_wp_71",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 689.0,
+      "canvas_y": 706.0
+    },
+    {
+      "id": "merion_f1_wp_72",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 666.0,
+      "canvas_y": 714.0
+    },
+    {
+      "id": "merion_f1_wp_73",
+      "building": "Merion",
+      "floor": 1,
+      "label": "Merion Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 643.0,
+      "canvas_y": 722.0
+    },
+    {
+      "id": "merion_f2_wp_74",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 275.2,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_75",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 300.5,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_76",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 325.7,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_77",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 351.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_78",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 376.2,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_79",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 401.4,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_80",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 426.7,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_81",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 451.9,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_82",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 477.1,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_83",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 502.4,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_84",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 527.6,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_85",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 552.9,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_86",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 578.1,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_87",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 603.3,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_88",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 628.6,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_89",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 653.8,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_90",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 679.0,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_91",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 704.3,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_92",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 729.5,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_93",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 754.8,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f2_wp_94",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 244.0
+    },
+    {
+      "id": "merion_f2_wp_95",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 268.0
+    },
+    {
+      "id": "merion_f2_wp_96",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 292.0
+    },
+    {
+      "id": "merion_f2_wp_97",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 780.0,
+      "canvas_y": 316.0
+    },
+    {
+      "id": "merion_f2_wp_98",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 785.4,
+      "canvas_y": 363.8
+    },
+    {
+      "id": "merion_f2_wp_99",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 790.8,
+      "canvas_y": 387.7
+    },
+    {
+      "id": "merion_f2_wp_100",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 796.2,
+      "canvas_y": 411.5
+    },
+    {
+      "id": "merion_f2_wp_101",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 801.5,
+      "canvas_y": 435.4
+    },
+    {
+      "id": "merion_f2_wp_102",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 806.9,
+      "canvas_y": 459.2
+    },
+    {
+      "id": "merion_f2_wp_103",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 812.3,
+      "canvas_y": 483.1
+    },
+    {
+      "id": "merion_f2_wp_104",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 817.7,
+      "canvas_y": 506.9
+    },
+    {
+      "id": "merion_f2_wp_105",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 823.1,
+      "canvas_y": 530.8
+    },
+    {
+      "id": "merion_f2_wp_106",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 828.5,
+      "canvas_y": 554.6
+    },
+    {
+      "id": "merion_f2_wp_107",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 833.8,
+      "canvas_y": 578.5
+    },
+    {
+      "id": "merion_f2_wp_108",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 839.2,
+      "canvas_y": 602.3
+    },
+    {
+      "id": "merion_f2_wp_109",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 844.6,
+      "canvas_y": 626.2
+    },
+    {
+      "id": "merion_f2_wp_110",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 827.0,
+      "canvas_y": 658.0
+    },
+    {
+      "id": "merion_f2_wp_111",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 804.0,
+      "canvas_y": 666.0
+    },
+    {
+      "id": "merion_f2_wp_112",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 781.0,
+      "canvas_y": 674.0
+    },
+    {
+      "id": "merion_f2_wp_113",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 758.0,
+      "canvas_y": 682.0
+    },
+    {
+      "id": "merion_f2_wp_114",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 735.0,
+      "canvas_y": 690.0
+    },
+    {
+      "id": "merion_f2_wp_115",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 712.0,
+      "canvas_y": 698.0
+    },
+    {
+      "id": "merion_f2_wp_116",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 689.0,
+      "canvas_y": 706.0
+    },
+    {
+      "id": "merion_f2_wp_117",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 666.0,
+      "canvas_y": 714.0
+    },
+    {
+      "id": "merion_f2_wp_118",
+      "building": "Merion",
+      "floor": 2,
+      "label": "Merion Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 643.0,
+      "canvas_y": 722.0
+    },
+    {
+      "id": "merion_f3_wp_119",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 254.6,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_120",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 279.2,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_121",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 303.8,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_122",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 328.5,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_123",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 353.1,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_124",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 377.7,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_125",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 402.3,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_126",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 426.9,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_127",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 451.5,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_128",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 476.2,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_129",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.8,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_130",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.4,
+      "canvas_y": 220.0
+    },
+    {
+      "id": "merion_f3_wp_131",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 573.0,
+      "canvas_y": 232.0
+    },
+    {
+      "id": "merion_f3_wp_132",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 596.0,
+      "canvas_y": 244.0
+    },
+    {
+      "id": "merion_f3_wp_133",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 619.0,
+      "canvas_y": 256.0
+    },
+    {
+      "id": "merion_f3_wp_134",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 642.0,
+      "canvas_y": 268.0
+    },
+    {
+      "id": "merion_f3_wp_135",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 665.0,
+      "canvas_y": 280.0
+    },
+    {
+      "id": "merion_f3_wp_136",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 688.0,
+      "canvas_y": 292.0
+    },
+    {
+      "id": "merion_f3_wp_137",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 711.0,
+      "canvas_y": 304.0
+    },
+    {
+      "id": "merion_f3_wp_138",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 734.0,
+      "canvas_y": 316.0
+    },
+    {
+      "id": "merion_f3_wp_139",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 757.0,
+      "canvas_y": 328.0
+    },
+    {
+      "id": "merion_f3_wp_140",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 782.9,
+      "canvas_y": 365.8
+    },
+    {
+      "id": "merion_f3_wp_141",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 785.8,
+      "canvas_y": 391.7
+    },
+    {
+      "id": "merion_f3_wp_142",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 788.8,
+      "canvas_y": 417.5
+    },
+    {
+      "id": "merion_f3_wp_143",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 791.7,
+      "canvas_y": 443.3
+    },
+    {
+      "id": "merion_f3_wp_144",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 794.6,
+      "canvas_y": 469.2
+    },
+    {
+      "id": "merion_f3_wp_145",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 797.5,
+      "canvas_y": 495.0
+    },
+    {
+      "id": "merion_f3_wp_146",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 800.4,
+      "canvas_y": 520.8
+    },
+    {
+      "id": "merion_f3_wp_147",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 803.3,
+      "canvas_y": 546.7
+    },
+    {
+      "id": "merion_f3_wp_148",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 806.2,
+      "canvas_y": 572.5
+    },
+    {
+      "id": "merion_f3_wp_149",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 809.2,
+      "canvas_y": 598.3
+    },
+    {
+      "id": "merion_f3_wp_150",
+      "building": "Merion",
+      "floor": 3,
+      "label": "Merion Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 812.1,
+      "canvas_y": 624.2
+    },
+    {
+      "id": "mandeville_f1_wp_151",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 205.4,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_152",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 230.8,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_153",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 256.2,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_154",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 281.5,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_155",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 306.9,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_156",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 332.3,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_157",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 357.7,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_158",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 383.1,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_159",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 408.5,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_160",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 433.8,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_161",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 459.2,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_162",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 484.6,
+      "canvas_y": 540.0
+    },
+    {
+      "id": "mandeville_f1_wp_163",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 531.2,
+      "canvas_y": 532.5
+    },
+    {
+      "id": "mandeville_f1_wp_164",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 552.5,
+      "canvas_y": 525.0
+    },
+    {
+      "id": "mandeville_f1_wp_165",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 573.8,
+      "canvas_y": 517.5
+    },
+    {
+      "id": "mandeville_f1_wp_166",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 620.0,
+      "canvas_y": 516.0
+    },
+    {
+      "id": "mandeville_f1_wp_167",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 645.0,
+      "canvas_y": 522.0
+    },
+    {
+      "id": "mandeville_f1_wp_168",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 670.0,
+      "canvas_y": 528.0
+    },
+    {
+      "id": "mandeville_f1_wp_169",
+      "building": "Mandeville",
+      "floor": 1,
+      "label": "Mandeville Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 695.0,
+      "canvas_y": 534.0
+    },
+    {
+      "id": "mandeville_f2_wp_170",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 205.4,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_171",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 230.8,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_172",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 256.2,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_173",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 281.5,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_174",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 306.9,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_175",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 332.3,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_176",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 357.7,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_177",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 383.1,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_178",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 408.5,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_179",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 433.8,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_180",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 459.2,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_181",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 484.6,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f2_wp_182",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 531.2,
+      "canvas_y": 483.8
+    },
+    {
+      "id": "mandeville_f2_wp_183",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 552.5,
+      "canvas_y": 492.5
+    },
+    {
+      "id": "mandeville_f2_wp_184",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 573.8,
+      "canvas_y": 501.2
+    },
+    {
+      "id": "mandeville_f2_wp_185",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 621.0,
+      "canvas_y": 506.5
+    },
+    {
+      "id": "mandeville_f2_wp_186",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 647.0,
+      "canvas_y": 503.0
+    },
+    {
+      "id": "mandeville_f2_wp_187",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 673.0,
+      "canvas_y": 499.5
+    },
+    {
+      "id": "mandeville_f2_wp_188",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 699.0,
+      "canvas_y": 496.0
+    },
+    {
+      "id": "mandeville_f2_wp_189",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 725.0,
+      "canvas_y": 492.5
+    },
+    {
+      "id": "mandeville_f2_wp_190",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 751.0,
+      "canvas_y": 489.0
+    },
+    {
+      "id": "mandeville_f2_wp_191",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 777.0,
+      "canvas_y": 485.5
+    },
+    {
+      "id": "mandeville_f2_wp_192",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 803.0,
+      "canvas_y": 482.0
+    },
+    {
+      "id": "mandeville_f2_wp_193",
+      "building": "Mandeville",
+      "floor": 2,
+      "label": "Mandeville Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 829.0,
+      "canvas_y": 478.5
+    },
+    {
+      "id": "mandeville_f3_wp_194",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 205.4,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_195",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 230.8,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_196",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 256.2,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_197",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 281.5,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_198",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 306.9,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_199",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 332.3,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_200",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 357.7,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_201",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 383.1,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_202",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 408.5,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_203",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 433.8,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_204",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 459.2,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_205",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 484.6,
+      "canvas_y": 475.0
+    },
+    {
+      "id": "mandeville_f3_wp_206",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 531.2,
+      "canvas_y": 483.8
+    },
+    {
+      "id": "mandeville_f3_wp_207",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 552.5,
+      "canvas_y": 492.5
+    },
+    {
+      "id": "mandeville_f3_wp_208",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 573.8,
+      "canvas_y": 501.2
+    },
+    {
+      "id": "mandeville_f3_wp_209",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 621.0,
+      "canvas_y": 506.5
+    },
+    {
+      "id": "mandeville_f3_wp_210",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 647.0,
+      "canvas_y": 503.0
+    },
+    {
+      "id": "mandeville_f3_wp_211",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 673.0,
+      "canvas_y": 499.5
+    },
+    {
+      "id": "mandeville_f3_wp_212",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 699.0,
+      "canvas_y": 496.0
+    },
+    {
+      "id": "mandeville_f3_wp_213",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 725.0,
+      "canvas_y": 492.5
+    },
+    {
+      "id": "mandeville_f3_wp_214",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 751.0,
+      "canvas_y": 489.0
+    },
+    {
+      "id": "mandeville_f3_wp_215",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 777.0,
+      "canvas_y": 485.5
+    },
+    {
+      "id": "mandeville_f3_wp_216",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 803.0,
+      "canvas_y": 482.0
+    },
+    {
+      "id": "mandeville_f3_wp_217",
+      "building": "Mandeville",
+      "floor": 3,
+      "label": "Mandeville Floor 3 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 829.0,
+      "canvas_y": 478.5
+    },
+    {
+      "id": "barbelin_f0_wp_218",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 375.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_219",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 400.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_220",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 425.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_221",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 450.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_222",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 475.0,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_223",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.7,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_224",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 551.4,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_225",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 577.1,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_226",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 602.9,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_227",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 628.6,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f0_wp_228",
+      "building": "Barbelin",
+      "floor": 0,
+      "label": "Barbelin Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 654.3,
+      "canvas_y": 320.0
+    },
+    {
+      "id": "barbelin_f1_wp_229",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 396.7
+    },
+    {
+      "id": "barbelin_f1_wp_230",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 500.0,
+      "canvas_y": 373.3
+    },
+    {
+      "id": "barbelin_f1_wp_231",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 345.7,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_232",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 371.4,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_233",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 397.1,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_234",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 422.9,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_235",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 448.6,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_236",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 474.3,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_237",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.7,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_238",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 551.4,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_239",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 577.1,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_240",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 602.9,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_241",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 628.6,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f1_wp_242",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 654.3,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_243",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 345.7,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_244",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 371.4,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_245",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 397.1,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_246",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 422.9,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_247",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 448.6,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_248",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 474.3,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_249",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.7,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_250",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 551.4,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_251",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 577.1,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_252",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 602.9,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_253",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 628.6,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f2_wp_254",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 654.3,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_255",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 375.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_256",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 400.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_257",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 425.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_258",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 450.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_259",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 475.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_260",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_261",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 550.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_262",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 575.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_263",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 600.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "barbelin_f4_wp_264",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 625.0,
+      "canvas_y": 350.0
+    },
+    {
+      "id": "bellarmine_f0_wp_265",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 475.0,
+      "canvas_y": 523.3
+    },
+    {
+      "id": "bellarmine_f0_wp_266",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 450.0,
+      "canvas_y": 526.7
+    },
+    {
+      "id": "bellarmine_f0_wp_267",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 425.0,
+      "canvas_y": 530.0
+    },
+    {
+      "id": "bellarmine_f0_wp_268",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 400.0,
+      "canvas_y": 533.3
+    },
+    {
+      "id": "bellarmine_f0_wp_269",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 375.0,
+      "canvas_y": 536.7
+    },
+    {
+      "id": "bellarmine_f0_wp_270",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.0,
+      "canvas_y": 523.3
+    },
+    {
+      "id": "bellarmine_f0_wp_271",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 550.0,
+      "canvas_y": 526.7
+    },
+    {
+      "id": "bellarmine_f0_wp_272",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 575.0,
+      "canvas_y": 530.0
+    },
+    {
+      "id": "bellarmine_f0_wp_273",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 600.0,
+      "canvas_y": 533.3
+    },
+    {
+      "id": "bellarmine_f0_wp_274",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 625.0,
+      "canvas_y": 536.7
+    },
+    {
+      "id": "bellarmine_f1_wp_275",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 375.0,
+      "canvas_y": 536.7
+    },
+    {
+      "id": "bellarmine_f1_wp_276",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 400.0,
+      "canvas_y": 533.3
+    },
+    {
+      "id": "bellarmine_f1_wp_277",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 425.0,
+      "canvas_y": 530.0
+    },
+    {
+      "id": "bellarmine_f1_wp_278",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 450.0,
+      "canvas_y": 526.7
+    },
+    {
+      "id": "bellarmine_f1_wp_279",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 475.0,
+      "canvas_y": 523.3
+    },
+    {
+      "id": "bellarmine_f1_wp_280",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 525.0,
+      "canvas_y": 523.3
+    },
+    {
+      "id": "bellarmine_f1_wp_281",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 550.0,
+      "canvas_y": 526.7
+    },
+    {
+      "id": "bellarmine_f1_wp_282",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 575.0,
+      "canvas_y": 530.0
+    },
+    {
+      "id": "bellarmine_f1_wp_283",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 600.0,
+      "canvas_y": 533.3
+    },
+    {
+      "id": "bellarmine_f1_wp_284",
+      "building": "Bellarmine",
+      "floor": 1,
+      "label": "Bellarmine Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 625.0,
+      "canvas_y": 536.7
     }
   ],
   "edges": [
     {
       "source": "merion_f0_hall_main",
+      "target": "merion_f0_wp_1",
+      "distance": 23.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_wp_1",
+      "target": "merion_f0_wp_2",
+      "distance": 23.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_wp_2",
+      "target": "merion_f0_wp_3",
+      "distance": 23.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_wp_3",
+      "target": "merion_f0_wp_4",
+      "distance": 23.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_wp_4",
+      "target": "merion_f0_wp_5",
+      "distance": 23.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f0_wp_5",
       "target": "merion_f0_elev",
-      "distance": 140.0,
+      "distance": 23.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4010,32 +6890,408 @@
     },
     {
       "source": "merion_f1_entrance",
+      "target": "merion_f1_wp_6",
+      "distance": 26.02,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_6",
+      "target": "merion_f1_wp_7",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_7",
+      "target": "merion_f1_wp_8",
+      "distance": 26.02,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_8",
+      "target": "merion_f1_wp_9",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_9",
+      "target": "merion_f1_wp_10",
+      "distance": 26.02,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_10",
+      "target": "merion_f1_wp_11",
+      "distance": 26.04,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_11",
+      "target": "merion_f1_wp_12",
+      "distance": 26.02,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_12",
+      "target": "merion_f1_wp_13",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_13",
+      "target": "merion_f1_wp_14",
+      "distance": 26.02,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_14",
+      "target": "merion_f1_wp_15",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_15",
       "target": "merion_f1_hall_nw",
-      "distance": 286.01,
+      "distance": 26.02,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_entrance",
+      "target": "merion_f1_wp_16",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_16",
+      "target": "merion_f1_wp_17",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_17",
+      "target": "merion_f1_wp_18",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_18",
+      "target": "merion_f1_wp_19",
+      "distance": 24.53,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_19",
+      "target": "merion_f1_wp_20",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_20",
+      "target": "merion_f1_wp_21",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_21",
+      "target": "merion_f1_wp_22",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_22",
+      "target": "merion_f1_wp_23",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_23",
+      "target": "merion_f1_wp_24",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_24",
+      "target": "merion_f1_wp_25",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_25",
+      "target": "merion_f1_wp_26",
+      "distance": 24.53,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_26",
+      "target": "merion_f1_wp_27",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_27",
+      "target": "merion_f1_wp_28",
+      "distance": 24.59,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_28",
       "target": "merion_f1_hall_s",
-      "distance": 344.09,
+      "distance": 24.59,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_hall_nw",
+      "target": "merion_f1_wp_29",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_29",
+      "target": "merion_f1_wp_30",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_30",
+      "target": "merion_f1_wp_31",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_31",
+      "target": "merion_f1_wp_32",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_32",
+      "target": "merion_f1_wp_33",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_33",
+      "target": "merion_f1_wp_34",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_34",
+      "target": "merion_f1_wp_35",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_35",
+      "target": "merion_f1_wp_36",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_36",
+      "target": "merion_f1_wp_37",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_37",
+      "target": "merion_f1_wp_38",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_38",
+      "target": "merion_f1_wp_39",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_39",
+      "target": "merion_f1_wp_40",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_40",
+      "target": "merion_f1_wp_41",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_41",
+      "target": "merion_f1_wp_42",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_42",
+      "target": "merion_f1_wp_43",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_43",
+      "target": "merion_f1_wp_44",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_44",
+      "target": "merion_f1_wp_45",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_45",
+      "target": "merion_f1_wp_46",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_46",
+      "target": "merion_f1_wp_47",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_47",
+      "target": "merion_f1_wp_48",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_48",
       "target": "merion_f1_hall_ne",
-      "distance": 530.0,
+      "distance": 25.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_hall_ne",
+      "target": "merion_f1_wp_49",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_49",
+      "target": "merion_f1_wp_50",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_50",
+      "target": "merion_f1_wp_51",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_51",
+      "target": "merion_f1_wp_52",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_52",
       "target": "merion_f1_hall_mid_e",
-      "distance": 120.0,
+      "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4050,16 +7306,184 @@
     },
     {
       "source": "merion_f1_hall_mid_e",
+      "target": "merion_f1_wp_53",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_53",
+      "target": "merion_f1_wp_54",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_54",
+      "target": "merion_f1_wp_55",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_55",
+      "target": "merion_f1_wp_56",
+      "distance": 24.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_56",
+      "target": "merion_f1_wp_57",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_57",
+      "target": "merion_f1_wp_58",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_58",
+      "target": "merion_f1_wp_59",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_59",
+      "target": "merion_f1_wp_60",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_60",
+      "target": "merion_f1_wp_61",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_61",
+      "target": "merion_f1_wp_62",
+      "distance": 24.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_62",
+      "target": "merion_f1_wp_63",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_63",
+      "target": "merion_f1_wp_64",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_64",
       "target": "merion_f1_hall_se",
-      "distance": 317.8,
+      "distance": 24.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_hall_se",
+      "target": "merion_f1_wp_65",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_65",
+      "target": "merion_f1_wp_66",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_66",
+      "target": "merion_f1_wp_67",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_67",
+      "target": "merion_f1_wp_68",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_68",
+      "target": "merion_f1_wp_69",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_69",
+      "target": "merion_f1_wp_70",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_70",
+      "target": "merion_f1_wp_71",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_71",
+      "target": "merion_f1_wp_72",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_72",
+      "target": "merion_f1_wp_73",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f1_wp_73",
       "target": "merion_f1_hall_s",
-      "distance": 243.52,
+      "distance": 24.35,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4082,16 +7506,208 @@
     },
     {
       "source": "merion_f2_hall_nw",
+      "target": "merion_f2_wp_74",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_74",
+      "target": "merion_f2_wp_75",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_75",
+      "target": "merion_f2_wp_76",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_76",
+      "target": "merion_f2_wp_77",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_77",
+      "target": "merion_f2_wp_78",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_78",
+      "target": "merion_f2_wp_79",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_79",
+      "target": "merion_f2_wp_80",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_80",
+      "target": "merion_f2_wp_81",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_81",
+      "target": "merion_f2_wp_82",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_82",
+      "target": "merion_f2_wp_83",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_83",
+      "target": "merion_f2_wp_84",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_84",
+      "target": "merion_f2_wp_85",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_85",
+      "target": "merion_f2_wp_86",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_86",
+      "target": "merion_f2_wp_87",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_87",
+      "target": "merion_f2_wp_88",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_88",
+      "target": "merion_f2_wp_89",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_89",
+      "target": "merion_f2_wp_90",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_90",
+      "target": "merion_f2_wp_91",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_91",
+      "target": "merion_f2_wp_92",
+      "distance": 25.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_92",
+      "target": "merion_f2_wp_93",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_93",
       "target": "merion_f2_hall_ne",
-      "distance": 530.0,
+      "distance": 25.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_hall_ne",
+      "target": "merion_f2_wp_94",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_94",
+      "target": "merion_f2_wp_95",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_95",
+      "target": "merion_f2_wp_96",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_96",
+      "target": "merion_f2_wp_97",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_97",
       "target": "merion_f2_hall_mid_e",
-      "distance": 120.0,
+      "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4106,16 +7722,184 @@
     },
     {
       "source": "merion_f2_hall_mid_e",
+      "target": "merion_f2_wp_98",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_98",
+      "target": "merion_f2_wp_99",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_99",
+      "target": "merion_f2_wp_100",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_100",
+      "target": "merion_f2_wp_101",
+      "distance": 24.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_101",
+      "target": "merion_f2_wp_102",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_102",
+      "target": "merion_f2_wp_103",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_103",
+      "target": "merion_f2_wp_104",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_104",
+      "target": "merion_f2_wp_105",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_105",
+      "target": "merion_f2_wp_106",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_106",
+      "target": "merion_f2_wp_107",
+      "distance": 24.48,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_107",
+      "target": "merion_f2_wp_108",
+      "distance": 24.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_108",
+      "target": "merion_f2_wp_109",
+      "distance": 24.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_109",
       "target": "merion_f2_hall_se",
-      "distance": 317.8,
+      "distance": 24.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_hall_se",
+      "target": "merion_f2_wp_110",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_110",
+      "target": "merion_f2_wp_111",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_111",
+      "target": "merion_f2_wp_112",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_112",
+      "target": "merion_f2_wp_113",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_113",
+      "target": "merion_f2_wp_114",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_114",
+      "target": "merion_f2_wp_115",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_115",
+      "target": "merion_f2_wp_116",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_116",
+      "target": "merion_f2_wp_117",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_117",
+      "target": "merion_f2_wp_118",
+      "distance": 24.35,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f2_wp_118",
       "target": "merion_f2_hall_s",
-      "distance": 243.52,
+      "distance": 24.35,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4138,16 +7922,184 @@
     },
     {
       "source": "merion_f3_hall_nw",
+      "target": "merion_f3_wp_119",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_119",
+      "target": "merion_f3_wp_120",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_120",
+      "target": "merion_f3_wp_121",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_121",
+      "target": "merion_f3_wp_122",
+      "distance": 24.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_122",
+      "target": "merion_f3_wp_123",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_123",
+      "target": "merion_f3_wp_124",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_124",
+      "target": "merion_f3_wp_125",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_125",
+      "target": "merion_f3_wp_126",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_126",
+      "target": "merion_f3_wp_127",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_127",
+      "target": "merion_f3_wp_128",
+      "distance": 24.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_128",
+      "target": "merion_f3_wp_129",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_129",
+      "target": "merion_f3_wp_130",
+      "distance": 24.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_130",
       "target": "merion_f3_hall_n",
-      "distance": 320.0,
+      "distance": 24.6,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_hall_n",
+      "target": "merion_f3_wp_131",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_131",
+      "target": "merion_f3_wp_132",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_132",
+      "target": "merion_f3_wp_133",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_133",
+      "target": "merion_f3_wp_134",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_134",
+      "target": "merion_f3_wp_135",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_135",
+      "target": "merion_f3_wp_136",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_136",
+      "target": "merion_f3_wp_137",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_137",
+      "target": "merion_f3_wp_138",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_138",
+      "target": "merion_f3_wp_139",
+      "distance": 25.94,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_139",
       "target": "merion_f3_hall_mid_e",
-      "distance": 259.42,
+      "distance": 25.94,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4162,8 +8114,96 @@
     },
     {
       "source": "merion_f3_hall_mid_e",
+      "target": "merion_f3_wp_140",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_140",
+      "target": "merion_f3_wp_141",
+      "distance": 26.06,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_141",
+      "target": "merion_f3_wp_142",
+      "distance": 25.97,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_142",
+      "target": "merion_f3_wp_143",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_143",
+      "target": "merion_f3_wp_144",
+      "distance": 26.06,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_144",
+      "target": "merion_f3_wp_145",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_145",
+      "target": "merion_f3_wp_146",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_146",
+      "target": "merion_f3_wp_147",
+      "distance": 26.06,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_147",
+      "target": "merion_f3_wp_148",
+      "distance": 25.96,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_148",
+      "target": "merion_f3_wp_149",
+      "distance": 25.97,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_149",
+      "target": "merion_f3_wp_150",
+      "distance": 26.06,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "merion_f3_wp_150",
       "target": "merion_f3_hall_se",
-      "distance": 311.97,
+      "distance": 25.96,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4226,24 +8266,176 @@
     },
     {
       "source": "mandeville_f1_hall_w",
+      "target": "mandeville_f1_wp_151",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_151",
+      "target": "mandeville_f1_wp_152",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_152",
+      "target": "mandeville_f1_wp_153",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_153",
+      "target": "mandeville_f1_wp_154",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_154",
+      "target": "mandeville_f1_wp_155",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_155",
+      "target": "mandeville_f1_wp_156",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_156",
+      "target": "mandeville_f1_wp_157",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_157",
+      "target": "mandeville_f1_wp_158",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_158",
+      "target": "mandeville_f1_wp_159",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_159",
+      "target": "mandeville_f1_wp_160",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_160",
+      "target": "mandeville_f1_wp_161",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_161",
+      "target": "mandeville_f1_wp_162",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_162",
       "target": "mandeville_f1_entrance",
-      "distance": 299.54,
+      "distance": 25.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f1_entrance",
+      "target": "mandeville_f1_wp_163",
+      "distance": 22.49,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_163",
+      "target": "mandeville_f1_wp_164",
+      "distance": 22.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_164",
+      "target": "mandeville_f1_wp_165",
+      "distance": 22.58,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_165",
       "target": "mandeville_f1_elev",
-      "distance": 90.14,
+      "distance": 22.49,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f1_elev",
+      "target": "mandeville_f1_wp_166",
+      "distance": 25.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_166",
+      "target": "mandeville_f1_wp_167",
+      "distance": 25.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_167",
+      "target": "mandeville_f1_wp_168",
+      "distance": 25.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_168",
+      "target": "mandeville_f1_wp_169",
+      "distance": 25.71,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f1_wp_169",
       "target": "mandeville_f1_hall_e",
-      "distance": 128.55,
+      "distance": 25.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4266,48 +8458,432 @@
     },
     {
       "source": "mandeville_f2_hall_w",
+      "target": "mandeville_f2_wp_170",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_170",
+      "target": "mandeville_f2_wp_171",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_171",
+      "target": "mandeville_f2_wp_172",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_172",
+      "target": "mandeville_f2_wp_173",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_173",
+      "target": "mandeville_f2_wp_174",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_174",
+      "target": "mandeville_f2_wp_175",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_175",
+      "target": "mandeville_f2_wp_176",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_176",
+      "target": "mandeville_f2_wp_177",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_177",
+      "target": "mandeville_f2_wp_178",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_178",
+      "target": "mandeville_f2_wp_179",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_179",
+      "target": "mandeville_f2_wp_180",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_180",
+      "target": "mandeville_f2_wp_181",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_181",
       "target": "mandeville_f2_lobby",
-      "distance": 299.54,
+      "distance": 25.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_lobby",
+      "target": "mandeville_f2_wp_182",
+      "distance": 22.95,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_182",
+      "target": "mandeville_f2_wp_183",
+      "distance": 23.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_183",
+      "target": "mandeville_f2_wp_184",
+      "distance": 23.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_184",
       "target": "mandeville_f2_elev",
-      "distance": 90.14,
+      "distance": 22.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_elev",
+      "target": "mandeville_f2_wp_185",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_185",
+      "target": "mandeville_f2_wp_186",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_186",
+      "target": "mandeville_f2_wp_187",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_187",
+      "target": "mandeville_f2_wp_188",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_188",
+      "target": "mandeville_f2_wp_189",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_189",
+      "target": "mandeville_f2_wp_190",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_190",
+      "target": "mandeville_f2_wp_191",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_191",
+      "target": "mandeville_f2_wp_192",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_192",
+      "target": "mandeville_f2_wp_193",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f2_wp_193",
       "target": "mandeville_f2_hall_e",
-      "distance": 185.0,
+      "distance": 26.23,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_hall_w",
+      "target": "mandeville_f3_wp_194",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_194",
+      "target": "mandeville_f3_wp_195",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_195",
+      "target": "mandeville_f3_wp_196",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_196",
+      "target": "mandeville_f3_wp_197",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_197",
+      "target": "mandeville_f3_wp_198",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_198",
+      "target": "mandeville_f3_wp_199",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_199",
+      "target": "mandeville_f3_wp_200",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_200",
+      "target": "mandeville_f3_wp_201",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_201",
+      "target": "mandeville_f3_wp_202",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_202",
+      "target": "mandeville_f3_wp_203",
+      "distance": 25.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_203",
+      "target": "mandeville_f3_wp_204",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_204",
+      "target": "mandeville_f3_wp_205",
+      "distance": 25.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_205",
       "target": "mandeville_f3_lobby",
-      "distance": 299.54,
+      "distance": 25.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_lobby",
+      "target": "mandeville_f3_wp_206",
+      "distance": 22.95,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_206",
+      "target": "mandeville_f3_wp_207",
+      "distance": 23.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_207",
+      "target": "mandeville_f3_wp_208",
+      "distance": 23.01,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_208",
       "target": "mandeville_f3_elev",
-      "distance": 90.14,
+      "distance": 22.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_elev",
+      "target": "mandeville_f3_wp_209",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_209",
+      "target": "mandeville_f3_wp_210",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_210",
+      "target": "mandeville_f3_wp_211",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_211",
+      "target": "mandeville_f3_wp_212",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_212",
+      "target": "mandeville_f3_wp_213",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_213",
+      "target": "mandeville_f3_wp_214",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_214",
+      "target": "mandeville_f3_wp_215",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_215",
+      "target": "mandeville_f3_wp_216",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_216",
+      "target": "mandeville_f3_wp_217",
+      "distance": 26.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "mandeville_f3_wp_217",
       "target": "mandeville_f3_hall_e",
-      "distance": 185.0,
+      "distance": 26.23,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4330,16 +8906,104 @@
     },
     {
       "source": "barbelin_f0_hall_w",
+      "target": "barbelin_f0_wp_218",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_218",
+      "target": "barbelin_f0_wp_219",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_219",
+      "target": "barbelin_f0_wp_220",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_220",
+      "target": "barbelin_f0_wp_221",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_221",
+      "target": "barbelin_f0_wp_222",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_222",
       "target": "barbelin_f0_hall_c",
-      "distance": 150.0,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_hall_c",
+      "target": "barbelin_f0_wp_223",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_223",
+      "target": "barbelin_f0_wp_224",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_224",
+      "target": "barbelin_f0_wp_225",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_225",
+      "target": "barbelin_f0_wp_226",
+      "distance": 25.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_226",
+      "target": "barbelin_f0_wp_227",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_227",
+      "target": "barbelin_f0_wp_228",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_wp_228",
       "target": "barbelin_f0_hall_e",
-      "distance": 180.0,
+      "distance": 25.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4362,24 +9026,136 @@
     },
     {
       "source": "barbelin_f1_entrance",
+      "target": "barbelin_f1_wp_229",
+      "distance": 23.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_229",
+      "target": "barbelin_f1_wp_230",
+      "distance": 23.4,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_230",
       "target": "barbelin_f1_hall_c",
-      "distance": 70.0,
+      "distance": 23.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_hall_w",
+      "target": "barbelin_f1_wp_231",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_231",
+      "target": "barbelin_f1_wp_232",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_232",
+      "target": "barbelin_f1_wp_233",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_233",
+      "target": "barbelin_f1_wp_234",
+      "distance": 25.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_234",
+      "target": "barbelin_f1_wp_235",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_235",
+      "target": "barbelin_f1_wp_236",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_236",
       "target": "barbelin_f1_hall_c",
-      "distance": 180.0,
+      "distance": 25.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_hall_c",
+      "target": "barbelin_f1_wp_237",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_237",
+      "target": "barbelin_f1_wp_238",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_238",
+      "target": "barbelin_f1_wp_239",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_239",
+      "target": "barbelin_f1_wp_240",
+      "distance": 25.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_240",
+      "target": "barbelin_f1_wp_241",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_241",
+      "target": "barbelin_f1_wp_242",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_242",
       "target": "barbelin_f1_hall_e",
-      "distance": 180.0,
+      "distance": 25.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4402,16 +9178,112 @@
     },
     {
       "source": "barbelin_f2_hall_w",
+      "target": "barbelin_f2_wp_243",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_243",
+      "target": "barbelin_f2_wp_244",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_244",
+      "target": "barbelin_f2_wp_245",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_245",
+      "target": "barbelin_f2_wp_246",
+      "distance": 25.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_246",
+      "target": "barbelin_f2_wp_247",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_247",
+      "target": "barbelin_f2_wp_248",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_248",
       "target": "barbelin_f2_hall_c",
-      "distance": 180.0,
+      "distance": 25.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_hall_c",
+      "target": "barbelin_f2_wp_249",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_249",
+      "target": "barbelin_f2_wp_250",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_250",
+      "target": "barbelin_f2_wp_251",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_251",
+      "target": "barbelin_f2_wp_252",
+      "distance": 25.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_252",
+      "target": "barbelin_f2_wp_253",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_253",
+      "target": "barbelin_f2_wp_254",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_254",
       "target": "barbelin_f2_hall_e",
-      "distance": 180.0,
+      "distance": 25.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4442,16 +9314,96 @@
     },
     {
       "source": "barbelin_f4_hall_w",
+      "target": "barbelin_f4_wp_255",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_255",
+      "target": "barbelin_f4_wp_256",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_256",
+      "target": "barbelin_f4_wp_257",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_257",
+      "target": "barbelin_f4_wp_258",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_258",
+      "target": "barbelin_f4_wp_259",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_259",
       "target": "barbelin_f4_hall_c",
-      "distance": 150.0,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f4_hall_c",
+      "target": "barbelin_f4_wp_260",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_260",
+      "target": "barbelin_f4_wp_261",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_261",
+      "target": "barbelin_f4_wp_262",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_262",
+      "target": "barbelin_f4_wp_263",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_263",
+      "target": "barbelin_f4_wp_264",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_264",
       "target": "barbelin_f4_hall_e",
-      "distance": 150.0,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4514,16 +9466,96 @@
     },
     {
       "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_wp_265",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_265",
+      "target": "bellarmine_f0_wp_266",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_266",
+      "target": "bellarmine_f0_wp_267",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_267",
+      "target": "bellarmine_f0_wp_268",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_268",
+      "target": "bellarmine_f0_wp_269",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_269",
       "target": "bellarmine_f0_hall_w",
-      "distance": 151.33,
+      "distance": 25.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_wp_270",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_270",
+      "target": "bellarmine_f0_wp_271",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_271",
+      "target": "bellarmine_f0_wp_272",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_272",
+      "target": "bellarmine_f0_wp_273",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_273",
+      "target": "bellarmine_f0_wp_274",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_274",
       "target": "bellarmine_f0_hall_e",
-      "distance": 151.33,
+      "distance": 25.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4546,16 +9578,96 @@
     },
     {
       "source": "bellarmine_f1_hall_w",
+      "target": "bellarmine_f1_wp_275",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_275",
+      "target": "bellarmine_f1_wp_276",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_276",
+      "target": "bellarmine_f1_wp_277",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_277",
+      "target": "bellarmine_f1_wp_278",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_278",
+      "target": "bellarmine_f1_wp_279",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_279",
       "target": "bellarmine_f1_hall_c",
-      "distance": 151.33,
+      "distance": 25.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f1_hall_c",
+      "target": "bellarmine_f1_wp_280",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_280",
+      "target": "bellarmine_f1_wp_281",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_281",
+      "target": "bellarmine_f1_wp_282",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_282",
+      "target": "bellarmine_f1_wp_283",
+      "distance": 25.22,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_283",
+      "target": "bellarmine_f1_wp_284",
+      "distance": 25.23,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_284",
       "target": "bellarmine_f1_hall_e",
-      "distance": 151.33,
+      "distance": 25.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4626,32 +9738,32 @@
     },
     {
       "source": "merion_f1_110B",
-      "target": "merion_f1_hall_s",
-      "distance": 136.83,
+      "target": "merion_f1_wp_24",
+      "distance": 45.6,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_112",
-      "target": "merion_f1_hall_s",
-      "distance": 148.79,
+      "target": "merion_f1_wp_24",
+      "distance": 79.92,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_113",
-      "target": "merion_f1_hall_s",
-      "distance": 140.31,
+      "target": "merion_f1_wp_25",
+      "distance": 103.19,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_115",
-      "target": "merion_f1_hall_s",
-      "distance": 153.09,
+      "target": "merion_f1_wp_28",
+      "distance": 150.36,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4682,144 +9794,144 @@
     },
     {
       "source": "merion_f1_125",
-      "target": "merion_f1_hall_s",
-      "distance": 178.59,
+      "target": "merion_f1_wp_73",
+      "distance": 176.77,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_126",
-      "target": "merion_f1_hall_s",
-      "distance": 140.33,
+      "target": "merion_f1_wp_72",
+      "distance": 128.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_132",
-      "target": "merion_f1_hall_s",
-      "distance": 186.74,
+      "target": "merion_f1_wp_60",
+      "distance": 148.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_133",
-      "target": "merion_f1_hall_se",
-      "distance": 168.98,
+      "target": "merion_f1_wp_60",
+      "distance": 117.73,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_134",
-      "target": "merion_f1_hall_se",
-      "distance": 149.44,
+      "target": "merion_f1_wp_69",
+      "distance": 92.69,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_135",
-      "target": "merion_f1_hall_s",
-      "distance": 124.81,
+      "target": "merion_f1_wp_69",
+      "distance": 49.58,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_140",
-      "target": "merion_f1_hall_s",
-      "distance": 66.97,
+      "target": "merion_f1_wp_27",
+      "distance": 30.06,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_144E",
-      "target": "merion_f1_hall_s",
-      "distance": 98.57,
+      "target": "merion_f1_wp_26",
+      "distance": 58.32,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_146",
-      "target": "merion_f1_entrance",
-      "distance": 174.23,
+      "target": "merion_f1_wp_21",
+      "distance": 92.87,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_148H",
-      "target": "merion_f1_entrance",
-      "distance": 194.69,
+      "target": "merion_f1_wp_41",
+      "distance": 108.28,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_150",
-      "target": "merion_f1_hall_mid_e",
-      "distance": 125.81,
+      "target": "merion_f1_wp_53",
+      "distance": 122.15,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_160",
-      "target": "merion_f1_hall_ne",
-      "distance": 201.49,
+      "target": "merion_f1_wp_41",
+      "distance": 31.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_161A",
-      "target": "merion_f1_hall_ne",
-      "distance": 264.21,
+      "target": "merion_f1_wp_39",
+      "distance": 32.72,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_161B",
-      "target": "merion_f1_hall_nw",
-      "distance": 207.4,
+      "target": "merion_f1_wp_36",
+      "distance": 31.79,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_162",
-      "target": "merion_f1_entrance",
-      "distance": 170.58,
+      "target": "merion_f1_wp_38",
+      "distance": 82.17,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_172",
-      "target": "merion_f1_hall_nw",
-      "distance": 169.14,
+      "target": "merion_f1_wp_34",
+      "distance": 49.34,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_173",
-      "target": "merion_f1_hall_nw",
-      "distance": 138.03,
+      "target": "merion_f1_wp_33",
+      "distance": 62.11,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_174",
-      "target": "merion_f1_hall_nw",
-      "distance": 90.47,
+      "target": "merion_f1_wp_30",
+      "distance": 75.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4834,40 +9946,40 @@
     },
     {
       "source": "merion_f1_180B",
-      "target": "merion_f1_hall_nw",
-      "distance": 156.94,
+      "target": "merion_f1_wp_11",
+      "distance": 76.86,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_184",
-      "target": "merion_f1_entrance",
-      "distance": 133.52,
+      "target": "merion_f1_wp_8",
+      "distance": 107.83,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_185",
-      "target": "merion_f1_entrance",
-      "distance": 166.5,
+      "target": "merion_f1_wp_9",
+      "distance": 135.32,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f1_186",
-      "target": "merion_f1_hall_nw",
-      "distance": 183.91,
+      "target": "merion_f1_wp_11",
+      "distance": 117.33,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_206",
-      "target": "merion_f2_hall_nw",
-      "distance": 189.64,
+      "target": "merion_f2_wp_80",
+      "distance": 66.58,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -4962,128 +10074,128 @@
     },
     {
       "source": "merion_f2_224",
-      "target": "merion_f2_hall_s",
-      "distance": 183.81,
+      "target": "merion_f2_wp_118",
+      "distance": 183.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_228",
-      "target": "merion_f2_hall_s",
-      "distance": 120.51,
+      "target": "merion_f2_wp_115",
+      "distance": 79.66,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_229",
-      "target": "merion_f2_hall_s",
-      "distance": 112.06,
+      "target": "merion_f2_wp_115",
+      "distance": 41.02,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_230",
-      "target": "merion_f2_hall_s",
-      "distance": 75.12,
+      "target": "merion_f2_wp_116",
+      "distance": 8.83,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_231",
-      "target": "merion_f2_hall_s",
-      "distance": 118.81,
+      "target": "merion_f2_wp_114",
+      "distance": 3.02,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_244E",
-      "target": "merion_f2_hall_s",
-      "distance": 88.31,
+      "target": "merion_f2_wp_117",
+      "distance": 72.46,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_250",
-      "target": "merion_f2_hall_mid_e",
-      "distance": 146.18,
+      "target": "merion_f2_wp_100",
+      "distance": 122.39,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_254",
-      "target": "merion_f2_hall_mid_e",
-      "distance": 115.27,
+      "target": "merion_f2_wp_100",
+      "distance": 86.97,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_255",
-      "target": "merion_f2_hall_mid_e",
-      "distance": 155.03,
+      "target": "merion_f2_wp_102",
+      "distance": 97.06,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_260",
-      "target": "merion_f2_hall_nw",
-      "distance": 247.18,
+      "target": "merion_f2_wp_83",
+      "distance": 33.88,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_261",
-      "target": "merion_f2_hall_ne",
-      "distance": 234.48,
+      "target": "merion_f2_wp_85",
+      "distance": 68.52,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_263",
-      "target": "merion_f2_hall_nw",
-      "distance": 263.27,
+      "target": "merion_f2_wp_83",
+      "distance": 68.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_264",
-      "target": "merion_f2_hall_nw",
-      "distance": 242.64,
+      "target": "merion_f2_wp_82",
+      "distance": 70.08,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_265",
-      "target": "merion_f2_hall_nw",
-      "distance": 215.8,
+      "target": "merion_f2_wp_81",
+      "distance": 67.59,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_270",
-      "target": "merion_f2_hall_mid_e",
-      "distance": 219.93,
+      "target": "merion_f2_wp_85",
+      "distance": 81.43,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_274",
-      "target": "merion_f2_hall_nw",
-      "distance": 89.1,
+      "target": "merion_f2_wp_76",
+      "distance": 55.67,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5106,64 +10218,64 @@
     },
     {
       "source": "merion_f2_280",
-      "target": "merion_f2_hall_nw",
-      "distance": 210.07,
+      "target": "merion_f2_wp_76",
+      "distance": 194.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_280S",
-      "target": "merion_f2_hall_nw",
-      "distance": 187.81,
+      "target": "merion_f2_wp_74",
+      "distance": 184.48,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_281",
-      "target": "merion_f2_hall_nw",
-      "distance": 266.19,
+      "target": "merion_f2_wp_78",
+      "distance": 236.37,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_282",
-      "target": "merion_f2_hall_nw",
-      "distance": 253.62,
+      "target": "merion_f2_wp_76",
+      "distance": 238.29,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_283",
-      "target": "merion_f2_hall_nw",
-      "distance": 245.69,
+      "target": "merion_f2_wp_75",
+      "distance": 238.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_284",
-      "target": "merion_f2_hall_nw",
-      "distance": 241.1,
+      "target": "merion_f2_wp_74",
+      "distance": 240.12,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_285",
-      "target": "merion_f2_hall_nw",
-      "distance": 198.76,
+      "target": "merion_f2_wp_74",
+      "distance": 198.64,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f2_292L",
-      "target": "merion_f2_hall_nw",
-      "distance": 139.63,
+      "target": "merion_f2_wp_78",
+      "distance": 59.98,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5194,56 +10306,56 @@
     },
     {
       "source": "merion_f3_316A",
-      "target": "merion_f3_hall_se",
-      "distance": 111.4,
+      "target": "merion_f3_wp_148",
+      "distance": 87.94,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_320",
-      "target": "merion_f3_hall_se",
-      "distance": 228.55,
+      "target": "merion_f3_wp_146",
+      "distance": 180.06,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_330",
-      "target": "merion_f3_hall_mid_e",
-      "distance": 201.08,
+      "target": "merion_f3_wp_143",
+      "distance": 172.45,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_332",
-      "target": "merion_f3_hall_mid_e",
-      "distance": 218.03,
+      "target": "merion_f3_wp_135",
+      "distance": 179.99,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_341F",
-      "target": "merion_f3_hall_se",
-      "distance": 228.13,
+      "target": "merion_f3_wp_150",
+      "distance": 226.18,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_344E",
-      "target": "merion_f3_hall_se",
-      "distance": 167.56,
+      "target": "merion_f3_wp_150",
+      "distance": 165.23,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_350",
-      "target": "merion_f3_hall_se",
-      "distance": 185.45,
+      "target": "merion_f3_wp_145",
+      "distance": 106.97,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5258,56 +10370,56 @@
     },
     {
       "source": "merion_f3_370",
-      "target": "merion_f3_hall_n",
-      "distance": 94.68,
+      "target": "merion_f3_wp_128",
+      "distance": 68.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_370C",
-      "target": "merion_f3_hall_n",
-      "distance": 56.22,
+      "target": "merion_f3_wp_130",
+      "distance": 52.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_372",
-      "target": "merion_f3_hall_n",
-      "distance": 106.52,
+      "target": "merion_f3_wp_131",
+      "distance": 101.21,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_375",
-      "target": "merion_f3_hall_n",
-      "distance": 140.08,
+      "target": "merion_f3_wp_127",
+      "distance": 105.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_376",
-      "target": "merion_f3_hall_n",
-      "distance": 160.18,
+      "target": "merion_f3_wp_126",
+      "distance": 106.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_380",
-      "target": "merion_f3_hall_nw",
-      "distance": 254.16,
+      "target": "merion_f3_wp_123",
+      "distance": 217.29,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_381",
-      "target": "merion_f3_hall_nw",
-      "distance": 226.8,
+      "target": "merion_f3_wp_121",
+      "distance": 218.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5322,32 +10434,32 @@
     },
     {
       "source": "merion_f3_384",
-      "target": "merion_f3_hall_nw",
-      "distance": 124.32,
+      "target": "merion_f3_wp_122",
+      "distance": 81.82,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "merion_f3_392E",
-      "target": "merion_f3_hall_nw",
-      "distance": 162.25,
+      "target": "merion_f3_wp_124",
+      "distance": 59.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f1_107",
-      "target": "mandeville_f1_hall_w",
-      "distance": 132.76,
+      "target": "mandeville_f1_wp_152",
+      "distance": 57.15,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f1_111",
-      "target": "mandeville_f1_entrance",
-      "distance": 175.36,
+      "target": "mandeville_f1_wp_156",
+      "distance": 57.88,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5355,23 +10467,23 @@
     {
       "source": "mandeville_f1_120",
       "target": "mandeville_f1_hall_w",
-      "distance": 157.18,
+      "distance": 164.11,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f1_148",
-      "target": "mandeville_f1_entrance",
-      "distance": 153.43,
+      "target": "mandeville_f1_wp_160",
+      "distance": 129.37,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f1_155",
-      "target": "mandeville_f1_hall_w",
-      "distance": 128.49,
+      "target": "mandeville_f1_wp_156",
+      "distance": 139.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5379,55 +10491,55 @@
     {
       "source": "mandeville_f1_168",
       "target": "mandeville_f1_hall_w",
-      "distance": 111.82,
+      "distance": 136.41,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_210",
-      "target": "mandeville_f2_lobby",
-      "distance": 125.78,
+      "target": "mandeville_f2_wp_177",
+      "distance": 40.63,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_216",
-      "target": "mandeville_f2_lobby",
-      "distance": 62.57,
+      "target": "mandeville_f2_wp_180",
+      "distance": 76.45,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_220",
-      "target": "mandeville_f2_lobby",
-      "distance": 189.29,
+      "target": "mandeville_f2_wp_186",
+      "distance": 111.48,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_222",
-      "target": "mandeville_f2_hall_e",
-      "distance": 199.98,
+      "target": "mandeville_f2_wp_187",
+      "distance": 149.01,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_224",
-      "target": "mandeville_f2_hall_e",
-      "distance": 181.37,
+      "target": "mandeville_f2_wp_188",
+      "distance": 144.49,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_225",
-      "target": "mandeville_f2_hall_e",
-      "distance": 175.36,
+      "target": "mandeville_f2_wp_189",
+      "distance": 142.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5435,127 +10547,127 @@
     {
       "source": "mandeville_f2_254",
       "target": "mandeville_f2_hall_e",
-      "distance": 88.12,
+      "distance": 24.82,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_262",
-      "target": "mandeville_f2_hall_w",
-      "distance": 25.14,
+      "target": "mandeville_f2_wp_171",
+      "distance": 163.48,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_274",
-      "target": "mandeville_f2_hall_e",
-      "distance": 92.0,
+      "target": "mandeville_f2_wp_187",
+      "distance": 33.67,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_282",
-      "target": "mandeville_f2_lobby",
-      "distance": 155.95,
+      "target": "mandeville_f2_wp_179",
+      "distance": 205.04,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f2_285",
-      "target": "mandeville_f2_hall_e",
-      "distance": 130.65,
+      "target": "mandeville_f2_wp_193",
+      "distance": 90.31,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_317",
-      "target": "mandeville_f3_hall_w",
-      "distance": 113.5,
+      "target": "mandeville_f3_wp_199",
+      "distance": 186.92,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_325",
-      "target": "mandeville_f3_hall_e",
-      "distance": 147.01,
+      "target": "mandeville_f3_wp_213",
+      "distance": 112.29,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_372",
-      "target": "mandeville_f3_lobby",
-      "distance": 145.76,
+      "target": "mandeville_f3_wp_202",
+      "distance": 178.41,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_375",
-      "target": "mandeville_f3_hall_w",
-      "distance": 154.74,
+      "target": "mandeville_f3_wp_200",
+      "distance": 183.59,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_376",
-      "target": "mandeville_f3_hall_w",
-      "distance": 134.76,
+      "target": "mandeville_f3_wp_200",
+      "distance": 186.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_379",
-      "target": "mandeville_f3_hall_w",
-      "distance": 98.88,
+      "target": "mandeville_f3_wp_198",
+      "distance": 188.01,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_381",
-      "target": "mandeville_f3_hall_w",
-      "distance": 77.57,
+      "target": "mandeville_f3_wp_197",
+      "distance": 186.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "mandeville_f3_383",
-      "target": "mandeville_f3_hall_w",
-      "distance": 61.03,
+      "target": "mandeville_f3_wp_196",
+      "distance": 188.44,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G02",
-      "target": "barbelin_f0_hall_c",
-      "distance": 83.66,
+      "target": "barbelin_f0_wp_224",
+      "distance": 58.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08",
-      "target": "barbelin_f0_hall_w",
-      "distance": 95.34,
+      "target": "barbelin_f0_wp_219",
+      "distance": 75.76,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08A",
-      "target": "barbelin_f0_hall_c",
-      "distance": 106.32,
+      "target": "barbelin_f0_wp_222",
+      "distance": 100.57,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5570,16 +10682,16 @@
     },
     {
       "source": "barbelin_f0_G08C",
-      "target": "barbelin_f0_hall_c",
-      "distance": 99.54,
+      "target": "barbelin_f0_wp_223",
+      "distance": 99.35,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08D",
-      "target": "barbelin_f0_hall_c",
-      "distance": 42.07,
+      "target": "barbelin_f0_wp_223",
+      "distance": 33.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5594,16 +10706,16 @@
     },
     {
       "source": "barbelin_f0_G08F",
-      "target": "barbelin_f0_hall_c",
-      "distance": 52.25,
+      "target": "barbelin_f0_wp_222",
+      "distance": 39.33,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G09",
-      "target": "barbelin_f0_hall_w",
-      "distance": 121.87,
+      "target": "barbelin_f0_wp_219",
+      "distance": 106.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5626,8 +10738,8 @@
     },
     {
       "source": "barbelin_f0_G10D",
-      "target": "barbelin_f0_hall_w",
-      "distance": 31.99,
+      "target": "barbelin_f0_wp_218",
+      "distance": 29.41,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5770,64 +10882,64 @@
     },
     {
       "source": "barbelin_f0_G36B",
-      "target": "barbelin_f0_hall_w",
-      "distance": 311.03,
+      "target": "barbelin_f0_wp_220",
+      "distance": 304.85,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G36C",
-      "target": "barbelin_f0_hall_c",
-      "distance": 311.91,
+      "target": "barbelin_f0_wp_220",
+      "distance": 304.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G36D",
-      "target": "barbelin_f0_hall_c",
-      "distance": 309.44,
+      "target": "barbelin_f0_wp_221",
+      "distance": 304.64,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G36E",
-      "target": "barbelin_f0_hall_c",
-      "distance": 305.81,
+      "target": "barbelin_f0_wp_222",
+      "distance": 304.62,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G44",
-      "target": "barbelin_f0_hall_c",
-      "distance": 407.75,
+      "target": "barbelin_f0_wp_225",
+      "distance": 400.79,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G44A",
-      "target": "barbelin_f0_hall_c",
-      "distance": 323.4,
+      "target": "barbelin_f0_wp_224",
+      "distance": 320.35,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G44B",
-      "target": "barbelin_f0_hall_c",
-      "distance": 299.92,
+      "target": "barbelin_f0_wp_225",
+      "distance": 290.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_102",
-      "target": "barbelin_f1_hall_c",
-      "distance": 124.07,
+      "target": "barbelin_f1_wp_237",
+      "distance": 122.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5842,48 +10954,48 @@
     },
     {
       "source": "barbelin_f1_108",
-      "target": "barbelin_f1_hall_c",
-      "distance": 109.13,
+      "target": "barbelin_f1_wp_235",
+      "distance": 97.99,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108A",
-      "target": "barbelin_f1_hall_w",
-      "distance": 84.36,
+      "target": "barbelin_f1_wp_232",
+      "distance": 68.83,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108B",
-      "target": "barbelin_f1_hall_w",
-      "distance": 123.22,
+      "target": "barbelin_f1_wp_232",
+      "distance": 110.44,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108C",
-      "target": "barbelin_f1_hall_w",
-      "distance": 144.2,
+      "target": "barbelin_f1_wp_233",
+      "distance": 116.77,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108D",
-      "target": "barbelin_f1_hall_c",
-      "distance": 137.21,
+      "target": "barbelin_f1_wp_234",
+      "distance": 116.59,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108E",
-      "target": "barbelin_f1_hall_c",
-      "distance": 121.34,
+      "target": "barbelin_f1_wp_236",
+      "distance": 116.79,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5898,8 +11010,8 @@
     },
     {
       "source": "barbelin_f1_108G",
-      "target": "barbelin_f1_hall_c",
-      "distance": 80.54,
+      "target": "barbelin_f1_wp_236",
+      "distance": 75.84,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -5962,16 +11074,16 @@
     },
     {
       "source": "barbelin_f1_110G",
-      "target": "barbelin_f1_hall_w",
-      "distance": 128.83,
+      "target": "barbelin_f1_wp_231",
+      "distance": 126.81,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_110H",
-      "target": "barbelin_f1_hall_w",
-      "distance": 81.47,
+      "target": "barbelin_f1_wp_231",
+      "distance": 77.85,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6034,8 +11146,8 @@
     },
     {
       "source": "barbelin_f1_121",
-      "target": "barbelin_f1_hall_e",
-      "distance": 180.27,
+      "target": "barbelin_f1_wp_242",
+      "distance": 178.18,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6050,16 +11162,16 @@
     },
     {
       "source": "barbelin_f1_121C",
-      "target": "barbelin_f1_entrance",
-      "distance": 147.5,
+      "target": "barbelin_f1_wp_241",
+      "distance": 141.11,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_121D",
-      "target": "barbelin_f1_hall_e",
-      "distance": 120.85,
+      "target": "barbelin_f1_wp_242",
+      "distance": 116.33,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6394,48 +11506,48 @@
     },
     {
       "source": "barbelin_f2_211C",
-      "target": "barbelin_f2_hall_w",
-      "distance": 107.1,
+      "target": "barbelin_f2_wp_243",
+      "distance": 105.24,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211D",
-      "target": "barbelin_f2_hall_w",
-      "distance": 117.88,
+      "target": "barbelin_f2_wp_244",
+      "distance": 111.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211E",
-      "target": "barbelin_f2_hall_w",
-      "distance": 132.13,
+      "target": "barbelin_f2_wp_245",
+      "distance": 113.45,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211F",
-      "target": "barbelin_f2_hall_c",
-      "distance": 115.22,
+      "target": "barbelin_f2_wp_246",
+      "distance": 89.5,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211G",
-      "target": "barbelin_f2_hall_c",
-      "distance": 123.92,
+      "target": "barbelin_f2_wp_247",
+      "distance": 110.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211H",
-      "target": "barbelin_f2_hall_c",
-      "distance": 110.43,
+      "target": "barbelin_f2_wp_248",
+      "distance": 105.43,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6458,8 +11570,8 @@
     },
     {
       "source": "barbelin_f2_211L",
-      "target": "barbelin_f2_hall_c",
-      "distance": 66.57,
+      "target": "barbelin_f2_wp_249",
+      "distance": 63.82,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6474,48 +11586,48 @@
     },
     {
       "source": "barbelin_f2_211N",
-      "target": "barbelin_f2_hall_c",
-      "distance": 71.79,
+      "target": "barbelin_f2_wp_248",
+      "distance": 64.01,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211P",
-      "target": "barbelin_f2_hall_c",
-      "distance": 63.58,
+      "target": "barbelin_f2_wp_247",
+      "distance": 40.92,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211Q",
-      "target": "barbelin_f2_hall_c",
-      "distance": 90.25,
+      "target": "barbelin_f2_wp_246",
+      "distance": 51.12,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211R",
-      "target": "barbelin_f2_hall_w",
-      "distance": 99.04,
+      "target": "barbelin_f2_wp_245",
+      "distance": 64.07,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211S",
-      "target": "barbelin_f2_hall_w",
-      "distance": 81.92,
+      "target": "barbelin_f2_wp_244",
+      "distance": 63.55,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211T",
-      "target": "barbelin_f2_hall_w",
-      "distance": 69.92,
+      "target": "barbelin_f2_wp_243",
+      "distance": 63.64,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6754,24 +11866,24 @@
     },
     {
       "source": "barbelin_f2_230",
-      "target": "barbelin_f2_hall_w",
-      "distance": 319.56,
+      "target": "barbelin_f2_wp_243",
+      "distance": 318.29,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_230A",
-      "target": "barbelin_f2_hall_w",
-      "distance": 357.9,
+      "target": "barbelin_f2_wp_244",
+      "distance": 354.93,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_230B",
-      "target": "barbelin_f2_hall_w",
-      "distance": 351.31,
+      "target": "barbelin_f2_wp_243",
+      "distance": 351.17,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6786,168 +11898,168 @@
     },
     {
       "source": "barbelin_f2_232",
-      "target": "barbelin_f2_hall_w",
-      "distance": 326.22,
+      "target": "barbelin_f2_wp_244",
+      "distance": 320.97,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_232A",
-      "target": "barbelin_f2_hall_w",
-      "distance": 368.74,
+      "target": "barbelin_f2_wp_244",
+      "distance": 364.08,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_234",
-      "target": "barbelin_f2_hall_w",
-      "distance": 335.62,
+      "target": "barbelin_f2_wp_245",
+      "distance": 327.64,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236",
-      "target": "barbelin_f2_hall_w",
-      "distance": 332.93,
+      "target": "barbelin_f2_wp_245",
+      "distance": 320.95,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236A",
-      "target": "barbelin_f2_hall_c",
-      "distance": 339.53,
+      "target": "barbelin_f2_wp_246",
+      "distance": 330.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236B",
-      "target": "barbelin_f2_hall_c",
-      "distance": 360.43,
+      "target": "barbelin_f2_wp_246",
+      "distance": 350.87,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236C",
-      "target": "barbelin_f2_hall_w",
-      "distance": 370.95,
+      "target": "barbelin_f2_wp_245",
+      "distance": 362.08,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238",
-      "target": "barbelin_f2_hall_c",
-      "distance": 320.54,
+      "target": "barbelin_f2_wp_247",
+      "distance": 318.34,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238A",
-      "target": "barbelin_f2_hall_c",
-      "distance": 360.78,
+      "target": "barbelin_f2_wp_248",
+      "distance": 359.68,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238B",
-      "target": "barbelin_f2_hall_c",
-      "distance": 354.31,
+      "target": "barbelin_f2_wp_247",
+      "distance": 350.83,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238C",
-      "target": "barbelin_f2_hall_c",
-      "distance": 324.94,
+      "target": "barbelin_f2_wp_247",
+      "distance": 319.74,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_240",
-      "target": "barbelin_f2_hall_c",
-      "distance": 318.61,
+      "target": "barbelin_f2_wp_248",
+      "distance": 318.48,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244",
-      "target": "barbelin_f2_hall_c",
-      "distance": 389.94,
+      "target": "barbelin_f2_wp_250",
+      "distance": 385.86,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244A",
-      "target": "barbelin_f2_hall_c",
-      "distance": 321.01,
+      "target": "barbelin_f2_wp_251",
+      "distance": 312.29,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244B",
-      "target": "barbelin_f2_hall_c",
-      "distance": 414.66,
+      "target": "barbelin_f2_wp_251",
+      "distance": 406.63,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244C",
-      "target": "barbelin_f2_hall_c",
-      "distance": 415.22,
+      "target": "barbelin_f2_wp_250",
+      "distance": 411.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244D",
-      "target": "barbelin_f2_hall_c",
-      "distance": 400.89,
+      "target": "barbelin_f2_wp_249",
+      "distance": 399.41,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244E",
-      "target": "barbelin_f2_hall_c",
-      "distance": 374.7,
+      "target": "barbelin_f2_wp_249",
+      "distance": 373.38,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244F",
-      "target": "barbelin_f2_hall_c",
-      "distance": 355.7,
+      "target": "barbelin_f2_wp_249",
+      "distance": 353.88,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_246",
-      "target": "barbelin_f2_hall_c",
-      "distance": 283.46,
+      "target": "barbelin_f2_wp_251",
+      "distance": 272.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_247",
-      "target": "barbelin_f2_hall_e",
-      "distance": 213.66,
+      "target": "barbelin_f2_wp_252",
+      "distance": 198.46,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -6994,8 +12106,8 @@
     },
     {
       "source": "barbelin_f2_264",
-      "target": "barbelin_f2_hall_e",
-      "distance": 206.57,
+      "target": "barbelin_f2_wp_254",
+      "distance": 204.25,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -7066,24 +12178,24 @@
     },
     {
       "source": "barbelin_f4_349",
-      "target": "barbelin_f4_hall_e",
-      "distance": 191.75,
+      "target": "barbelin_f4_wp_263",
+      "distance": 184.73,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f4_352",
-      "target": "barbelin_f4_hall_e",
-      "distance": 229.29,
+      "target": "barbelin_f4_wp_263",
+      "distance": 224.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f4_353",
-      "target": "barbelin_f4_hall_e",
-      "distance": 181.64,
+      "target": "barbelin_f4_wp_264",
+      "distance": 181.37,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -7122,8 +12234,8 @@
     },
     {
       "source": "bellarmine_f0_G10",
-      "target": "bellarmine_f0_hall_e",
-      "distance": 27.92,
+      "target": "bellarmine_f0_wp_274",
+      "distance": 8.58,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -7146,24 +12258,24 @@
     },
     {
       "source": "bellarmine_f0_G50",
-      "target": "bellarmine_f0_hall_w",
-      "distance": 217.1,
+      "target": "bellarmine_f0_wp_269",
+      "distance": 215.85,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f0_G61",
-      "target": "bellarmine_f0_hall_w",
-      "distance": 81.15,
+      "target": "bellarmine_f0_wp_268",
+      "distance": 65.34,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f1_101C",
-      "target": "bellarmine_f1_hall_e",
-      "distance": 367.0,
+      "target": "bellarmine_f1_wp_284",
+      "distance": 366.25,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -7178,32 +12290,32 @@
     },
     {
       "source": "bellarmine_f1_105A",
-      "target": "bellarmine_f1_hall_e",
-      "distance": 151.12,
+      "target": "bellarmine_f1_wp_284",
+      "distance": 148.77,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f1_105B",
-      "target": "bellarmine_f1_hall_e",
-      "distance": 119.81,
+      "target": "bellarmine_f1_wp_284",
+      "distance": 117.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f1_106A",
-      "target": "bellarmine_f1_hall_e",
-      "distance": 81.14,
+      "target": "bellarmine_f1_wp_284",
+      "distance": 79.24,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f1_107A",
-      "target": "bellarmine_f1_hall_e",
-      "distance": 35.87,
+      "target": "bellarmine_f1_wp_284",
+      "distance": 35.39,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true

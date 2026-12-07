@@ -12,7 +12,7 @@ Pure Python standard library, so there's nothing to pip install.
 | routing/\_\_init\_\_.py | Lets other code import it with one line. |
 | tests/test_routing.py | The 14 tests: a small made-up building plus Sean's real graph. |
 | routing/README.md | This file: what each part does and how to run it. |
-| data/processed/campus_graph.json | Sean's graph file. Not part of this branch, since it lives on feat/sean-blueprint-parser, but the code needs it to run (see "Try it" below). |
+| data/processed/campus_graph.json | Sean's graph file: the default input (see "Where the graph comes from" below). |
 
 ## Features
 - **Accessible mode** (accessible=True): never uses stairs or anything marked
@@ -22,7 +22,7 @@ Pure Python standard library, so there's nothing to pip install.
   - Graph-wide, until unblocked: graph.block_edge(a, b), graph.block_node(id),
     graph.unblock_*, graph.clear_blocks()
   - For one request only: find_route(..., blocked_edges=[(a, b)], blocked_nodes=[id])
-- Skips edges whose is_active is false (the DB team can flip these).
+- Skips edges whose is_active is false (set by closing them in the database).
 - Returns turn-by-turn directions for the frontend.
 
 ## Try it (from backend/)
@@ -30,11 +30,15 @@ Pure Python standard library, so there's nothing to pip install.
 python -m routing --list merion                       # find node ids
 python -m routing merion_f1_entrance merion_f3_hall_nw
 python -m routing merion_f1_entrance merion_f3_hall_nw --accessible
+python -m routing merion_f1_entrance merion_f3_hall_nw --accessible --db   # graph from the database
 python -m unittest discover -s tests -v               # run the tests
 ```
-The graph file currently lives on feat/sean-blueprint-parser. Until that branch
-is merged, either check out the JSON from it or point at it directly:
-ACCESSPATH_GRAPH=/path/to/campus_graph.json python -m routing ...
+
+## Where the graph comes from
+- **Default:** data/processed/campus_graph.json.
+- **Another file:** `--graph PATH`, or set `ACCESSPATH_GRAPH=PATH`.
+- **The database:** `--db`. Closed elevators and hallways are avoided; needs the
+  database running (see [db/README](../db/README.md)). The API always uses the database.
 
 ## Notes on the A* heuristic
 Each building's canvas_x/canvas_y is its own 0–1000 frame, so straight-line

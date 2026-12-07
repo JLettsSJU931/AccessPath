@@ -10,7 +10,8 @@ export default function CampusMap({
   route,
   closures = [],
   start,
-  goal
+  goal,
+  activeNodeId
 }) {
   const [edges, setEdges] = useState([])
   const [loading, setLoading] = useState(false)
@@ -53,13 +54,33 @@ export default function CampusMap({
       cancelled = true
     }
   }, [building, floor])
+  useEffect(() => {
+    const img = document.querySelector('.floor-plan-image')
 
+    if (img) {
+      console.log('Floor plan dimensions:', {
+        naturalWidth: img.naturalWidth,
+        naturalHeight: img.naturalHeight,
+        aspectRatio: img.naturalWidth / img.naturalHeight
+      })
+    }
+  }, [planUrl])
   // Only display nodes belonging to the selected floor
   const floorNodes = nodes.filter(node =>
     node.building === building &&
     node.floor === floor
   )
-
+  console.table(
+    floorNodes
+      .filter(node => node.type !== 'room')
+      .map(node => ({
+        id: node.id,
+        label: node.label,
+        type: node.type,
+        x: node.canvas_x,
+        y: node.canvas_y
+    }))
+)
   // Determine which nodes are part of the calculated route
   const routeNodes = route?.found ? route.path || [] : []
 
@@ -112,8 +133,9 @@ export default function CampusMap({
           .map(([x, y]) => `${x},${y}`)
           .join(' ')}
         fill="none"
-        stroke="#94a3b8"
-        strokeWidth="2.5"
+        stroke="#64748b"
+        strokeOpacity="0.4"
+        strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -192,6 +214,7 @@ export default function CampusMap({
                   stroke="#2563eb"
                   strokeWidth="12"
                   strokeLinecap="round"
+                  strokeOpacity="0.75"
                 />
               ))}
             </g>
@@ -203,6 +226,7 @@ export default function CampusMap({
                 const isGoal = node.id === goal
                 const isOnRoute = routeIds.has(node.id)
                 const isClosed = isNodeClosed(node)
+                const isActive = node.id === activeNodeId
 
                 let fill = '#64748b'
 
@@ -218,6 +242,16 @@ export default function CampusMap({
 
                 return (
                   <g key={node.id} className="map-node">
+                    {isActive && (
+                      <circle
+                        cx={node.canvas_x}
+                        cy={node.canvas_y}
+                        r="16"
+                        fill="none"
+                        stroke="#f59e0b"
+                        strokeWidth="4"
+                      />
+                    )}
                     <circle
                       cx={node.canvas_x}
                       cy={node.canvas_y}

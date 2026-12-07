@@ -102,66 +102,126 @@ def find_route(
 
 
 def _build_result(graph: CampusGraph, parent: dict, goal: str, dist: float, expanded: int) -> dict:
-    ids = []  # node ids along the route
-    cur = goal  # start at the goal...
-    while cur is not None:  # ...and walk backwards to the start
-        ids.append(cur)
-        cur = parent[cur]  # step to the node we came from
-    ids.reverse()  # flip it so it goes start -> goal
+    ids = []
+    cur = goal
 
-    # The type of each hop ("hallway", "elevator", ...) between consecutive nodes
-    edge_types = [graph.adj[a][b]["edge_type"] for a, b in zip(ids, ids[1:])]
+    while cur is not None:
+        ids.append(cur)
+        cur = parent[cur]
+
+    ids.reverse()
+
+    edge_types = [
+        graph.adj[a][b]["edge_type"]
+        for a, b in zip(ids, ids[1:])
+    ]
+
+    directions, direction_node_ids = _directions(
+        graph, ids, edge_types
+    )
+
     return {
         "found": True,
-        "distance": round(dist, 2),  # total distance, 2 decimal places
-        "path": [graph.nodes[i] for i in ids],  # full node info for each stop
+        "distance": round(dist, 2),
+        "path": [graph.nodes[i] for i in ids],
         "edges": edge_types,
-        "directions": _directions(graph, ids, edge_types),  # human-readable steps
+        "directions": directions,
+        "direction_node_ids": direction_node_ids,
         "nodes_expanded": expanded,
     }
 
 
-def _directions(graph: CampusGraph, ids: list[str], edge_types: list[str]) -> list[str]:
-    """Turn the node list into short steps. Hallway hops are merged together."""
-    if len(ids) == 1:  # start and goal are the same place
-        return [f"You are already at {graph.nodes[ids[0]]['label']}."]
+def _directions(
+    graph: CampusGraph,
+    ids: list[str],
+    edge_types: list[str]
+) -> tuple[list[str], list[str]]:
 
-    steps = [f"Start at {graph.nodes[ids[0]]['label']}."]  # first step
-    i = 0  # which hop we're on
-    while i < len(edge_types):  # go through every hop
-        et = edge_types[i]  # this hop's type
+    if len(ids) == 1:
+        return (
+            [f"You are already at {graph.nodes[ids[0]]['label']}."],
+            [ids[0]]
+        )
+
+    steps = [
+        f"Start at {graph.nodes[ids[0]]['label']}."
+    ]
+
+    # Each direction instruction gets a corresponding node ID.
+    step_node_ids = [ids[0]]
+
+    i = 0
+
+    while i < len(edge_types):
+        et = edge_types[i]
+
         if et in ("elevator", "stairs"):
-            # Merge consecutive floor changes of the same kind into one step.
             j = i
-            while j + 1 < len(edge_types) and edge_types[j + 1] == et:  # next hop is the same kind
+
+            while j + 1 < len(edge_types) and edge_types[j + 1] == et:
                 j += 1
-            n_from, n_to = graph.nodes[ids[i]], graph.nodes[ids[j + 1]]  # where it starts and ends
-            if n_from["floor"] == n_to["floor"]:  # same floor (e.g. a platform lift)
+
+            n_from = graph.nodes[ids[i]]
+            n_to = graph.nodes[ids[j + 1]]
+
+            if n_from["floor"] == n_to["floor"]:
                 steps.append(f"Use the {n_to['label']}.")
             else:
-                # Use the label, not the floor number: some buildings (Barbelin)
-                # number floors 0-4 internally but label them differently.
                 word = "elevator" if et == "elevator" else "stairs"
-                way = "up" if n_to["floor"] > n_from["floor"] else "down"  # going up or down
-                steps.append(f"Take the {word} {way} to {n_to['label']}.")
-            i = j + 1  # skip past the merged hops
-        elif et == "outdoor_path":  # walking between buildings
-            n_to = graph.nodes[ids[i + 1]]
-            steps.append(f"Go outside and follow the accessible path to {n_to['label']}.")
-            i += 1
-        elif et == "ramp":
-            steps.append(f"Take the {graph.nodes[ids[i + 1]]['label']}.")
-            i += 1
-        else:
-            # Collapse a run of hallway hops into "walk to <last node>".
-            j = i
-            while j + 1 < len(edge_types) and edge_types[j + 1] == "hallway":  # next hop is hallway too
-                j += 1
-            steps.append(f"Walk to {graph.nodes[ids[j + 1]]['label']}.")
-            i = j + 1  # skip past the merged hops
+                way = "up" if n_to["floor"] > n_from["floor"] else "down"
 
-    steps.append(f"Arrive at {graph.nodes[ids[-1]]['label']}.")  # last step
-    # Drop a "Walk to X" that's immediately followed by "Arrive at X".
-    if len(steps) >= 3 and steps[-2] == f"Walk to {graph.nodes[ids[-1]]['label']}.":
+                steps.append(
+                    f"Take the {word} {way} to {n_to['label']}."
+                )
+
+            step_node_ids.append(ids[j + 1])
+            i = j + 1
+
+        elif et == "outdoor_path":
+            n_to = graph.nodes[ids[i + 1]]
+
+            steps.append(
+                f"Go outside and follow the accessible path to {n_to['label']}."
+            )
+
+            step_node_ids.append(ids[i + 1])
+            i += 1
+
+        elif et == "ramp":
+            steps.append(
+                f"Take the {graph.nodes[ids[i + 1]]['label']}."
+            )
+
+            step_node_ids.append(ids[i + 1])
+            i += 1
+
+        else:
+            j = i
+
+            while j + 1 < len(edge_types) and edge_types[j + 1] == "hallway":
+                j += 1
+
+            steps.append(
+                f"Walk to {graph.nodes[ids[j + 1]]['label']}."
+            )
+
+            step_node_ids.append(ids[j + 1])
+            i = j + 1
+
+    steps.append(
+        f"Arrive at {graph.nodes[ids[-1]]['label']}."
+    )
+
+    step_node_ids.append(ids[-1])
+
+    # Remove the redundant Walk instruction if it is immediately
+    # followed by Arrive at the same destination.
+    if (
+        len(steps) >= 3
+        and steps[-2] == f"Walk to {graph.nodes[ids[-1]]['label']}."
+    ):
         steps.pop(-2)
-    return steps
+        step_node_ids.pop(-2)
+
+    return steps, step_node_ids
+

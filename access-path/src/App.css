@@ -666,8 +666,6 @@ button:disabled {
   min-width: 0;
   height: auto;
   overflow: hidden;
-  background: #f1f5f9;
-  border-radius: 8px;
 }
 
 .floor-plan-image {
@@ -682,10 +680,8 @@ button:disabled {
   position: absolute;
   top: 0;
   left: 0;
-  display: block;
   width: 100%;
   height: 100%;
-  pointer-events: none;
 }
 
 .map-nodes circle {

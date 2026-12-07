@@ -14,25 +14,21 @@ import argparse
 import sys
 
 from .connection import connect, database_url
+from .queries import set_edge_active, set_node_active
 
 
 def set_active(ids: list[str], active: bool) -> None:
-    with connect() as conn:
-        if len(ids) == 1:
-            n = conn.execute("UPDATE nodes SET is_active = %s WHERE id = %s",
-                             (active, ids[0])).rowcount
-            what = f"node {ids[0]}"
-        else:
-            a, b = ids
-            n = conn.execute(
-                """UPDATE edges SET is_active = %s
-                   WHERE (source = %s AND target = %s) OR (source = %s AND target = %s)""",
-                (active, a, b, b, a),
-            ).rowcount
-            what = f"edge {a} <-> {b}"
-    if n == 0:
+    if len(ids) == 1:
+        found = set_node_active(ids[0], active)
+        what = f"node {ids[0]}"
+    else:
+        a, b = ids
+        found = set_edge_active(a, b, active)
+        what = f"edge {a} <-> {b}"
+    if not found:
         sys.exit(f"Not found: {what}")
     print(f"{'Opened' if active else 'Closed'} {what}")
+    print("If the API is running, it picks this up on its next reload (POST /reload).")
 
 
 def status() -> None:

@@ -1,79 +1,63 @@
-# db — AccessPath database (PostgreSQL + PostGIS)
+# db — PostgreSQL + PostGIS database
 
-Stores the campus graph (buildings, floors, nodes, edges) so the backend can
-load routes from a database, and so closures (an elevator out of service, a
-hallway under construction) can be changed without regenerating JSON.
+Holds the campus graph so the API can serve it, and stores what's **closed**
+(an elevator out of service, a hallway under construction) so routes avoid it.
 
-## How it fits together
-```
-PDF floor plans --parse_blueprints.py--> *_nodes.json --graph_builder.py--> campus_graph.json
-                                                                                  |
-                                                                       python -m db seed
-                                                                                  v
-                     frontend <-- API (todo) <-- routing.find_route <-- db.load_graph() <-- PostGIS
-                                       (python -m routing ... --db does this from the terminal)
-```
+`campus_graph.json` is the source of the map; the database is a copy of it plus
+the open/closed state. Change the map in `data/graph_builder.py` and reseed;
+change open/closed in the database.
 
-## One-time setup (from the repo root)
-Requires Docker Desktop to be running.
-```bash
-docker compose up -d --build                 # starts PostGIS on localhost:5433 + Adminer on :8080
-python3 -m venv .venv                        # Python environment for the project
-source .venv/bin/activate
-pip install -r backend/requirements.txt      # psycopg (the Postgres driver)
-cd backend
-python -m db seed                            # load campus_graph.json into the database
-python -m db status                          # check: 4 buildings, 14 floors, 399 nodes, 406 edges
-```
-Port 5433 is used because this machine already has a local Postgres on 5432.
-Change it with `POSTGRES_PORT` in a `.env` file (copy `.env.example`) and set
-`DATABASE_URL` to match.
+Setup is in the [main README](../../README.md#setup-once). Commands below run from `backend/`.
 
-## Everyday commands (from backend/, venv active)
+## Commands
 | Command | What it does |
 |---|---|
-| `python -m db seed` | Reload everything from campus_graph.json (run after the graph is regenerated). Reopens all closures. |
-| `python -m db status` | Row counts and anything currently closed |
-| `python -m db close merion_f2_elev` | Close a node (elevator out of service) |
+| `python -m db seed` | Load `campus_graph.json` into the database. **Also reopens everything that was closed.** |
+| `python -m db status` | Row counts (4 buildings, 14 floors, 399 nodes, 406 edges) and anything closed |
+| `python -m db close merion_f2_elev` | Close a node |
 | `python -m db close <node_a> <node_b>` | Close the edge between two nodes |
-| `python -m db open ...` | Reopen (same arguments as close) |
-| `python -m routing <start> <goal> [--accessible] --db` | Find a route using the database (closures are avoided) |
-| `python -m unittest discover -s tests -v` | All tests; the DB tests skip if the database isn't running |
+| `python -m db open ...` | Reopen (same arguments as `close`) |
+| `python -m routing <start> <goal> --accessible --db` | Find a route using the database's graph |
 
-Browse the data at http://localhost:8080 (Adminer): System **PostgreSQL**,
-Server **db**, Username / Password / Database **accesspath**.
-Or open a SQL shell: `docker exec -it accesspath-db psql -U accesspath`.
+If the API is running, it doesn't see changes made with these commands until
+`POST /reload` (changes made through the API itself apply immediately).
 
-## Using it from the backend / API
-```python
-from db import load_graph
-from routing import find_route
-
-graph = load_graph()   # reload after closures change (it's fast: ~400 nodes)
-result = find_route(graph, "merion_f1_entrance", "barbelin_f4_hall_e", accessible=True)
-```
-
-## Tables
-| Table | Key columns |
+## Files
+| File | Purpose |
 |---|---|
-| `buildings` | `name`, `footprint` (optional real-world outline, lat/lon) |
-| `floors` | `building`, `floor`, `label` ("Mezzanine"), `plan_image` (PNG name for the frontend) |
-| `nodes` | same fields as campus_graph.json + `is_active`, `plan_geom` (PostGIS point on the floor plan, auto-filled), `location` (optional lat/lon) |
-| `edges` | same fields as campus_graph.json; one row per undirected edge (enforced) |
+| `schema.sql` | Tables, indexes and views |
+| `Dockerfile` | PostGIS image with `schema.sql` built in (it runs the first time the database is created) |
+| `connection.py` | Database address (`DATABASE_URL`, default `localhost:5433`) and `connect()` |
+| `seed.py` | Copies `campus_graph.json` into the tables |
+| `loader.py` | `load_graph()`: builds the routing `CampusGraph` from the tables; closed nodes are blocked |
+| `queries.py` | All the SQL used by the API and the commands |
+| `__main__.py` | The `python -m db` commands |
 
-Views: `edge_lines` (each same-floor edge as a PostGIS line, for drawing on the
-plan) and `closures` (everything with `is_active = false`).
+## Tables and views
+| Name | Contents |
+|---|---|
+| `buildings` | `name`, `footprint` (optional real-world outline, unused for now) |
+| `floors` | `building`, `floor`, `label` (e.g. "Mezzanine"), `plan_image` |
+| `nodes` | The graph's points plus `is_active` (false = closed), `plan_geom` (PostGIS point, filled automatically) and `location` (optional lat/lon, unused for now) |
+| `edges` | The graph's connections plus `is_active`; one row per pair, in either direction |
+| `edge_lines` (view) | Each same-floor edge as a PostGIS line; used by the API's GeoJSON endpoint |
+| `closures` (view) | Everything with `is_active = false` |
 
-## Resetting
-```bash
-docker compose down        # stop; data is kept
-docker compose down -v     # stop and delete all data
-docker compose up -d --build && (cd backend && python -m db seed)   # fresh start
-```
-Changed `schema.sql`? It's baked into the image, so run `down -v` then `up -d --build`.
+Floor numbers are internal (Barbelin's are 0–4); use `floors.label` for display.
+
+## Looking at the data
+- **Adminer** (web UI): http://localhost:8080. System *PostgreSQL*, server `db`, user, password and database `accesspath`.
+- **SQL shell:** `docker exec -it accesspath-db psql -U accesspath`
+
+## Settings and resetting
+- The database listens on port **5433**, so it won't clash with a local Postgres on 5432.
+  To change the port or password, copy `.env.example` to `.env` in the repo root, edit it,
+  and set `DATABASE_URL` to match, e.g. `export DATABASE_URL=postgresql://accesspath:accesspath@localhost:5433/accesspath`.
+- `docker compose down` stops the database and keeps the data. `docker compose down -v` deletes the data too.
+- After editing `schema.sql`, run `docker compose down -v`, then `docker compose up -d --build`, then `python -m db seed`.
+- The PostGIS image is Intel (amd64) only; on Apple Silicon, Docker runs it through Rosetta.
 
 ## Possible next steps
-- Fill `nodes.location` for the 4 entrances (lat/lon) and compute outdoor edge
-  distances with `ST_Distance`, replacing the flat 180 in graph_builder.py.
-  (Units need to match the floor-plan distances, so pick a scale factor.)
-- Add a `reports` table if users should be able to report a broken elevator from the app.
+- Fill `nodes.location` (lat/lon) for the four entrances and compute outdoor distances
+  with `ST_Distance`, replacing the flat 180 in `graph_builder.py` (scale to match floor-plan units).
+- A `reports` table, if users should be able to report a broken elevator from the app.

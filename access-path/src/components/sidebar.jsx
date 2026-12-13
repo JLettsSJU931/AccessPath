@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 // Searchable location selector
 function LocationSearch({
@@ -87,10 +87,20 @@ function LocationSearch({
 
 
 // Route directions
-function RouteDirections({ route, loading }) {
+function RouteDirections({ route, loading, onSelectStep }) {
   const [currentStep, setCurrentStep] = useState(0)
 
   const directions = route?.directions || []
+
+  useEffect(() => {
+    setCurrentStep(0)
+  }, [route])
+
+  function selectStep(nextIndex) {
+    if (nextIndex < 0 || nextIndex >= directions.length) return
+    setCurrentStep(nextIndex)
+    onSelectStep?.(nextIndex, directions[nextIndex])
+  }
 
   return (
     <section className="sidebar-section directions-section">
@@ -138,7 +148,7 @@ function RouteDirections({ route, loading }) {
                 className={`direction-step ${
                   currentStep === index ? 'active-step' : ''
                 }`}
-                onClick={() => setCurrentStep(index)}
+                onClick={() => selectStep(index)}
               >
                 <strong>Step {index + 1}:</strong>
                 <span>{direction}</span>
@@ -150,9 +160,7 @@ function RouteDirections({ route, loading }) {
             <button
               type="button"
               disabled={currentStep === 0}
-              onClick={() =>
-                setCurrentStep(step => step - 1)
-              }
+              onClick={() => selectStep(currentStep - 1)}
             >
               ← Back
             </button>
@@ -164,9 +172,7 @@ function RouteDirections({ route, loading }) {
             <button
               type="button"
               disabled={currentStep === directions.length - 1}
-              onClick={() =>
-                setCurrentStep(step => step + 1)
-              }
+              onClick={() => selectStep(currentStep + 1)}
             >
               Next →
             </button>
@@ -196,7 +202,10 @@ export default function Sidebar({
   loading = false,
 
   closures = [],
-  onReportBarrier
+  hazards = [],
+  onResolveHazard,
+  onReportBarrier,
+  onSelectStep
 }) {
   const startNode = nodes.find(node => node.id === start)
   const goalNode = nodes.find(node => node.id === goal)
@@ -327,17 +336,45 @@ export default function Sidebar({
       />
 
       {/* Current Closures */}
-      {closures.length > 0 && (
+      {(closures.length > 0 || hazards.length > 0) && (
         <section className="sidebar-section">
           <h3>Current Closures</h3>
 
-          {closures.map((closure, index) => (
-            <div className="closure-item" key={index}>
-              <strong>{closure.kind.toUpperCase()}</strong>
-              <span>{closure.what}</span>
-              <small>{closure.description}</small>
-            </div>
-          ))}
+          {closures.map((closure, index) => {
+            const matchingHazard = hazards.find(
+              h =>
+                h.affected_node_id === closure.what ||
+                String(h.id) === String(closure.hazard_id) ||
+                (h.description && h.description === closure.description)
+            )
+            return (
+              <div className="closure-item" key={index}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
+                  <strong>{closure.kind.toUpperCase()}</strong>
+                  {matchingHazard && onResolveHazard && (
+                    <button
+                      type="button"
+                      onClick={() => onResolveHazard(matchingHazard.id)}
+                      style={{
+                        padding: '0.2rem 0.55rem',
+                        fontSize: '0.75rem',
+                        fontWeight: 600,
+                        borderRadius: '6px',
+                        border: '1px solid #16a34a',
+                        backgroundColor: '#f0fdf4',
+                        color: '#15803d',
+                        cursor: 'pointer'
+                      }}
+                    >
+                      Mark Resolved
+                    </button>
+                  )}
+                </div>
+                <span>{closure.what}</span>
+                {closure.description && <small>{closure.description}</small>}
+              </div>
+            )
+          })}
         </section>
       )}
 

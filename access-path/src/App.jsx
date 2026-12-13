@@ -117,6 +117,15 @@ export default function App() {
 
         if (!cancelled) {
           setRoute(result)
+          if (result?.found && Array.isArray(result.path) && result.path.length > 0) {
+            const firstNode = result.path[0]
+            if (firstNode.building) {
+              setSelectedBuilding(firstNode.building)
+            }
+            if (firstNode.floor !== undefined && firstNode.floor !== null) {
+              setSelectedFloor(Number(firstNode.floor))
+            }
+          }
         }
       } catch (err) {
         if (!cancelled) {
@@ -135,6 +144,65 @@ export default function App() {
       cancelled = true
     }
   }, [start, goal, accessible, algorithm, closures])
+
+  function handleSelectDirectionStep(stepIndex, directionText) {
+    if (!route?.found || !Array.isArray(route.path) || route.path.length === 0) return
+
+    const text = String(directionText || '')
+    const buildingNames = buildings.map(b => b.name)
+    const matchedBuilding = buildingNames.find(name =>
+      new RegExp(`\\b${name}\\b`, 'i').test(text)
+    )
+
+    let matchedFloor = null
+    const floorNumMatch = text.match(/\bFloor\s+(\d+)\b/i)
+    if (floorNumMatch) {
+      const rawNum = Number(floorNumMatch[1])
+      const targetBldg = matchedBuilding || selectedBuilding
+      if (targetBldg === 'Barbelin' && rawNum === 3) {
+        matchedFloor = 4
+      } else {
+        matchedFloor = rawNum
+      }
+    } else if (/\bMezzanine\b/i.test(text)) {
+      matchedFloor = 3
+    } else if (/\b(Ground|Basement)\b/i.test(text)) {
+      matchedFloor = 0
+    }
+
+    const totalSteps = Math.max((route.directions?.length || 1) - 1, 1)
+    const ratio = Math.min(Math.max(stepIndex / totalSteps, 0), 1)
+    const approxNode =
+      route.path[Math.round(ratio * (route.path.length - 1))] || route.path[0]
+
+    const targetBuilding = matchedBuilding || approxNode.building
+    const targetFloor =
+      matchedFloor !== null ? matchedFloor : Number(approxNode.floor)
+
+    if (targetBuilding && targetBuilding !== selectedBuilding) {
+      setSelectedBuilding(targetBuilding)
+    }
+    if (!Number.isNaN(targetFloor) && targetFloor !== selectedFloor) {
+      setSelectedFloor(targetFloor)
+    }
+  }
+
+  const routeLegs = []
+  if (route?.found && Array.isArray(route.path)) {
+    for (const node of route.path) {
+      const floorNum = Number(node.floor)
+      const last = routeLegs[routeLegs.length - 1]
+      if (!last || last.building !== node.building || last.floor !== floorNum) {
+        const bldgObj = buildings.find(b => b.name === node.building)
+        const floorObj = bldgObj?.floors?.find(f => Number(f.floor) === floorNum)
+        routeLegs.push({
+          building: node.building,
+          floor: floorNum,
+          label: `${node.building} · ${floorObj?.label || `Floor ${floorNum}`}`
+        })
+      }
+    }
+  }
 
   function handleBuildingChange(event) {
     const buildingName = event.target.value
@@ -221,7 +289,10 @@ export default function App() {
         route={route}
         loading={loading}
         closures={closures}
+          hazards={hazards}
+          onResolveHazard={handleResolveHazard}
         onReportBarrier={handleReportBarrier}
+          onSelectStep={handleSelectDirectionStep}
       />
 
       <main className="main-content">
@@ -287,6 +358,46 @@ export default function App() {
           >
             Refresh Closures
           </button>
+
+          {routeLegs.length > 1 && (
+            <div
+              className="route-legs"
+              style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '0.4rem',
+                alignItems: 'center',
+                marginLeft: 'auto'
+              }}
+            >
+              {routeLegs.map((leg, idx) => {
+                const isActiveLeg =
+                  leg.building === selectedBuilding && leg.floor === selectedFloor
+                return (
+                  <button
+                    key={`${leg.building}-${leg.floor}-${idx}`}
+                    type="button"
+                    onClick={() => {
+                      setSelectedBuilding(leg.building)
+                      setSelectedFloor(leg.floor)
+                    }}
+                    style={{
+                      padding: '0.35rem 0.65rem',
+                      borderRadius: '999px',
+                      border: isActiveLeg ? '1px solid #991b1b' : '1px solid #cbd5e1',
+                      backgroundColor: isActiveLeg ? '#991b1b' : '#ffffff',
+                      color: isActiveLeg ? '#ffffff' : '#1e293b',
+                      fontSize: '0.8rem',
+                      fontWeight: 600,
+                      cursor: 'pointer'
+                    }}
+                  >
+                    {idx + 1}. {leg.label}
+                  </button>
+                )
+              })}
+            </div>
+          )}
         </div>
 
         <section className="map-section">

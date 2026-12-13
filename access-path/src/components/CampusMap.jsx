@@ -16,6 +16,10 @@ export default function CampusMap({
   const [mapError, setMapError] = useState('')
   const [showGraphMesh, setShowGraphMesh] = useState(false)
   const [hoveredNode, setHoveredNode] = useState(null)
+  const [zoom, setZoom] = useState(1)
+  const [pan, setPan] = useState({ x: 0, y: 0 })
+  const [isDragging, setIsDragging] = useState(false)
+  const [dragOrigin, setDragOrigin] = useState({ x: 0, y: 0 })
 
   useEffect(() => {
     let cancelled = false
@@ -54,7 +58,37 @@ export default function CampusMap({
 
   useEffect(() => {
     setHoveredNode(null)
+    setZoom(1)
+    setPan({ x: 0, y: 0 })
   }, [building, floor])
+
+  function handleFocusRoute() {
+    const floorRouteNodes = (route?.found ? route.path || [] : []).filter(
+      n => n.building === building && n.floor === floor
+    )
+    if (floorRouteNodes.length === 0) {
+      setZoom(1.6)
+      setPan({ x: 0, y: 0 })
+      return
+    }
+    const xs = floorRouteNodes.map(n => Number(n.canvas_x))
+    const ys = floorRouteNodes.map(n => Number(n.canvas_y))
+    const minX = Math.min(...xs)
+    const maxX = Math.max(...xs)
+    const minY = Math.min(...ys)
+    const maxY = Math.max(...ys)
+
+    const span = Math.max(maxX - minX, maxY - minY, 160)
+    const targetZoom = Math.min(Math.max(820 / (span + 140), 1.4), 3.2)
+    const centerX = (minX + maxX) / 2
+    const centerY = (minY + maxY) / 2
+
+    setZoom(Number(targetZoom.toFixed(2)))
+    setPan({
+      x: ((500 - centerX) / 1000) * 650 * targetZoom,
+      y: ((500 - centerY) / 1000) * 520 * targetZoom
+    })
+  }
 
   const floorNodes = nodes.filter(
     node => node.building === building && node.floor === floor
@@ -134,12 +168,85 @@ export default function CampusMap({
           <p>Floor {floor}</p>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem' }}>
           {loading && (
             <span className="map-loading">
               Loading map connections...
             </span>
           )}
+          <div
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.25rem',
+              background: '#f8fafc',
+              border: '1px solid #cbd5e1',
+              borderRadius: '6px',
+              padding: '0.15rem 0.3rem'
+            }}
+          >
+            <button
+              type="button"
+              onClick={() => setZoom(z => Math.max(1, Number((z - 0.35).toFixed(2))))}
+              title="Zoom out"
+              style={{ border: 'none', background: 'transparent', fontWeight: 700, cursor: 'pointer', padding: '0.15rem 0.4rem' }}
+            >
+              −
+            </button>
+            <span style={{ fontSize: '0.78rem', color: '#334155', minWidth: '2.7rem', textAlign: 'center' }}>
+              {Math.round(zoom * 100)}%
+            </span>
+            <button
+              type="button"
+              onClick={() => setZoom(z => Math.min(4, Number((z + 0.35).toFixed(2))))}
+              title="Zoom in"
+              style={{ border: 'none', background: 'transparent', fontWeight: 700, cursor: 'pointer', padding: '0.15rem 0.4rem' }}
+            >
+              +
+            </button>
+            {route?.found && (
+              <button
+                type="button"
+                onClick={handleFocusRoute}
+                style={{
+                  borderLeft: '1px solid #cbd5e1',
+                  borderTop: 'none',
+                  borderRight: 'none',
+                  borderBottom: 'none',
+                  background: 'transparent',
+                  color: '#991b1b',
+                  fontSize: '0.76rem',
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                  padding: '0.15rem 0.45rem'
+                }}
+              >
+                Focus Route
+              </button>
+            )}
+            {(zoom > 1 || pan.x !== 0 || pan.y !== 0) && (
+              <button
+                type="button"
+                onClick={() => {
+                  setZoom(1)
+                  setPan({ x: 0, y: 0 })
+                }}
+                style={{
+                  borderLeft: '1px solid #cbd5e1',
+                  borderTop: 'none',
+                  borderRight: 'none',
+                  borderBottom: 'none',
+                  background: 'transparent',
+                  color: '#475569',
+                  fontSize: '0.76rem',
+                  cursor: 'pointer',
+                  padding: '0.15rem 0.4rem'
+                }}
+              >
+                Reset
+              </button>
+            )}
+          </div>
           <label
             style={{
               fontSize: '0.82rem',
@@ -166,7 +273,43 @@ export default function CampusMap({
         </div>
       )}
 
-      <div className="map-canvas">
+      <div
+        className="map-canvas"
+        onWheel={e => {
+          e.preventDefault()
+          const delta = e.deltaY < 0 ? 0.25 : -0.25
+          setZoom(z => {
+            const next = Math.min(4, Math.max(1, Number((z + delta).toFixed(2))))
+            if (next === 1) setPan({ x: 0, y: 0 })
+            return next
+          })
+        }}
+        onMouseDown={e => {
+          if (zoom <= 1) return
+          setIsDragging(true)
+          setDragOrigin({ x: e.clientX - pan.x, y: e.clientY - pan.y })
+        }}
+        onMouseMove={e => {
+          if (!isDragging) return
+          setPan({ x: e.clientX - dragOrigin.x, y: e.clientY - dragOrigin.y })
+        }}
+        onMouseUp={() => setIsDragging(false)}
+        onMouseLeave={() => setIsDragging(false)}
+        style={{
+          overflow: 'hidden',
+          cursor: zoom > 1 ? (isDragging ? 'grabbing' : 'grab') : 'default'
+        }}
+      >
+        <div
+          style={{
+            position: 'relative',
+            width: '100%',
+            height: '100%',
+            transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})`,
+            transformOrigin: 'center center',
+            transition: isDragging ? 'none' : 'transform 140ms ease-out'
+          }}
+        >
         {planUrl ? (
           <img
             src={planUrl}
@@ -340,6 +483,7 @@ export default function CampusMap({
             </g>
           </svg>
         )}
+        </div>
 
         {planUrl && hoveredNode && (
           <div

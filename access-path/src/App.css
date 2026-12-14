@@ -969,3 +969,49 @@ button:disabled {
     min-height: 360px !important;
   }
 }
+
+
+/* === WCAG 2.2 AA/AAA Dual-Modality & Popover Polish === */
+body {
+  font-family: 'Atkinson Hyperlegible', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+}
+
+body.a11y-high-contrast {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+body.a11y-high-contrast .sidebar,
+body.a11y-high-contrast .map-canvas,
+body.a11y-high-contrast .direction-step {
+  background-color: #ffffff !important;
+  border-color: #000000 !important;
+  color: #000000 !important;
+}
+
+body.a11y-reduced-motion *,
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

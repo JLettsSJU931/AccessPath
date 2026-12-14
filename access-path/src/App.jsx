@@ -40,6 +40,11 @@ export default function App() {
   const [barrierNodeId, setBarrierNodeId] = useState('')
   const [barrierDescription, setBarrierDescription] = useState('')
   const [submittingBarrier, setSubmittingBarrier] = useState(false)
+  const [displayScale, setDisplayScale] = useState('100')
+  const [highContrastMode, setHighContrastMode] = useState(false)
+  const [reducedMotion, setReducedMotion] = useState(false)
+  const [isA11yMenuOpen, setIsA11yMenuOpen] = useState(false)
+  const [workspaceTab, setWorkspaceTab] = useState('map')
 
   useEffect(() => {
     async function loadApplication() {
@@ -80,6 +85,12 @@ export default function App() {
 
     loadApplication()
   }, [])
+
+  useEffect(() => {
+    document.documentElement.style.fontSize = `${displayScale}%`
+    document.body.classList.toggle('a11y-high-contrast', highContrastMode)
+    document.body.classList.toggle('a11y-reduced-motion', reducedMotion)
+  }, [displayScale, highContrastMode, reducedMotion])
 
   const currentBuilding = buildings.find(
     building => building.name === selectedBuilding
@@ -276,6 +287,7 @@ export default function App() {
 
   return (
     <div className="app-container">
+      <a href="#main-workspace" className="skip-link">Skip to map & route</a>
       <Sidebar
         nodes={nodes}
         start={start}
@@ -302,17 +314,120 @@ export default function App() {
             <p>Find accessible routes around campus.</p>
           </div>
 
-          <div className="backend-status">
-            <span
-              className={
-                health?.status === 'ok'
-                  ? 'status-indicator online'
-                  : 'status-indicator offline'
-              }
-            />
-            {health?.status === 'ok'
-              ? 'Backend Connected'
-              : 'Backend Status Unknown'}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', position: 'relative' }}>
+            <div className="backend-status">
+              <span
+                className={
+                  health?.status === 'ok'
+                    ? 'status-indicator online'
+                    : 'status-indicator offline'
+                }
+              />
+              {health?.status === 'ok'
+                ? 'Backend Connected'
+                : 'Backend Status Unknown'}
+            </div>
+
+            <button
+              type="button"
+              aria-expanded={isA11yMenuOpen}
+              aria-haspopup="dialog"
+              onClick={() => setIsA11yMenuOpen(open => !open)}
+              style={{
+                minHeight: '44px',
+                padding: '0.45rem 0.85rem',
+                borderRadius: '10px',
+                border: '1.5px solid #cbd5e1',
+                backgroundColor: '#ffffff',
+                color: '#0f172a',
+                fontWeight: 600,
+                fontSize: '0.9rem',
+                cursor: 'pointer'
+              }}
+            >
+              Display & Accessibility
+            </button>
+
+            {isA11yMenuOpen && (
+              <div
+                role="dialog"
+                aria-label="Display and Accessibility Settings"
+                style={{
+                  position: 'absolute',
+                  right: 0,
+                  top: 'calc(100% + 0.5rem)',
+                  width: '290px',
+                  backgroundColor: '#ffffff',
+                  border: '1.5px solid #94a3b8',
+                  borderRadius: '12px',
+                  boxShadow: '0 12px 28px rgba(15, 23, 42, 0.18)',
+                  padding: '1rem',
+                  zIndex: 50,
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '0.85rem'
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <strong style={{ fontSize: '0.95rem' }}>Display & Accessibility</strong>
+                  <button
+                    type="button"
+                    onClick={() => setIsA11yMenuOpen(false)}
+                    aria-label="Close accessibility settings"
+                    style={{ minWidth: '36px', minHeight: '36px', border: '1px solid #cbd5e1', borderRadius: '6px', background: '#f8fafc', cursor: 'pointer' }}
+                  >
+                    ✕
+                  </button>
+                </div>
+
+                <div>
+                  <div style={{ fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.35rem' }}>Text Size</div>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.35rem' }}>
+                    {[
+                      { id: '100', label: '100%' },
+                      { id: '115', label: '115%' },
+                      { id: '130', label: '130%' }
+                    ].map(preset => (
+                      <button
+                        key={preset.id}
+                        type="button"
+                        aria-pressed={displayScale === preset.id}
+                        onClick={() => setDisplayScale(preset.id)}
+                        style={{
+                          minHeight: '40px',
+                          borderRadius: '8px',
+                          border: displayScale === preset.id ? '2px solid #991b1b' : '1px solid #cbd5e1',
+                          backgroundColor: displayScale === preset.id ? '#fef2f2' : '#ffffff',
+                          color: '#0f172a',
+                          fontWeight: 700,
+                          cursor: 'pointer'
+                        }}
+                      >
+                        {preset.label}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <label style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer', fontSize: '0.9rem', fontWeight: 500 }}>
+                  <input
+                    type="checkbox"
+                    checked={highContrastMode}
+                    onChange={e => setHighContrastMode(e.target.checked)}
+                  />
+                  High Contrast Theme
+                </label>
+
+                <label style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer', fontSize: '0.9rem', fontWeight: 500 }}>
+                  <input
+                    type="checkbox"
+                    checked={reducedMotion}
+                    onChange={e => setReducedMotion(e.target.checked)}
+                  />
+                  Reduce Motion
+                </label>
+              </div>
+            )}
           </div>
         </header>
 
@@ -400,6 +515,129 @@ export default function App() {
           )}
         </div>
 
+        <div
+          id="main-workspace"
+          role="tablist"
+          aria-label="Navigation view mode"
+          style={{
+            display: 'flex',
+            gap: '0.5rem',
+            borderBottom: '1.5px solid #cbd5e1',
+            marginBottom: '0.75rem'
+          }}
+        >
+          {[
+            { id: 'map', label: '1. Interactive Floor Plan' },
+            { id: 'cards', label: '2. Plain-English Route Cards' }
+          ].map(tab => {
+            const selected = workspaceTab === tab.id
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={selected}
+                onClick={() => setWorkspaceTab(tab.id)}
+                style={{
+                  minHeight: '44px',
+                  padding: '0.5rem 1rem',
+                  border: 'none',
+                  borderBottom: selected ? '3px solid #991b1b' : '3px solid transparent',
+                  backgroundColor: selected ? '#ffffff' : 'transparent',
+                  color: selected ? '#991b1b' : '#334155',
+                  fontWeight: 700,
+                  fontSize: '0.95rem',
+                  cursor: 'pointer'
+                }}
+              >
+                {tab.label}
+              </button>
+            )
+          })}
+        </div>
+
+        {workspaceTab === 'cards' ? (
+          <section
+            aria-label="Accessible step-by-step route summary"
+            style={{
+              backgroundColor: '#ffffff',
+              border: '1.5px solid #cbd5e1',
+              borderRadius: '12px',
+              padding: '1.25rem',
+              maxWidth: '72ch'
+            }}
+          >
+            <h2 style={{ marginTop: 0, fontSize: '1.25rem', color: '#0f172a' }}>
+              Accessible Turn-by-Turn Route Summary
+            </h2>
+            {!route ? (
+              <p style={{ color: '#334155' }}>
+                Choose a starting location and destination on the left (or click <strong>Mic</strong> to speak a room number) to generate large-print accessible directions.
+              </p>
+            ) : !route.found ? (
+              <div style={{ padding: '1rem', borderRadius: '10px', backgroundColor: '#fef2f2', border: '1.5px solid #fca5a5', color: '#7f1d1d' }}>
+                <strong>No ADA-Compliant Route Available</strong>
+                <p style={{ marginBottom: 0 }}>
+                  An elevator or accessible corridor along this path is currently closed. Check <strong>Current Closures</strong> or uncheck <em>ADA Accessible Only</em> if stairs are an option.
+                </p>
+              </div>
+            ) : (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  <span style={{ padding: '0.35rem 0.7rem', borderRadius: '999px', backgroundColor: '#dcfce7', color: '#14532d', fontWeight: 700, fontSize: '0.88rem' }}>
+                    ✓ {accessible ? 'ADA Verified (No Stairs)' : 'Stair-Permitted Route'}
+                  </span>
+                  {route.distance != null && (
+                    <span style={{ padding: '0.35rem 0.7rem', borderRadius: '999px', backgroundColor: '#f1f5f9', color: '#0f172a', fontWeight: 600, fontSize: '0.88rem' }}>
+                      Distance: {Number(route.distance).toFixed(0)} units
+                    </span>
+                  )}
+                </div>
+
+                <ol style={{ paddingLeft: '1.25rem', display: 'flex', flexDirection: 'column', gap: '0.65rem', margin: 0 }}>
+                  {(route.directions || []).map((stepText, idx) => (
+                    <li
+                      key={idx}
+                      style={{
+                        padding: '0.85rem 1rem',
+                        borderRadius: '10px',
+                        border: '1.5px solid #cbd5e1',
+                        backgroundColor: '#f8fafc',
+                        fontSize: '1rem',
+                        lineHeight: 1.55,
+                        color: '#0f172a'
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+                        <span>{stepText}</span>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            handleSelectDirectionStep(idx, stepText)
+                            setWorkspaceTab('map')
+                          }}
+                          style={{
+                            minHeight: '40px',
+                            padding: '0.3rem 0.75rem',
+                            borderRadius: '8px',
+                            border: '1.5px solid #2563eb',
+                            backgroundColor: '#eff6ff',
+                            color: '#1d4ed8',
+                            fontWeight: 700,
+                            fontSize: '0.85rem',
+                            cursor: 'pointer'
+                          }}
+                        >
+                          Show on Map →
+                        </button>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+          </section>
+        ) : (
         <section className="map-section">
           {currentFloor ? (
             <CampusMap

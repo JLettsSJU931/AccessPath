@@ -2,6 +2,55 @@
 import { useEffect, useState } from 'react'
 
 // Searchable location selector
+function VoiceInputButton({ label, onTranscript }) {
+  const [listening, setListening] = useState(false)
+  const SpeechRecognition =
+    typeof window !== 'undefined'
+      ? window.SpeechRecognition || window.webkitSpeechRecognition
+      : null
+
+  if (!SpeechRecognition) return null
+
+  function handleVoiceClick() {
+    if (listening) return
+    const recognition = new SpeechRecognition()
+    recognition.lang = 'en-US'
+    recognition.interimResults = false
+    recognition.maxAlternatives = 1
+    setListening(true)
+    recognition.onresult = event => {
+      const spoken = event.results?.[0]?.[0]?.transcript || ''
+      if (spoken) onTranscript(spoken.replace(/\.$/, '').trim())
+    }
+    recognition.onerror = () => setListening(false)
+    recognition.onend = () => setListening(false)
+    recognition.start()
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={handleVoiceClick}
+      aria-label={`Speak ${label}`}
+      title={`Speak ${label}`}
+      style={{
+        minWidth: '44px',
+        minHeight: '44px',
+        borderRadius: '8px',
+        border: listening ? '2px solid #991b1b' : '1.5px solid #cbd5e1',
+        backgroundColor: listening ? '#fef2f2' : '#f8fafc',
+        color: listening ? '#991b1b' : '#0f172a',
+        fontWeight: 700,
+        fontSize: '0.85rem',
+        cursor: 'pointer',
+        flexShrink: 0
+      }}
+    >
+      {listening ? '●' : 'Mic'}
+    </button>
+  )
+}
+
 function LocationSearch({
   label,
   placeholder,

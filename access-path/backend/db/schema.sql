@@ -85,3 +85,19 @@ CREATE VIEW closures AS
 SELECT 'node' AS kind, id AS what, label AS description FROM nodes WHERE NOT is_active
 UNION ALL
 SELECT 'edge', source || ' <-> ' || target, edge_type::text FROM edges WHERE NOT is_active;
+
+CREATE TABLE IF NOT EXISTS hazards (
+    id SERIAL PRIMARY KEY,
+    building TEXT NOT NULL,
+    floor INTEGER NOT NULL,
+    canvas_x DOUBLE PRECISION NOT NULL,
+    canvas_y DOUBLE PRECISION NOT NULL,
+    geom geometry(Point, 0),
+    hazard_type TEXT NOT NULL,
+    description TEXT DEFAULT '',
+    status TEXT NOT NULL DEFAULT 'active',
+    affected_node_id TEXT REFERENCES nodes(id) ON DELETE SET NULL,
+    affected_edge_id INTEGER REFERENCES edges(id) ON DELETE SET NULL,
+    reported_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    resolved_at TIMESTAMPTZ
+);

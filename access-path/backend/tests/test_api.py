@@ -105,13 +105,13 @@ class ApiTests(unittest.TestCase):
 
     def test_close_and_open_edge(self):
         try:
-            r = self.client.post("/edges/close", params={"a": "merion_f1_hall_ne", "b": "merion_f1_hall_nw"})
+            r = self.client.post("/edges/close", params={"a": "merion_f1_entrance", "b": "merion_f1_wp_12"})
             self.assertEqual(r.status_code, 200)  # either order works
             closed = [set(c["what"].split(" <-> ")) for c in self.get("/closures").json()
                       if c["kind"] == "edge"]
-            self.assertIn({"merion_f1_hall_ne", "merion_f1_hall_nw"}, closed)
+            self.assertIn({"merion_f1_entrance", "merion_f1_wp_12"}, closed)
         finally:
-            self.client.post("/edges/open", params={"a": "merion_f1_hall_nw", "b": "merion_f1_hall_ne"})
+            self.client.post("/edges/open", params={"a": "merion_f1_wp_12", "b": "merion_f1_entrance"})
         self.assertEqual(self.get("/closures").json(), [])
         self.assertEqual(self.client.post("/edges/close", params={"a": "merion_f1_entrance",
                                                                   "b": "barbelin_f4_hall_e"}).status_code, 404)

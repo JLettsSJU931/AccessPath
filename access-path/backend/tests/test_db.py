@@ -46,7 +46,7 @@ class DatabaseGraphTests(unittest.TestCase):
     def test_same_routes(self):
         pairs = [("merion_f1_entrance", "merion_f3_hall_nw"),
                  ("merion_f1_entrance", "barbelin_f4_hall_e"),
-                 ("bellarmine_f1_hall_e", "mandeville_f3_hall_e")]
+                 ("bellarmine_f0_entrance", "merion_f1_entrance")]
         for start, goal in pairs:
             for accessible in (False, True):
                 a = find_route(self.db_graph, start, goal, accessible=accessible)

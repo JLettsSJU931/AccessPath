@@ -189,18 +189,18 @@ export default function CampusMap({
               type="button"
               onClick={() => setZoom(z => Math.max(1, Number((z - 0.35).toFixed(2))))}
               title="Zoom out"
-              style={{ border: 'none', background: 'transparent', fontWeight: 700, cursor: 'pointer', padding: '0.15rem 0.4rem' }}
+              style={{ border: 'none', background: 'transparent', color: '#0f172a', fontSize: '1rem', fontWeight: 700, cursor: 'pointer', padding: '0.2rem 0.5rem' }}
             >
               −
             </button>
-            <span style={{ fontSize: '0.78rem', color: '#334155', minWidth: '2.7rem', textAlign: 'center' }}>
+            <span style={{ fontSize: '0.78rem', color: '#334155', minWidth: '3.2rem', lineHeight: 1.2, padding: '0 0.25rem', textAlign: 'center' }}>
               {Math.round(zoom * 100)}%
             </span>
             <button
               type="button"
               onClick={() => setZoom(z => Math.min(4, Number((z + 0.35).toFixed(2))))}
               title="Zoom in"
-              style={{ border: 'none', background: 'transparent', fontWeight: 700, cursor: 'pointer', padding: '0.15rem 0.4rem' }}
+              style={{ border: 'none', background: 'transparent', color: '#0f172a', fontSize: '1rem', fontWeight: 700, cursor: 'pointer', padding: '0.2rem 0.5rem' }}
             >
               +
             </button>
@@ -301,10 +301,11 @@ export default function CampusMap({
         }}
       >
         <div
+          className="map-stage"
           style={{
             position: 'relative',
             width: '100%',
-            height: '100%',
+            height: 'auto',
             transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})`,
             transformOrigin: 'center center',
             transition: isDragging ? 'none' : 'transform 140ms ease-out'

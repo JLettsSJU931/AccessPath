@@ -200,16 +200,34 @@ export default function App() {
 
   const routeLegs = []
   if (route?.found && Array.isArray(route.path)) {
+    // Group consecutive nodes by (building, floor)
+    const rawRuns = []
     for (const node of route.path) {
       const floorNum = Number(node.floor)
-      const last = routeLegs[routeLegs.length - 1]
+      const last = rawRuns[rawRuns.length - 1]
       if (!last || last.building !== node.building || last.floor !== floorNum) {
-        const bldgObj = buildings.find(b => b.name === node.building)
-        const floorObj = bldgObj?.floors?.find(f => Number(f.floor) === floorNum)
+        rawRuns.push({ building: node.building, floor: floorNum, nodes: [node] })
+      } else {
+        last.nodes.push(node)
+      }
+    }
+
+    // Keep only runs where the user actually starts, ends, or walks horizontally on that floor
+    // (skip single-node elevator/stair pass-through hops)
+    const activeRuns = rawRuns.filter((run, idx) => {
+      if (idx === 0 || idx === rawRuns.length - 1) return true
+      return run.nodes.length > 1
+    })
+
+    for (const run of activeRuns) {
+      const bldgObj = buildings.find(b => b.name === run.building)
+      const floorObj = bldgObj?.floors?.find(f => Number(f.floor) === run.floor)
+      const prev = routeLegs[routeLegs.length - 1]
+      if (!prev || prev.building !== run.building || prev.floor !== run.floor) {
         routeLegs.push({
-          building: node.building,
-          floor: floorNum,
-          label: `${node.building} · ${floorObj?.label || `Floor ${floorNum}`}`
+          building: run.building,
+          floor: run.floor,
+          label: `${run.building} · ${floorObj?.label || `Floor ${run.floor}`}`
         })
       }
     }
@@ -658,6 +676,7 @@ export default function App() {
             </div>
           )}
         </section>
+        )}
 
         {health && (
           <footer className="app-footer">

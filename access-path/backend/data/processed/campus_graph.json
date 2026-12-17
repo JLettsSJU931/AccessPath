@@ -728,7 +728,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 310.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_hall_c",
@@ -738,7 +738,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 500.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_hall_e",
@@ -748,7 +748,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 620.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_hall_sw",
@@ -757,7 +757,7 @@
       "label": "Barbelin Ground SW Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 230.0,
+      "canvas_x": 310.0,
       "canvas_y": 635.0
     },
     {
@@ -808,7 +808,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 310.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_hall_c",
@@ -818,7 +818,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 500.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_hall_e",
@@ -828,7 +828,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 620.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_hall_sw",
@@ -837,7 +837,7 @@
       "label": "Barbelin Floor 1 SW Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 185.0,
+      "canvas_x": 310.0,
       "canvas_y": 635.0
     },
     {
@@ -888,7 +888,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 310.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_hall_c",
@@ -898,7 +898,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 500.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_hall_e",
@@ -908,7 +908,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 620.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_hall_sw",
@@ -917,7 +917,7 @@
       "label": "Barbelin Floor 2 SW Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 185.0,
+      "canvas_x": 310.0,
       "canvas_y": 635.0
     },
     {
@@ -968,7 +968,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 500.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f3_elev",
@@ -998,7 +998,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f4_hall_c",
@@ -1008,7 +1008,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 500.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f4_hall_e",
@@ -1018,7 +1018,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 620.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f4_hall_sw",
@@ -8288,7 +8288,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 333.8,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_231",
@@ -8298,7 +8298,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 357.5,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_232",
@@ -8308,7 +8308,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 381.2,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_233",
@@ -8318,7 +8318,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 405.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_234",
@@ -8328,7 +8328,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 428.8,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_235",
@@ -8338,7 +8338,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 452.5,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_236",
@@ -8348,7 +8348,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 476.2,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_237",
@@ -8358,7 +8358,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 524.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_238",
@@ -8368,7 +8368,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 548.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_239",
@@ -8378,7 +8378,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 572.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_240",
@@ -8388,7 +8388,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 596.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f0_wp_241",
@@ -8397,7 +8397,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 534.6,
+      "canvas_x": 535.0,
       "canvas_y": 635.0
     },
     {
@@ -8407,7 +8407,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 509.2,
+      "canvas_x": 510.0,
       "canvas_y": 635.0
     },
     {
@@ -8417,7 +8417,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 483.8,
+      "canvas_x": 485.0,
       "canvas_y": 635.0
     },
     {
@@ -8427,7 +8427,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 458.5,
+      "canvas_x": 460.0,
       "canvas_y": 635.0
     },
     {
@@ -8437,7 +8437,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 433.1,
+      "canvas_x": 435.0,
       "canvas_y": 635.0
     },
     {
@@ -8447,7 +8447,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 407.7,
+      "canvas_x": 410.0,
       "canvas_y": 635.0
     },
     {
@@ -8457,7 +8457,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 382.3,
+      "canvas_x": 385.0,
       "canvas_y": 635.0
     },
     {
@@ -8467,7 +8467,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 356.9,
+      "canvas_x": 360.0,
       "canvas_y": 635.0
     },
     {
@@ -8477,7 +8477,7 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 331.5,
+      "canvas_x": 335.0,
       "canvas_y": 635.0
     },
     {
@@ -8487,8 +8487,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 306.2,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 610.7
     },
     {
       "id": "barbelin_f0_wp_251",
@@ -8497,8 +8497,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 280.8,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 586.4
     },
     {
       "id": "barbelin_f0_wp_252",
@@ -8507,8 +8507,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 255.4,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 562.1
     },
     {
       "id": "barbelin_f0_wp_253",
@@ -8517,8 +8517,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 238.0,
-      "canvas_y": 610.0
+      "canvas_x": 310.0,
+      "canvas_y": 537.9
     },
     {
       "id": "barbelin_f0_wp_254",
@@ -8527,8 +8527,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 246.0,
-      "canvas_y": 585.0
+      "canvas_x": 310.0,
+      "canvas_y": 513.6
     },
     {
       "id": "barbelin_f0_wp_255",
@@ -8537,8 +8537,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 254.0,
-      "canvas_y": 560.0
+      "canvas_x": 310.0,
+      "canvas_y": 489.3
     },
     {
       "id": "barbelin_f0_wp_256",
@@ -8547,8 +8547,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 262.0,
-      "canvas_y": 535.0
+      "canvas_x": 310.0,
+      "canvas_y": 465.0
     },
     {
       "id": "barbelin_f0_wp_257",
@@ -8557,8 +8557,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 270.0,
-      "canvas_y": 510.0
+      "canvas_x": 310.0,
+      "canvas_y": 440.7
     },
     {
       "id": "barbelin_f0_wp_258",
@@ -8567,8 +8567,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 278.0,
-      "canvas_y": 485.0
+      "canvas_x": 310.0,
+      "canvas_y": 416.4
     },
     {
       "id": "barbelin_f0_wp_259",
@@ -8577,8 +8577,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 286.0,
-      "canvas_y": 460.0
+      "canvas_x": 310.0,
+      "canvas_y": 392.1
     },
     {
       "id": "barbelin_f0_wp_260",
@@ -8587,8 +8587,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 294.0,
-      "canvas_y": 435.0
+      "canvas_x": 310.0,
+      "canvas_y": 367.9
     },
     {
       "id": "barbelin_f0_wp_261",
@@ -8597,8 +8597,8 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 302.0,
-      "canvas_y": 410.0
+      "canvas_x": 310.0,
+      "canvas_y": 343.6
     },
     {
       "id": "barbelin_f0_wp_262",
@@ -8607,28 +8607,28 @@
       "label": "Barbelin Floor 0 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 361.2
+      "canvas_x": 310.0,
+      "canvas_y": 319.3
     },
     {
-      "id": "barbelin_f0_wp_263",
+      "id": "barbelin_f1_wp_263",
       "building": "Barbelin",
-      "floor": 0,
-      "label": "Barbelin Floor 0 Corridor",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 337.5
+      "canvas_x": 333.8,
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f0_wp_264",
+      "id": "barbelin_f1_wp_264",
       "building": "Barbelin",
-      "floor": 0,
-      "label": "Barbelin Floor 0 Corridor",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 313.8
+      "canvas_x": 357.5,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_265",
@@ -8637,8 +8637,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 333.8,
-      "canvas_y": 385.0
+      "canvas_x": 381.2,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_266",
@@ -8647,8 +8647,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 357.5,
-      "canvas_y": 385.0
+      "canvas_x": 405.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_267",
@@ -8657,8 +8657,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 381.2,
-      "canvas_y": 385.0
+      "canvas_x": 428.8,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_268",
@@ -8667,8 +8667,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 405.0,
-      "canvas_y": 385.0
+      "canvas_x": 452.5,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_269",
@@ -8677,8 +8677,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 428.8,
-      "canvas_y": 385.0
+      "canvas_x": 476.2,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_270",
@@ -8687,8 +8687,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 452.5,
-      "canvas_y": 385.0
+      "canvas_x": 524.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_271",
@@ -8697,8 +8697,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 476.2,
-      "canvas_y": 385.0
+      "canvas_x": 548.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_272",
@@ -8707,8 +8707,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 524.0,
-      "canvas_y": 385.0
+      "canvas_x": 572.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_273",
@@ -8717,31 +8717,11 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 548.0,
-      "canvas_y": 385.0
+      "canvas_x": 596.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f1_wp_274",
-      "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 572.0,
-      "canvas_y": 385.0
-    },
-    {
-      "id": "barbelin_f1_wp_275",
-      "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 596.0,
-      "canvas_y": 385.0
-    },
-    {
-      "id": "barbelin_f1_wp_276",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -8751,7 +8731,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f1_wp_277",
+      "id": "barbelin_f1_wp_275",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -8761,7 +8741,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f1_wp_278",
+      "id": "barbelin_f1_wp_276",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -8771,13 +8751,33 @@
       "canvas_y": 635.0
     },
     {
+      "id": "barbelin_f1_wp_277",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 430.8,
+      "canvas_y": 635.0
+    },
+    {
+      "id": "barbelin_f1_wp_278",
+      "building": "Barbelin",
+      "floor": 1,
+      "label": "Barbelin Floor 1 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 406.7,
+      "canvas_y": 635.0
+    },
+    {
       "id": "barbelin_f1_wp_279",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 430.5,
+      "canvas_x": 382.5,
       "canvas_y": 635.0
     },
     {
@@ -8787,7 +8787,7 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 405.9,
+      "canvas_x": 358.3,
       "canvas_y": 635.0
     },
     {
@@ -8797,7 +8797,7 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 381.4,
+      "canvas_x": 334.2,
       "canvas_y": 635.0
     },
     {
@@ -8807,8 +8807,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 356.8,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 610.7
     },
     {
       "id": "barbelin_f1_wp_283",
@@ -8817,8 +8817,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 332.3,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 586.4
     },
     {
       "id": "barbelin_f1_wp_284",
@@ -8827,8 +8827,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 307.7,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 562.1
     },
     {
       "id": "barbelin_f1_wp_285",
@@ -8837,8 +8837,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 283.2,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 537.9
     },
     {
       "id": "barbelin_f1_wp_286",
@@ -8847,8 +8847,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 258.6,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 513.6
     },
     {
       "id": "barbelin_f1_wp_287",
@@ -8857,8 +8857,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 234.1,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 489.3
     },
     {
       "id": "barbelin_f1_wp_288",
@@ -8867,8 +8867,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 209.5,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 465.0
     },
     {
       "id": "barbelin_f1_wp_289",
@@ -8877,8 +8877,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 196.4,
-      "canvas_y": 612.3
+      "canvas_x": 310.0,
+      "canvas_y": 440.7
     },
     {
       "id": "barbelin_f1_wp_290",
@@ -8887,8 +8887,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 207.7,
-      "canvas_y": 589.5
+      "canvas_x": 310.0,
+      "canvas_y": 416.4
     },
     {
       "id": "barbelin_f1_wp_291",
@@ -8897,8 +8897,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 219.1,
-      "canvas_y": 566.8
+      "canvas_x": 310.0,
+      "canvas_y": 392.1
     },
     {
       "id": "barbelin_f1_wp_292",
@@ -8907,8 +8907,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 230.5,
-      "canvas_y": 544.1
+      "canvas_x": 310.0,
+      "canvas_y": 367.9
     },
     {
       "id": "barbelin_f1_wp_293",
@@ -8917,8 +8917,8 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 241.8,
-      "canvas_y": 521.4
+      "canvas_x": 310.0,
+      "canvas_y": 343.6
     },
     {
       "id": "barbelin_f1_wp_294",
@@ -8927,51 +8927,11 @@
       "label": "Barbelin Floor 1 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 253.2,
-      "canvas_y": 498.6
+      "canvas_x": 310.0,
+      "canvas_y": 319.3
     },
     {
       "id": "barbelin_f1_wp_295",
-      "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 264.5,
-      "canvas_y": 475.9
-    },
-    {
-      "id": "barbelin_f1_wp_296",
-      "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 275.9,
-      "canvas_y": 453.2
-    },
-    {
-      "id": "barbelin_f1_wp_297",
-      "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 287.3,
-      "canvas_y": 430.5
-    },
-    {
-      "id": "barbelin_f1_wp_298",
-      "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 298.6,
-      "canvas_y": 407.7
-    },
-    {
-      "id": "barbelin_f1_wp_299",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -8981,7 +8941,7 @@
       "canvas_y": 623.8
     },
     {
-      "id": "barbelin_f1_wp_300",
+      "id": "barbelin_f1_wp_296",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -8991,7 +8951,7 @@
       "canvas_y": 612.5
     },
     {
-      "id": "barbelin_f1_wp_301",
+      "id": "barbelin_f1_wp_297",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -9001,7 +8961,7 @@
       "canvas_y": 601.2
     },
     {
-      "id": "barbelin_f1_wp_302",
+      "id": "barbelin_f1_wp_298",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -9011,7 +8971,7 @@
       "canvas_y": 590.0
     },
     {
-      "id": "barbelin_f1_wp_303",
+      "id": "barbelin_f1_wp_299",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -9021,7 +8981,7 @@
       "canvas_y": 578.8
     },
     {
-      "id": "barbelin_f1_wp_304",
+      "id": "barbelin_f1_wp_300",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -9031,7 +8991,7 @@
       "canvas_y": 567.5
     },
     {
-      "id": "barbelin_f1_wp_305",
+      "id": "barbelin_f1_wp_301",
       "building": "Barbelin",
       "floor": 1,
       "label": "Barbelin Floor 1 Corridor",
@@ -9041,34 +9001,74 @@
       "canvas_y": 556.2
     },
     {
-      "id": "barbelin_f1_wp_306",
+      "id": "barbelin_f2_wp_302",
       "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 361.2
+      "canvas_x": 333.8,
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f1_wp_307",
+      "id": "barbelin_f2_wp_303",
       "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 337.5
+      "canvas_x": 357.5,
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f1_wp_308",
+      "id": "barbelin_f2_wp_304",
       "building": "Barbelin",
-      "floor": 1,
-      "label": "Barbelin Floor 1 Corridor",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 313.8
+      "canvas_x": 381.2,
+      "canvas_y": 295.0
+    },
+    {
+      "id": "barbelin_f2_wp_305",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 405.0,
+      "canvas_y": 295.0
+    },
+    {
+      "id": "barbelin_f2_wp_306",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 428.8,
+      "canvas_y": 295.0
+    },
+    {
+      "id": "barbelin_f2_wp_307",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 452.5,
+      "canvas_y": 295.0
+    },
+    {
+      "id": "barbelin_f2_wp_308",
+      "building": "Barbelin",
+      "floor": 2,
+      "label": "Barbelin Floor 2 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 476.2,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_wp_309",
@@ -9077,8 +9077,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 333.8,
-      "canvas_y": 385.0
+      "canvas_x": 524.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_wp_310",
@@ -9087,8 +9087,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 357.5,
-      "canvas_y": 385.0
+      "canvas_x": 548.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_wp_311",
@@ -9097,8 +9097,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 381.2,
-      "canvas_y": 385.0
+      "canvas_x": 572.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_wp_312",
@@ -9107,8 +9107,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 405.0,
-      "canvas_y": 385.0
+      "canvas_x": 596.0,
+      "canvas_y": 295.0
     },
     {
       "id": "barbelin_f2_wp_313",
@@ -9117,8 +9117,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 428.8,
-      "canvas_y": 385.0
+      "canvas_x": 539.5,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_314",
@@ -9127,8 +9127,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 452.5,
-      "canvas_y": 385.0
+      "canvas_x": 514.0,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_315",
@@ -9137,8 +9137,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 476.2,
-      "canvas_y": 385.0
+      "canvas_x": 488.5,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_316",
@@ -9147,8 +9147,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 524.0,
-      "canvas_y": 385.0
+      "canvas_x": 463.0,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_317",
@@ -9157,8 +9157,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 548.0,
-      "canvas_y": 385.0
+      "canvas_x": 437.5,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_318",
@@ -9167,8 +9167,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 572.0,
-      "canvas_y": 385.0
+      "canvas_x": 412.0,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_319",
@@ -9177,8 +9177,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 596.0,
-      "canvas_y": 385.0
+      "canvas_x": 386.5,
+      "canvas_y": 635.0
     },
     {
       "id": "barbelin_f2_wp_320",
@@ -9187,7 +9187,7 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 539.7,
+      "canvas_x": 361.0,
       "canvas_y": 635.0
     },
     {
@@ -9197,7 +9197,7 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 514.3,
+      "canvas_x": 335.5,
       "canvas_y": 635.0
     },
     {
@@ -9207,8 +9207,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 489.0,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 610.7
     },
     {
       "id": "barbelin_f2_wp_323",
@@ -9217,8 +9217,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 463.7,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 586.4
     },
     {
       "id": "barbelin_f2_wp_324",
@@ -9227,8 +9227,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 438.3,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 562.1
     },
     {
       "id": "barbelin_f2_wp_325",
@@ -9237,8 +9237,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 413.0,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 537.9
     },
     {
       "id": "barbelin_f2_wp_326",
@@ -9247,8 +9247,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 387.7,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 513.6
     },
     {
       "id": "barbelin_f2_wp_327",
@@ -9257,8 +9257,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 362.3,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 489.3
     },
     {
       "id": "barbelin_f2_wp_328",
@@ -9267,8 +9267,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 337.0,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 465.0
     },
     {
       "id": "barbelin_f2_wp_329",
@@ -9277,8 +9277,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 311.7,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 440.7
     },
     {
       "id": "barbelin_f2_wp_330",
@@ -9287,8 +9287,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 286.3,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 416.4
     },
     {
       "id": "barbelin_f2_wp_331",
@@ -9297,8 +9297,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 261.0,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 392.1
     },
     {
       "id": "barbelin_f2_wp_332",
@@ -9307,8 +9307,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 235.7,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 367.9
     },
     {
       "id": "barbelin_f2_wp_333",
@@ -9317,8 +9317,8 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 210.3,
-      "canvas_y": 635.0
+      "canvas_x": 310.0,
+      "canvas_y": 343.6
     },
     {
       "id": "barbelin_f2_wp_334",
@@ -9327,101 +9327,11 @@
       "label": "Barbelin Floor 2 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 196.4,
-      "canvas_y": 612.3
+      "canvas_x": 310.0,
+      "canvas_y": 319.3
     },
     {
       "id": "barbelin_f2_wp_335",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 207.7,
-      "canvas_y": 589.5
-    },
-    {
-      "id": "barbelin_f2_wp_336",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 219.1,
-      "canvas_y": 566.8
-    },
-    {
-      "id": "barbelin_f2_wp_337",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 230.5,
-      "canvas_y": 544.1
-    },
-    {
-      "id": "barbelin_f2_wp_338",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 241.8,
-      "canvas_y": 521.4
-    },
-    {
-      "id": "barbelin_f2_wp_339",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 253.2,
-      "canvas_y": 498.6
-    },
-    {
-      "id": "barbelin_f2_wp_340",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 264.5,
-      "canvas_y": 475.9
-    },
-    {
-      "id": "barbelin_f2_wp_341",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 275.9,
-      "canvas_y": 453.2
-    },
-    {
-      "id": "barbelin_f2_wp_342",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 287.3,
-      "canvas_y": 430.5
-    },
-    {
-      "id": "barbelin_f2_wp_343",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 298.6,
-      "canvas_y": 407.7
-    },
-    {
-      "id": "barbelin_f2_wp_344",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9431,7 +9341,7 @@
       "canvas_y": 623.8
     },
     {
-      "id": "barbelin_f2_wp_345",
+      "id": "barbelin_f2_wp_336",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9441,7 +9351,7 @@
       "canvas_y": 612.5
     },
     {
-      "id": "barbelin_f2_wp_346",
+      "id": "barbelin_f2_wp_337",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9451,7 +9361,7 @@
       "canvas_y": 601.2
     },
     {
-      "id": "barbelin_f2_wp_347",
+      "id": "barbelin_f2_wp_338",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9461,7 +9371,7 @@
       "canvas_y": 590.0
     },
     {
-      "id": "barbelin_f2_wp_348",
+      "id": "barbelin_f2_wp_339",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9471,7 +9381,7 @@
       "canvas_y": 578.8
     },
     {
-      "id": "barbelin_f2_wp_349",
+      "id": "barbelin_f2_wp_340",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9481,7 +9391,7 @@
       "canvas_y": 567.5
     },
     {
-      "id": "barbelin_f2_wp_350",
+      "id": "barbelin_f2_wp_341",
       "building": "Barbelin",
       "floor": 2,
       "label": "Barbelin Floor 2 Corridor",
@@ -9491,157 +9401,97 @@
       "canvas_y": 556.2
     },
     {
-      "id": "barbelin_f2_wp_351",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 361.2
-    },
-    {
-      "id": "barbelin_f2_wp_352",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 337.5
-    },
-    {
-      "id": "barbelin_f2_wp_353",
-      "building": "Barbelin",
-      "floor": 2,
-      "label": "Barbelin Floor 2 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 313.8
-    },
-    {
-      "id": "barbelin_f3_wp_354",
-      "building": "Barbelin",
-      "floor": 3,
-      "label": "Barbelin Floor 3 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 361.2
-    },
-    {
-      "id": "barbelin_f3_wp_355",
-      "building": "Barbelin",
-      "floor": 3,
-      "label": "Barbelin Floor 3 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 337.5
-    },
-    {
-      "id": "barbelin_f3_wp_356",
-      "building": "Barbelin",
-      "floor": 3,
-      "label": "Barbelin Floor 3 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 313.8
-    },
-    {
-      "id": "barbelin_f4_wp_357",
+      "id": "barbelin_f4_wp_342",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 375.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_358",
+      "id": "barbelin_f4_wp_343",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 400.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_359",
+      "id": "barbelin_f4_wp_344",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 425.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_360",
+      "id": "barbelin_f4_wp_345",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 450.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_361",
+      "id": "barbelin_f4_wp_346",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 475.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_362",
+      "id": "barbelin_f4_wp_347",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 524.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_363",
+      "id": "barbelin_f4_wp_348",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 548.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_364",
+      "id": "barbelin_f4_wp_349",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 572.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_365",
+      "id": "barbelin_f4_wp_350",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 596.0,
-      "canvas_y": 385.0
+      "canvas_y": 295.0
     },
     {
-      "id": "barbelin_f4_wp_366",
+      "id": "barbelin_f4_wp_351",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9651,7 +9501,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_367",
+      "id": "barbelin_f4_wp_352",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9661,7 +9511,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_368",
+      "id": "barbelin_f4_wp_353",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9671,7 +9521,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_369",
+      "id": "barbelin_f4_wp_354",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9681,7 +9531,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_370",
+      "id": "barbelin_f4_wp_355",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9691,7 +9541,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_371",
+      "id": "barbelin_f4_wp_356",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9701,7 +9551,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_372",
+      "id": "barbelin_f4_wp_357",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9711,7 +9561,7 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_373",
+      "id": "barbelin_f4_wp_358",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
@@ -9721,124 +9571,274 @@
       "canvas_y": 635.0
     },
     {
-      "id": "barbelin_f4_wp_374",
+      "id": "barbelin_f4_wp_359",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 610.0
+      "canvas_y": 610.7
     },
     {
-      "id": "barbelin_f4_wp_375",
+      "id": "barbelin_f4_wp_360",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 585.0
+      "canvas_y": 586.4
     },
     {
-      "id": "barbelin_f4_wp_376",
+      "id": "barbelin_f4_wp_361",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 560.0
+      "canvas_y": 562.1
     },
     {
-      "id": "barbelin_f4_wp_377",
+      "id": "barbelin_f4_wp_362",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 535.0
+      "canvas_y": 537.9
     },
     {
-      "id": "barbelin_f4_wp_378",
+      "id": "barbelin_f4_wp_363",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 510.0
+      "canvas_y": 513.6
     },
     {
-      "id": "barbelin_f4_wp_379",
+      "id": "barbelin_f4_wp_364",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 485.0
+      "canvas_y": 489.3
     },
     {
-      "id": "barbelin_f4_wp_380",
+      "id": "barbelin_f4_wp_365",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 460.0
+      "canvas_y": 465.0
     },
     {
-      "id": "barbelin_f4_wp_381",
+      "id": "barbelin_f4_wp_366",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 435.0
+      "canvas_y": 440.7
     },
     {
-      "id": "barbelin_f4_wp_382",
+      "id": "barbelin_f4_wp_367",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
       "canvas_x": 350.0,
-      "canvas_y": 410.0
+      "canvas_y": 416.4
     },
     {
-      "id": "barbelin_f4_wp_383",
+      "id": "barbelin_f4_wp_368",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 361.2
+      "canvas_x": 350.0,
+      "canvas_y": 392.1
     },
     {
-      "id": "barbelin_f4_wp_384",
+      "id": "barbelin_f4_wp_369",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 337.5
+      "canvas_x": 350.0,
+      "canvas_y": 367.9
     },
     {
-      "id": "barbelin_f4_wp_385",
+      "id": "barbelin_f4_wp_370",
       "building": "Barbelin",
       "floor": 4,
       "label": "Barbelin Floor 4 Corridor",
       "type": "hallway",
       "accessible": true,
-      "canvas_x": 500.0,
-      "canvas_y": 313.8
+      "canvas_x": 350.0,
+      "canvas_y": 343.6
+    },
+    {
+      "id": "barbelin_f4_wp_371",
+      "building": "Barbelin",
+      "floor": 4,
+      "label": "Barbelin Floor 4 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 350.0,
+      "canvas_y": 319.3
+    },
+    {
+      "id": "bellarmine_f0_wp_372",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 84.3
+    },
+    {
+      "id": "bellarmine_f0_wp_373",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 108.6
+    },
+    {
+      "id": "bellarmine_f0_wp_374",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 132.9
+    },
+    {
+      "id": "bellarmine_f0_wp_375",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 157.1
+    },
+    {
+      "id": "bellarmine_f0_wp_376",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 181.4
+    },
+    {
+      "id": "bellarmine_f0_wp_377",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 205.7
+    },
+    {
+      "id": "bellarmine_f0_wp_378",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 255.0
+    },
+    {
+      "id": "bellarmine_f0_wp_379",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 280.0
+    },
+    {
+      "id": "bellarmine_f0_wp_380",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 305.0
+    },
+    {
+      "id": "bellarmine_f0_wp_381",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 330.0
+    },
+    {
+      "id": "bellarmine_f0_wp_382",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 355.0
+    },
+    {
+      "id": "bellarmine_f0_wp_383",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 380.0
+    },
+    {
+      "id": "bellarmine_f0_wp_384",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 405.0
+    },
+    {
+      "id": "bellarmine_f0_wp_385",
+      "building": "Bellarmine",
+      "floor": 0,
+      "label": "Bellarmine Floor 0 Corridor",
+      "type": "hallway",
+      "accessible": true,
+      "canvas_x": 515.0,
+      "canvas_y": 430.0
     },
     {
       "id": "bellarmine_f0_wp_386",
@@ -9848,7 +9848,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 84.3
+      "canvas_y": 455.0
     },
     {
       "id": "bellarmine_f0_wp_387",
@@ -9858,7 +9858,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 108.6
+      "canvas_y": 480.0
     },
     {
       "id": "bellarmine_f0_wp_388",
@@ -9868,7 +9868,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 132.9
+      "canvas_y": 505.0
     },
     {
       "id": "bellarmine_f0_wp_389",
@@ -9878,7 +9878,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 157.1
+      "canvas_y": 555.6
     },
     {
       "id": "bellarmine_f0_wp_390",
@@ -9888,7 +9888,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 181.4
+      "canvas_y": 581.2
     },
     {
       "id": "bellarmine_f0_wp_391",
@@ -9898,7 +9898,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 205.7
+      "canvas_y": 606.9
     },
     {
       "id": "bellarmine_f0_wp_392",
@@ -9908,7 +9908,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 255.0
+      "canvas_y": 632.5
     },
     {
       "id": "bellarmine_f0_wp_393",
@@ -9918,7 +9918,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 280.0
+      "canvas_y": 658.1
     },
     {
       "id": "bellarmine_f0_wp_394",
@@ -9928,7 +9928,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 305.0
+      "canvas_y": 683.8
     },
     {
       "id": "bellarmine_f0_wp_395",
@@ -9938,7 +9938,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 330.0
+      "canvas_y": 709.4
     },
     {
       "id": "bellarmine_f0_wp_396",
@@ -9948,7 +9948,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 355.0
+      "canvas_y": 735.0
     },
     {
       "id": "bellarmine_f0_wp_397",
@@ -9958,7 +9958,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 380.0
+      "canvas_y": 760.6
     },
     {
       "id": "bellarmine_f0_wp_398",
@@ -9968,7 +9968,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 405.0
+      "canvas_y": 786.2
     },
     {
       "id": "bellarmine_f0_wp_399",
@@ -9978,7 +9978,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 430.0
+      "canvas_y": 811.9
     },
     {
       "id": "bellarmine_f0_wp_400",
@@ -9988,7 +9988,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 455.0
+      "canvas_y": 837.5
     },
     {
       "id": "bellarmine_f0_wp_401",
@@ -9998,7 +9998,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 480.0
+      "canvas_y": 863.1
     },
     {
       "id": "bellarmine_f0_wp_402",
@@ -10008,7 +10008,7 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 505.0
+      "canvas_y": 888.8
     },
     {
       "id": "bellarmine_f0_wp_403",
@@ -10018,150 +10018,10 @@
       "type": "hallway",
       "accessible": true,
       "canvas_x": 515.0,
-      "canvas_y": 555.6
-    },
-    {
-      "id": "bellarmine_f0_wp_404",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 581.2
-    },
-    {
-      "id": "bellarmine_f0_wp_405",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 606.9
-    },
-    {
-      "id": "bellarmine_f0_wp_406",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 632.5
-    },
-    {
-      "id": "bellarmine_f0_wp_407",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 658.1
-    },
-    {
-      "id": "bellarmine_f0_wp_408",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 683.8
-    },
-    {
-      "id": "bellarmine_f0_wp_409",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 709.4
-    },
-    {
-      "id": "bellarmine_f0_wp_410",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 735.0
-    },
-    {
-      "id": "bellarmine_f0_wp_411",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 760.6
-    },
-    {
-      "id": "bellarmine_f0_wp_412",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 786.2
-    },
-    {
-      "id": "bellarmine_f0_wp_413",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 811.9
-    },
-    {
-      "id": "bellarmine_f0_wp_414",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 837.5
-    },
-    {
-      "id": "bellarmine_f0_wp_415",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 863.1
-    },
-    {
-      "id": "bellarmine_f0_wp_416",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
-      "canvas_y": 888.8
-    },
-    {
-      "id": "bellarmine_f0_wp_417",
-      "building": "Bellarmine",
-      "floor": 0,
-      "label": "Bellarmine Floor 0 Corridor",
-      "type": "hallway",
-      "accessible": true,
-      "canvas_x": 515.0,
       "canvas_y": 914.4
     },
     {
-      "id": "bellarmine_f0_wp_418",
+      "id": "bellarmine_f0_wp_404",
       "building": "Bellarmine",
       "floor": 0,
       "label": "Bellarmine Floor 0 Corridor",
@@ -10171,7 +10031,7 @@
       "canvas_y": 227.5
     },
     {
-      "id": "bellarmine_f1_wp_419",
+      "id": "bellarmine_f1_wp_405",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10181,7 +10041,7 @@
       "canvas_y": 84.3
     },
     {
-      "id": "bellarmine_f1_wp_420",
+      "id": "bellarmine_f1_wp_406",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10191,7 +10051,7 @@
       "canvas_y": 108.6
     },
     {
-      "id": "bellarmine_f1_wp_421",
+      "id": "bellarmine_f1_wp_407",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10201,7 +10061,7 @@
       "canvas_y": 132.9
     },
     {
-      "id": "bellarmine_f1_wp_422",
+      "id": "bellarmine_f1_wp_408",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10211,7 +10071,7 @@
       "canvas_y": 157.1
     },
     {
-      "id": "bellarmine_f1_wp_423",
+      "id": "bellarmine_f1_wp_409",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10221,7 +10081,7 @@
       "canvas_y": 181.4
     },
     {
-      "id": "bellarmine_f1_wp_424",
+      "id": "bellarmine_f1_wp_410",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10231,7 +10091,7 @@
       "canvas_y": 205.7
     },
     {
-      "id": "bellarmine_f1_wp_425",
+      "id": "bellarmine_f1_wp_411",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10241,7 +10101,7 @@
       "canvas_y": 255.0
     },
     {
-      "id": "bellarmine_f1_wp_426",
+      "id": "bellarmine_f1_wp_412",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10251,7 +10111,7 @@
       "canvas_y": 280.0
     },
     {
-      "id": "bellarmine_f1_wp_427",
+      "id": "bellarmine_f1_wp_413",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10261,7 +10121,7 @@
       "canvas_y": 305.0
     },
     {
-      "id": "bellarmine_f1_wp_428",
+      "id": "bellarmine_f1_wp_414",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10271,7 +10131,7 @@
       "canvas_y": 330.0
     },
     {
-      "id": "bellarmine_f1_wp_429",
+      "id": "bellarmine_f1_wp_415",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10281,7 +10141,7 @@
       "canvas_y": 355.0
     },
     {
-      "id": "bellarmine_f1_wp_430",
+      "id": "bellarmine_f1_wp_416",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10291,7 +10151,7 @@
       "canvas_y": 380.0
     },
     {
-      "id": "bellarmine_f1_wp_431",
+      "id": "bellarmine_f1_wp_417",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10301,7 +10161,7 @@
       "canvas_y": 405.0
     },
     {
-      "id": "bellarmine_f1_wp_432",
+      "id": "bellarmine_f1_wp_418",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10311,7 +10171,7 @@
       "canvas_y": 430.0
     },
     {
-      "id": "bellarmine_f1_wp_433",
+      "id": "bellarmine_f1_wp_419",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10321,7 +10181,7 @@
       "canvas_y": 455.0
     },
     {
-      "id": "bellarmine_f1_wp_434",
+      "id": "bellarmine_f1_wp_420",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10331,7 +10191,7 @@
       "canvas_y": 480.0
     },
     {
-      "id": "bellarmine_f1_wp_435",
+      "id": "bellarmine_f1_wp_421",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10341,7 +10201,7 @@
       "canvas_y": 505.0
     },
     {
-      "id": "bellarmine_f1_wp_436",
+      "id": "bellarmine_f1_wp_422",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10351,7 +10211,7 @@
       "canvas_y": 555.6
     },
     {
-      "id": "bellarmine_f1_wp_437",
+      "id": "bellarmine_f1_wp_423",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10361,7 +10221,7 @@
       "canvas_y": 581.2
     },
     {
-      "id": "bellarmine_f1_wp_438",
+      "id": "bellarmine_f1_wp_424",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10371,7 +10231,7 @@
       "canvas_y": 606.9
     },
     {
-      "id": "bellarmine_f1_wp_439",
+      "id": "bellarmine_f1_wp_425",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10381,7 +10241,7 @@
       "canvas_y": 632.5
     },
     {
-      "id": "bellarmine_f1_wp_440",
+      "id": "bellarmine_f1_wp_426",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10391,7 +10251,7 @@
       "canvas_y": 658.1
     },
     {
-      "id": "bellarmine_f1_wp_441",
+      "id": "bellarmine_f1_wp_427",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10401,7 +10261,7 @@
       "canvas_y": 683.8
     },
     {
-      "id": "bellarmine_f1_wp_442",
+      "id": "bellarmine_f1_wp_428",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10411,7 +10271,7 @@
       "canvas_y": 709.4
     },
     {
-      "id": "bellarmine_f1_wp_443",
+      "id": "bellarmine_f1_wp_429",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10421,7 +10281,7 @@
       "canvas_y": 735.0
     },
     {
-      "id": "bellarmine_f1_wp_444",
+      "id": "bellarmine_f1_wp_430",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10431,7 +10291,7 @@
       "canvas_y": 760.6
     },
     {
-      "id": "bellarmine_f1_wp_445",
+      "id": "bellarmine_f1_wp_431",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10441,7 +10301,7 @@
       "canvas_y": 786.2
     },
     {
-      "id": "bellarmine_f1_wp_446",
+      "id": "bellarmine_f1_wp_432",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10451,7 +10311,7 @@
       "canvas_y": 811.9
     },
     {
-      "id": "bellarmine_f1_wp_447",
+      "id": "bellarmine_f1_wp_433",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10461,7 +10321,7 @@
       "canvas_y": 837.5
     },
     {
-      "id": "bellarmine_f1_wp_448",
+      "id": "bellarmine_f1_wp_434",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10471,7 +10331,7 @@
       "canvas_y": 863.1
     },
     {
-      "id": "bellarmine_f1_wp_449",
+      "id": "bellarmine_f1_wp_435",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10481,7 +10341,7 @@
       "canvas_y": 888.8
     },
     {
-      "id": "bellarmine_f1_wp_450",
+      "id": "bellarmine_f1_wp_436",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -10491,7 +10351,7 @@
       "canvas_y": 914.4
     },
     {
-      "id": "bellarmine_f1_wp_451",
+      "id": "bellarmine_f1_wp_437",
       "building": "Bellarmine",
       "floor": 1,
       "label": "Bellarmine Floor 1 Corridor",
@@ -12937,7 +12797,7 @@
     {
       "source": "barbelin_f0_hall_se",
       "target": "barbelin_f0_wp_241",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12945,7 +12805,7 @@
     {
       "source": "barbelin_f0_wp_241",
       "target": "barbelin_f0_wp_242",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12953,7 +12813,7 @@
     {
       "source": "barbelin_f0_wp_242",
       "target": "barbelin_f0_wp_243",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12961,7 +12821,7 @@
     {
       "source": "barbelin_f0_wp_243",
       "target": "barbelin_f0_wp_244",
-      "distance": 25.3,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12969,7 +12829,7 @@
     {
       "source": "barbelin_f0_wp_244",
       "target": "barbelin_f0_wp_245",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12977,7 +12837,7 @@
     {
       "source": "barbelin_f0_wp_245",
       "target": "barbelin_f0_wp_246",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12985,7 +12845,7 @@
     {
       "source": "barbelin_f0_wp_246",
       "target": "barbelin_f0_wp_247",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -12993,7 +12853,7 @@
     {
       "source": "barbelin_f0_wp_247",
       "target": "barbelin_f0_wp_248",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13001,15 +12861,23 @@
     {
       "source": "barbelin_f0_wp_248",
       "target": "barbelin_f0_wp_249",
-      "distance": 25.4,
+      "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_wp_249",
+      "target": "barbelin_f0_hall_sw",
+      "distance": 25.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f0_hall_sw",
       "target": "barbelin_f0_wp_250",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13017,7 +12885,7 @@
     {
       "source": "barbelin_f0_wp_250",
       "target": "barbelin_f0_wp_251",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13025,23 +12893,15 @@
     {
       "source": "barbelin_f0_wp_251",
       "target": "barbelin_f0_wp_252",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_wp_252",
-      "target": "barbelin_f0_hall_sw",
-      "distance": 25.4,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f0_hall_sw",
       "target": "barbelin_f0_wp_253",
-      "distance": 26.25,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13049,7 +12909,7 @@
     {
       "source": "barbelin_f0_wp_253",
       "target": "barbelin_f0_wp_254",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13057,7 +12917,7 @@
     {
       "source": "barbelin_f0_wp_254",
       "target": "barbelin_f0_wp_255",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13065,7 +12925,7 @@
     {
       "source": "barbelin_f0_wp_255",
       "target": "barbelin_f0_wp_256",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13073,7 +12933,7 @@
     {
       "source": "barbelin_f0_wp_256",
       "target": "barbelin_f0_wp_257",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13081,7 +12941,7 @@
     {
       "source": "barbelin_f0_wp_257",
       "target": "barbelin_f0_wp_258",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13089,7 +12949,7 @@
     {
       "source": "barbelin_f0_wp_258",
       "target": "barbelin_f0_wp_259",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13097,7 +12957,7 @@
     {
       "source": "barbelin_f0_wp_259",
       "target": "barbelin_f0_wp_260",
-      "distance": 26.25,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13105,47 +12965,31 @@
     {
       "source": "barbelin_f0_wp_260",
       "target": "barbelin_f0_wp_261",
-      "distance": 26.25,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_wp_261",
-      "target": "barbelin_f0_hall_w",
-      "distance": 26.25,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f0_hall_c",
       "target": "barbelin_f0_wp_262",
-      "distance": 23.8,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_wp_262",
-      "target": "barbelin_f0_wp_263",
-      "distance": 23.7,
+      "target": "barbelin_f0_hall_w",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f0_wp_263",
-      "target": "barbelin_f0_wp_264",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f0_wp_264",
+      "source": "barbelin_f0_hall_c",
       "target": "barbelin_f0_elev",
-      "distance": 23.8,
+      "distance": 5.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13160,8 +13004,24 @@
     },
     {
       "source": "barbelin_f1_hall_w",
-      "target": "barbelin_f1_wp_265",
+      "target": "barbelin_f1_wp_263",
       "distance": 23.8,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_263",
+      "target": "barbelin_f1_wp_264",
+      "distance": 23.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_264",
+      "target": "barbelin_f1_wp_265",
+      "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13169,7 +13029,7 @@
     {
       "source": "barbelin_f1_wp_265",
       "target": "barbelin_f1_wp_266",
-      "distance": 23.7,
+      "distance": 23.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13177,7 +13037,7 @@
     {
       "source": "barbelin_f1_wp_266",
       "target": "barbelin_f1_wp_267",
-      "distance": 23.7,
+      "distance": 23.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13185,7 +13045,7 @@
     {
       "source": "barbelin_f1_wp_267",
       "target": "barbelin_f1_wp_268",
-      "distance": 23.8,
+      "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13193,29 +13053,13 @@
     {
       "source": "barbelin_f1_wp_268",
       "target": "barbelin_f1_wp_269",
-      "distance": 23.8,
+      "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_wp_269",
-      "target": "barbelin_f1_wp_270",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_270",
-      "target": "barbelin_f1_wp_271",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_271",
       "target": "barbelin_f1_hall_c",
       "distance": 23.8,
       "edge_type": "hallway",
@@ -13224,6 +13068,22 @@
     },
     {
       "source": "barbelin_f1_hall_c",
+      "target": "barbelin_f1_wp_270",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_270",
+      "target": "barbelin_f1_wp_271",
+      "distance": 24.0,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_271",
       "target": "barbelin_f1_wp_272",
       "distance": 24.0,
       "edge_type": "hallway",
@@ -13240,22 +13100,6 @@
     },
     {
       "source": "barbelin_f1_wp_273",
-      "target": "barbelin_f1_wp_274",
-      "distance": 24.0,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_274",
-      "target": "barbelin_f1_wp_275",
-      "distance": 24.0,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_275",
       "target": "barbelin_f1_hall_e",
       "distance": 24.0,
       "edge_type": "hallway",
@@ -13264,6 +13108,22 @@
     },
     {
       "source": "barbelin_f1_hall_se",
+      "target": "barbelin_f1_wp_274",
+      "distance": 27.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_274",
+      "target": "barbelin_f1_wp_275",
+      "distance": 27.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_275",
       "target": "barbelin_f1_wp_276",
       "distance": 27.5,
       "edge_type": "hallway",
@@ -13272,22 +13132,6 @@
     },
     {
       "source": "barbelin_f1_wp_276",
-      "target": "barbelin_f1_wp_277",
-      "distance": 27.5,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_277",
-      "target": "barbelin_f1_wp_278",
-      "distance": 27.5,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_278",
       "target": "barbelin_f1_entrance",
       "distance": 27.5,
       "edge_type": "hallway",
@@ -13296,8 +13140,24 @@
     },
     {
       "source": "barbelin_f1_entrance",
+      "target": "barbelin_f1_wp_277",
+      "distance": 24.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_277",
+      "target": "barbelin_f1_wp_278",
+      "distance": 24.1,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_wp_278",
       "target": "barbelin_f1_wp_279",
-      "distance": 24.5,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13305,7 +13165,7 @@
     {
       "source": "barbelin_f1_wp_279",
       "target": "barbelin_f1_wp_280",
-      "distance": 24.6,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13313,15 +13173,23 @@
     {
       "source": "barbelin_f1_wp_280",
       "target": "barbelin_f1_wp_281",
-      "distance": 24.5,
+      "distance": 24.1,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_wp_281",
+      "target": "barbelin_f1_hall_sw",
+      "distance": 24.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_hall_sw",
       "target": "barbelin_f1_wp_282",
-      "distance": 24.6,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13329,7 +13197,7 @@
     {
       "source": "barbelin_f1_wp_282",
       "target": "barbelin_f1_wp_283",
-      "distance": 24.5,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13337,7 +13205,7 @@
     {
       "source": "barbelin_f1_wp_283",
       "target": "barbelin_f1_wp_284",
-      "distance": 24.6,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13345,7 +13213,7 @@
     {
       "source": "barbelin_f1_wp_284",
       "target": "barbelin_f1_wp_285",
-      "distance": 24.5,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13353,7 +13221,7 @@
     {
       "source": "barbelin_f1_wp_285",
       "target": "barbelin_f1_wp_286",
-      "distance": 24.6,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13361,7 +13229,7 @@
     {
       "source": "barbelin_f1_wp_286",
       "target": "barbelin_f1_wp_287",
-      "distance": 24.5,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13369,23 +13237,15 @@
     {
       "source": "barbelin_f1_wp_287",
       "target": "barbelin_f1_wp_288",
-      "distance": 24.6,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_wp_288",
-      "target": "barbelin_f1_hall_sw",
-      "distance": 24.5,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_hall_sw",
       "target": "barbelin_f1_wp_289",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13393,7 +13253,7 @@
     {
       "source": "barbelin_f1_wp_289",
       "target": "barbelin_f1_wp_290",
-      "distance": 25.45,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13401,7 +13261,7 @@
     {
       "source": "barbelin_f1_wp_290",
       "target": "barbelin_f1_wp_291",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13409,7 +13269,7 @@
     {
       "source": "barbelin_f1_wp_291",
       "target": "barbelin_f1_wp_292",
-      "distance": 25.4,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13417,7 +13277,7 @@
     {
       "source": "barbelin_f1_wp_292",
       "target": "barbelin_f1_wp_293",
-      "distance": 25.36,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13425,15 +13285,23 @@
     {
       "source": "barbelin_f1_wp_293",
       "target": "barbelin_f1_wp_294",
-      "distance": 25.49,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_wp_294",
+      "target": "barbelin_f1_hall_w",
+      "distance": 24.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f1_hall_se",
       "target": "barbelin_f1_wp_295",
-      "distance": 25.36,
+      "distance": 26.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13441,7 +13309,7 @@
     {
       "source": "barbelin_f1_wp_295",
       "target": "barbelin_f1_wp_296",
-      "distance": 25.4,
+      "distance": 26.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13449,7 +13317,7 @@
     {
       "source": "barbelin_f1_wp_296",
       "target": "barbelin_f1_wp_297",
-      "distance": 25.4,
+      "distance": 26.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13457,21 +13325,13 @@
     {
       "source": "barbelin_f1_wp_297",
       "target": "barbelin_f1_wp_298",
-      "distance": 25.45,
+      "distance": 26.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_wp_298",
-      "target": "barbelin_f1_hall_w",
-      "distance": 25.4,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_hall_se",
       "target": "barbelin_f1_wp_299",
       "distance": 26.3,
       "edge_type": "hallway",
@@ -13496,38 +13356,6 @@
     },
     {
       "source": "barbelin_f1_wp_301",
-      "target": "barbelin_f1_wp_302",
-      "distance": 26.3,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_302",
-      "target": "barbelin_f1_wp_303",
-      "distance": 26.3,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_303",
-      "target": "barbelin_f1_wp_304",
-      "distance": 26.26,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_304",
-      "target": "barbelin_f1_wp_305",
-      "distance": 26.26,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_305",
       "target": "barbelin_f1_hall_ewing",
       "distance": 26.3,
       "edge_type": "hallway",
@@ -13536,32 +13364,8 @@
     },
     {
       "source": "barbelin_f1_hall_c",
-      "target": "barbelin_f1_wp_306",
-      "distance": 23.8,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_306",
-      "target": "barbelin_f1_wp_307",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_307",
-      "target": "barbelin_f1_wp_308",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f1_wp_308",
       "target": "barbelin_f1_elev",
-      "distance": 23.8,
+      "distance": 5.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13576,62 +13380,62 @@
     },
     {
       "source": "barbelin_f2_hall_w",
-      "target": "barbelin_f2_wp_309",
+      "target": "barbelin_f2_wp_302",
       "distance": 23.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_309",
-      "target": "barbelin_f2_wp_310",
+      "source": "barbelin_f2_wp_302",
+      "target": "barbelin_f2_wp_303",
       "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_310",
-      "target": "barbelin_f2_wp_311",
+      "source": "barbelin_f2_wp_303",
+      "target": "barbelin_f2_wp_304",
       "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_311",
-      "target": "barbelin_f2_wp_312",
+      "source": "barbelin_f2_wp_304",
+      "target": "barbelin_f2_wp_305",
       "distance": 23.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_312",
-      "target": "barbelin_f2_wp_313",
+      "source": "barbelin_f2_wp_305",
+      "target": "barbelin_f2_wp_306",
       "distance": 23.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_313",
-      "target": "barbelin_f2_wp_314",
+      "source": "barbelin_f2_wp_306",
+      "target": "barbelin_f2_wp_307",
       "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_314",
-      "target": "barbelin_f2_wp_315",
+      "source": "barbelin_f2_wp_307",
+      "target": "barbelin_f2_wp_308",
       "distance": 23.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_315",
+      "source": "barbelin_f2_wp_308",
       "target": "barbelin_f2_hall_c",
       "distance": 23.8,
       "edge_type": "hallway",
@@ -13640,38 +13444,38 @@
     },
     {
       "source": "barbelin_f2_hall_c",
-      "target": "barbelin_f2_wp_316",
+      "target": "barbelin_f2_wp_309",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_316",
-      "target": "barbelin_f2_wp_317",
+      "source": "barbelin_f2_wp_309",
+      "target": "barbelin_f2_wp_310",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_317",
-      "target": "barbelin_f2_wp_318",
+      "source": "barbelin_f2_wp_310",
+      "target": "barbelin_f2_wp_311",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_318",
-      "target": "barbelin_f2_wp_319",
+      "source": "barbelin_f2_wp_311",
+      "target": "barbelin_f2_wp_312",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f2_wp_319",
+      "source": "barbelin_f2_wp_312",
       "target": "barbelin_f2_hall_e",
       "distance": 24.0,
       "edge_type": "hallway",
@@ -13680,8 +13484,64 @@
     },
     {
       "source": "barbelin_f2_hall_se",
+      "target": "barbelin_f2_wp_313",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_313",
+      "target": "barbelin_f2_wp_314",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_314",
+      "target": "barbelin_f2_wp_315",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_315",
+      "target": "barbelin_f2_wp_316",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_316",
+      "target": "barbelin_f2_wp_317",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_317",
+      "target": "barbelin_f2_wp_318",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_318",
+      "target": "barbelin_f2_wp_319",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_wp_319",
       "target": "barbelin_f2_wp_320",
-      "distance": 25.3,
+      "distance": 25.5,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13689,15 +13549,23 @@
     {
       "source": "barbelin_f2_wp_320",
       "target": "barbelin_f2_wp_321",
-      "distance": 25.4,
+      "distance": 25.5,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_wp_321",
+      "target": "barbelin_f2_hall_sw",
+      "distance": 25.5,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_hall_sw",
       "target": "barbelin_f2_wp_322",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13705,7 +13573,7 @@
     {
       "source": "barbelin_f2_wp_322",
       "target": "barbelin_f2_wp_323",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13713,7 +13581,7 @@
     {
       "source": "barbelin_f2_wp_323",
       "target": "barbelin_f2_wp_324",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13721,7 +13589,7 @@
     {
       "source": "barbelin_f2_wp_324",
       "target": "barbelin_f2_wp_325",
-      "distance": 25.3,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13729,7 +13597,7 @@
     {
       "source": "barbelin_f2_wp_325",
       "target": "barbelin_f2_wp_326",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13737,7 +13605,7 @@
     {
       "source": "barbelin_f2_wp_326",
       "target": "barbelin_f2_wp_327",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13745,7 +13613,7 @@
     {
       "source": "barbelin_f2_wp_327",
       "target": "barbelin_f2_wp_328",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13753,7 +13621,7 @@
     {
       "source": "barbelin_f2_wp_328",
       "target": "barbelin_f2_wp_329",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13761,7 +13629,7 @@
     {
       "source": "barbelin_f2_wp_329",
       "target": "barbelin_f2_wp_330",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13769,7 +13637,7 @@
     {
       "source": "barbelin_f2_wp_330",
       "target": "barbelin_f2_wp_331",
-      "distance": 25.3,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13777,7 +13645,7 @@
     {
       "source": "barbelin_f2_wp_331",
       "target": "barbelin_f2_wp_332",
-      "distance": 25.3,
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13785,31 +13653,31 @@
     {
       "source": "barbelin_f2_wp_332",
       "target": "barbelin_f2_wp_333",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_wp_333",
-      "target": "barbelin_f2_hall_sw",
-      "distance": 25.3,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_hall_sw",
       "target": "barbelin_f2_wp_334",
-      "distance": 25.4,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_wp_334",
+      "target": "barbelin_f2_hall_w",
+      "distance": 24.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f2_hall_se",
       "target": "barbelin_f2_wp_335",
-      "distance": 25.45,
+      "distance": 26.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13817,7 +13685,7 @@
     {
       "source": "barbelin_f2_wp_335",
       "target": "barbelin_f2_wp_336",
-      "distance": 25.4,
+      "distance": 26.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13825,7 +13693,7 @@
     {
       "source": "barbelin_f2_wp_336",
       "target": "barbelin_f2_wp_337",
-      "distance": 25.4,
+      "distance": 26.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13833,7 +13701,7 @@
     {
       "source": "barbelin_f2_wp_337",
       "target": "barbelin_f2_wp_338",
-      "distance": 25.36,
+      "distance": 26.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13841,7 +13709,7 @@
     {
       "source": "barbelin_f2_wp_338",
       "target": "barbelin_f2_wp_339",
-      "distance": 25.49,
+      "distance": 26.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13849,7 +13717,7 @@
     {
       "source": "barbelin_f2_wp_339",
       "target": "barbelin_f2_wp_340",
-      "distance": 25.36,
+      "distance": 26.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13857,93 +13725,13 @@
     {
       "source": "barbelin_f2_wp_340",
       "target": "barbelin_f2_wp_341",
-      "distance": 25.4,
+      "distance": 26.26,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_wp_341",
-      "target": "barbelin_f2_wp_342",
-      "distance": 25.4,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_342",
-      "target": "barbelin_f2_wp_343",
-      "distance": 25.45,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_343",
-      "target": "barbelin_f2_hall_w",
-      "distance": 25.4,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_hall_se",
-      "target": "barbelin_f2_wp_344",
-      "distance": 26.3,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_344",
-      "target": "barbelin_f2_wp_345",
-      "distance": 26.26,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_345",
-      "target": "barbelin_f2_wp_346",
-      "distance": 26.26,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_346",
-      "target": "barbelin_f2_wp_347",
-      "distance": 26.3,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_347",
-      "target": "barbelin_f2_wp_348",
-      "distance": 26.3,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_348",
-      "target": "barbelin_f2_wp_349",
-      "distance": 26.26,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_349",
-      "target": "barbelin_f2_wp_350",
-      "distance": 26.26,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_350",
       "target": "barbelin_f2_hall_ewing",
       "distance": 26.3,
       "edge_type": "hallway",
@@ -13952,32 +13740,8 @@
     },
     {
       "source": "barbelin_f2_hall_c",
-      "target": "barbelin_f2_wp_351",
-      "distance": 23.8,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_351",
-      "target": "barbelin_f2_wp_352",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_352",
-      "target": "barbelin_f2_wp_353",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f2_wp_353",
       "target": "barbelin_f2_elev",
-      "distance": 23.8,
+      "distance": 5.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -13992,78 +13756,54 @@
     },
     {
       "source": "barbelin_f3_hall_c",
-      "target": "barbelin_f3_wp_354",
-      "distance": 23.8,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f3_wp_354",
-      "target": "barbelin_f3_wp_355",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f3_wp_355",
-      "target": "barbelin_f3_wp_356",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f3_wp_356",
       "target": "barbelin_f3_elev",
-      "distance": 23.8,
+      "distance": 5.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f4_hall_w",
-      "target": "barbelin_f4_wp_357",
+      "target": "barbelin_f4_wp_342",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_357",
-      "target": "barbelin_f4_wp_358",
+      "source": "barbelin_f4_wp_342",
+      "target": "barbelin_f4_wp_343",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_358",
-      "target": "barbelin_f4_wp_359",
+      "source": "barbelin_f4_wp_343",
+      "target": "barbelin_f4_wp_344",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_359",
-      "target": "barbelin_f4_wp_360",
+      "source": "barbelin_f4_wp_344",
+      "target": "barbelin_f4_wp_345",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_360",
-      "target": "barbelin_f4_wp_361",
+      "source": "barbelin_f4_wp_345",
+      "target": "barbelin_f4_wp_346",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_361",
+      "source": "barbelin_f4_wp_346",
       "target": "barbelin_f4_hall_c",
       "distance": 25.0,
       "edge_type": "hallway",
@@ -14072,38 +13812,38 @@
     },
     {
       "source": "barbelin_f4_hall_c",
-      "target": "barbelin_f4_wp_362",
+      "target": "barbelin_f4_wp_347",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_362",
-      "target": "barbelin_f4_wp_363",
+      "source": "barbelin_f4_wp_347",
+      "target": "barbelin_f4_wp_348",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_363",
-      "target": "barbelin_f4_wp_364",
+      "source": "barbelin_f4_wp_348",
+      "target": "barbelin_f4_wp_349",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_364",
-      "target": "barbelin_f4_wp_365",
+      "source": "barbelin_f4_wp_349",
+      "target": "barbelin_f4_wp_350",
       "distance": 24.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_365",
+      "source": "barbelin_f4_wp_350",
       "target": "barbelin_f4_hall_e",
       "distance": 24.0,
       "edge_type": "hallway",
@@ -14112,70 +13852,70 @@
     },
     {
       "source": "barbelin_f4_hall_se",
-      "target": "barbelin_f4_wp_366",
+      "target": "barbelin_f4_wp_351",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_366",
-      "target": "barbelin_f4_wp_367",
+      "source": "barbelin_f4_wp_351",
+      "target": "barbelin_f4_wp_352",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_367",
-      "target": "barbelin_f4_wp_368",
+      "source": "barbelin_f4_wp_352",
+      "target": "barbelin_f4_wp_353",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_368",
-      "target": "barbelin_f4_wp_369",
+      "source": "barbelin_f4_wp_353",
+      "target": "barbelin_f4_wp_354",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_369",
-      "target": "barbelin_f4_wp_370",
+      "source": "barbelin_f4_wp_354",
+      "target": "barbelin_f4_wp_355",
       "distance": 23.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_370",
-      "target": "barbelin_f4_wp_371",
+      "source": "barbelin_f4_wp_355",
+      "target": "barbelin_f4_wp_356",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_371",
-      "target": "barbelin_f4_wp_372",
+      "source": "barbelin_f4_wp_356",
+      "target": "barbelin_f4_wp_357",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_372",
-      "target": "barbelin_f4_wp_373",
+      "source": "barbelin_f4_wp_357",
+      "target": "barbelin_f4_wp_358",
       "distance": 23.9,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_373",
+      "source": "barbelin_f4_wp_358",
       "target": "barbelin_f4_hall_sw",
       "distance": 23.9,
       "edge_type": "hallway",
@@ -14184,112 +13924,120 @@
     },
     {
       "source": "barbelin_f4_hall_sw",
-      "target": "barbelin_f4_wp_374",
-      "distance": 25.0,
+      "target": "barbelin_f4_wp_359",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_374",
-      "target": "barbelin_f4_wp_375",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_359",
+      "target": "barbelin_f4_wp_360",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_375",
-      "target": "barbelin_f4_wp_376",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_360",
+      "target": "barbelin_f4_wp_361",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_376",
-      "target": "barbelin_f4_wp_377",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_361",
+      "target": "barbelin_f4_wp_362",
+      "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_377",
-      "target": "barbelin_f4_wp_378",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_362",
+      "target": "barbelin_f4_wp_363",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_378",
-      "target": "barbelin_f4_wp_379",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_363",
+      "target": "barbelin_f4_wp_364",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_379",
-      "target": "barbelin_f4_wp_380",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_364",
+      "target": "barbelin_f4_wp_365",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_380",
-      "target": "barbelin_f4_wp_381",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_365",
+      "target": "barbelin_f4_wp_366",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_381",
-      "target": "barbelin_f4_wp_382",
-      "distance": 25.0,
+      "source": "barbelin_f4_wp_366",
+      "target": "barbelin_f4_wp_367",
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "barbelin_f4_wp_382",
+      "source": "barbelin_f4_wp_367",
+      "target": "barbelin_f4_wp_368",
+      "distance": 24.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_368",
+      "target": "barbelin_f4_wp_369",
+      "distance": 24.2,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_369",
+      "target": "barbelin_f4_wp_370",
+      "distance": 24.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_370",
+      "target": "barbelin_f4_wp_371",
+      "distance": 24.3,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "barbelin_f4_wp_371",
       "target": "barbelin_f4_hall_w",
-      "distance": 25.0,
+      "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f4_hall_c",
-      "target": "barbelin_f4_wp_383",
-      "distance": 23.8,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f4_wp_383",
-      "target": "barbelin_f4_wp_384",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f4_wp_384",
-      "target": "barbelin_f4_wp_385",
-      "distance": 23.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "barbelin_f4_wp_385",
       "target": "barbelin_f4_elev",
-      "distance": 23.8,
+      "distance": 5.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -14376,54 +14124,54 @@
     },
     {
       "source": "bellarmine_f0_hall_n",
-      "target": "bellarmine_f0_wp_386",
+      "target": "bellarmine_f0_wp_372",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_386",
-      "target": "bellarmine_f0_wp_387",
+      "source": "bellarmine_f0_wp_372",
+      "target": "bellarmine_f0_wp_373",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_387",
-      "target": "bellarmine_f0_wp_388",
+      "source": "bellarmine_f0_wp_373",
+      "target": "bellarmine_f0_wp_374",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_388",
-      "target": "bellarmine_f0_wp_389",
+      "source": "bellarmine_f0_wp_374",
+      "target": "bellarmine_f0_wp_375",
       "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_389",
-      "target": "bellarmine_f0_wp_390",
+      "source": "bellarmine_f0_wp_375",
+      "target": "bellarmine_f0_wp_376",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_390",
-      "target": "bellarmine_f0_wp_391",
+      "source": "bellarmine_f0_wp_376",
+      "target": "bellarmine_f0_wp_377",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_391",
+      "source": "bellarmine_f0_wp_377",
       "target": "bellarmine_f0_hall_mid",
       "distance": 24.3,
       "edge_type": "hallway",
@@ -14432,94 +14180,94 @@
     },
     {
       "source": "bellarmine_f0_hall_mid",
-      "target": "bellarmine_f0_wp_392",
+      "target": "bellarmine_f0_wp_378",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_392",
-      "target": "bellarmine_f0_wp_393",
+      "source": "bellarmine_f0_wp_378",
+      "target": "bellarmine_f0_wp_379",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_393",
-      "target": "bellarmine_f0_wp_394",
+      "source": "bellarmine_f0_wp_379",
+      "target": "bellarmine_f0_wp_380",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_394",
-      "target": "bellarmine_f0_wp_395",
+      "source": "bellarmine_f0_wp_380",
+      "target": "bellarmine_f0_wp_381",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_395",
-      "target": "bellarmine_f0_wp_396",
+      "source": "bellarmine_f0_wp_381",
+      "target": "bellarmine_f0_wp_382",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_396",
-      "target": "bellarmine_f0_wp_397",
+      "source": "bellarmine_f0_wp_382",
+      "target": "bellarmine_f0_wp_383",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_397",
-      "target": "bellarmine_f0_wp_398",
+      "source": "bellarmine_f0_wp_383",
+      "target": "bellarmine_f0_wp_384",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_398",
-      "target": "bellarmine_f0_wp_399",
+      "source": "bellarmine_f0_wp_384",
+      "target": "bellarmine_f0_wp_385",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_399",
-      "target": "bellarmine_f0_wp_400",
+      "source": "bellarmine_f0_wp_385",
+      "target": "bellarmine_f0_wp_386",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_400",
-      "target": "bellarmine_f0_wp_401",
+      "source": "bellarmine_f0_wp_386",
+      "target": "bellarmine_f0_wp_387",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_401",
-      "target": "bellarmine_f0_wp_402",
+      "source": "bellarmine_f0_wp_387",
+      "target": "bellarmine_f0_wp_388",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_402",
+      "source": "bellarmine_f0_wp_388",
       "target": "bellarmine_f0_entrance",
       "distance": 25.0,
       "edge_type": "hallway",
@@ -14528,6 +14276,118 @@
     },
     {
       "source": "bellarmine_f0_entrance",
+      "target": "bellarmine_f0_wp_389",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_389",
+      "target": "bellarmine_f0_wp_390",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_390",
+      "target": "bellarmine_f0_wp_391",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_391",
+      "target": "bellarmine_f0_wp_392",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_392",
+      "target": "bellarmine_f0_wp_393",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_393",
+      "target": "bellarmine_f0_wp_394",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_394",
+      "target": "bellarmine_f0_wp_395",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_395",
+      "target": "bellarmine_f0_wp_396",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_396",
+      "target": "bellarmine_f0_wp_397",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_397",
+      "target": "bellarmine_f0_wp_398",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_398",
+      "target": "bellarmine_f0_wp_399",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_399",
+      "target": "bellarmine_f0_wp_400",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_400",
+      "target": "bellarmine_f0_wp_401",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_401",
+      "target": "bellarmine_f0_wp_402",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f0_wp_402",
       "target": "bellarmine_f0_wp_403",
       "distance": 25.6,
       "edge_type": "hallway",
@@ -14536,118 +14396,6 @@
     },
     {
       "source": "bellarmine_f0_wp_403",
-      "target": "bellarmine_f0_wp_404",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_404",
-      "target": "bellarmine_f0_wp_405",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_405",
-      "target": "bellarmine_f0_wp_406",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_406",
-      "target": "bellarmine_f0_wp_407",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_407",
-      "target": "bellarmine_f0_wp_408",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_408",
-      "target": "bellarmine_f0_wp_409",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_409",
-      "target": "bellarmine_f0_wp_410",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_410",
-      "target": "bellarmine_f0_wp_411",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_411",
-      "target": "bellarmine_f0_wp_412",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_412",
-      "target": "bellarmine_f0_wp_413",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_413",
-      "target": "bellarmine_f0_wp_414",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_414",
-      "target": "bellarmine_f0_wp_415",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_415",
-      "target": "bellarmine_f0_wp_416",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_416",
-      "target": "bellarmine_f0_wp_417",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f0_wp_417",
       "target": "bellarmine_f0_hall_s",
       "distance": 25.6,
       "edge_type": "hallway",
@@ -14656,14 +14404,14 @@
     },
     {
       "source": "bellarmine_f0_hall_mid",
-      "target": "bellarmine_f0_wp_418",
+      "target": "bellarmine_f0_wp_404",
       "distance": 27.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f0_wp_418",
+      "source": "bellarmine_f0_wp_404",
       "target": "bellarmine_f0_elev",
       "distance": 27.61,
       "edge_type": "hallway",
@@ -14680,54 +14428,54 @@
     },
     {
       "source": "bellarmine_f1_hall_n",
-      "target": "bellarmine_f1_wp_419",
+      "target": "bellarmine_f1_wp_405",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_419",
-      "target": "bellarmine_f1_wp_420",
+      "source": "bellarmine_f1_wp_405",
+      "target": "bellarmine_f1_wp_406",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_420",
-      "target": "bellarmine_f1_wp_421",
+      "source": "bellarmine_f1_wp_406",
+      "target": "bellarmine_f1_wp_407",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_421",
-      "target": "bellarmine_f1_wp_422",
+      "source": "bellarmine_f1_wp_407",
+      "target": "bellarmine_f1_wp_408",
       "distance": 24.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_422",
-      "target": "bellarmine_f1_wp_423",
+      "source": "bellarmine_f1_wp_408",
+      "target": "bellarmine_f1_wp_409",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_423",
-      "target": "bellarmine_f1_wp_424",
+      "source": "bellarmine_f1_wp_409",
+      "target": "bellarmine_f1_wp_410",
       "distance": 24.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_424",
+      "source": "bellarmine_f1_wp_410",
       "target": "bellarmine_f1_hall_mid",
       "distance": 24.3,
       "edge_type": "hallway",
@@ -14736,94 +14484,94 @@
     },
     {
       "source": "bellarmine_f1_hall_mid",
-      "target": "bellarmine_f1_wp_425",
+      "target": "bellarmine_f1_wp_411",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_425",
-      "target": "bellarmine_f1_wp_426",
+      "source": "bellarmine_f1_wp_411",
+      "target": "bellarmine_f1_wp_412",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_426",
-      "target": "bellarmine_f1_wp_427",
+      "source": "bellarmine_f1_wp_412",
+      "target": "bellarmine_f1_wp_413",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_427",
-      "target": "bellarmine_f1_wp_428",
+      "source": "bellarmine_f1_wp_413",
+      "target": "bellarmine_f1_wp_414",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_428",
-      "target": "bellarmine_f1_wp_429",
+      "source": "bellarmine_f1_wp_414",
+      "target": "bellarmine_f1_wp_415",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_429",
-      "target": "bellarmine_f1_wp_430",
+      "source": "bellarmine_f1_wp_415",
+      "target": "bellarmine_f1_wp_416",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_430",
-      "target": "bellarmine_f1_wp_431",
+      "source": "bellarmine_f1_wp_416",
+      "target": "bellarmine_f1_wp_417",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_431",
-      "target": "bellarmine_f1_wp_432",
+      "source": "bellarmine_f1_wp_417",
+      "target": "bellarmine_f1_wp_418",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_432",
-      "target": "bellarmine_f1_wp_433",
+      "source": "bellarmine_f1_wp_418",
+      "target": "bellarmine_f1_wp_419",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_433",
-      "target": "bellarmine_f1_wp_434",
+      "source": "bellarmine_f1_wp_419",
+      "target": "bellarmine_f1_wp_420",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_434",
-      "target": "bellarmine_f1_wp_435",
+      "source": "bellarmine_f1_wp_420",
+      "target": "bellarmine_f1_wp_421",
       "distance": 25.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_435",
+      "source": "bellarmine_f1_wp_421",
       "target": "bellarmine_f1_hall_c",
       "distance": 25.0,
       "edge_type": "hallway",
@@ -14832,6 +14580,118 @@
     },
     {
       "source": "bellarmine_f1_hall_c",
+      "target": "bellarmine_f1_wp_422",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_422",
+      "target": "bellarmine_f1_wp_423",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_423",
+      "target": "bellarmine_f1_wp_424",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_424",
+      "target": "bellarmine_f1_wp_425",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_425",
+      "target": "bellarmine_f1_wp_426",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_426",
+      "target": "bellarmine_f1_wp_427",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_427",
+      "target": "bellarmine_f1_wp_428",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_428",
+      "target": "bellarmine_f1_wp_429",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_429",
+      "target": "bellarmine_f1_wp_430",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_430",
+      "target": "bellarmine_f1_wp_431",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_431",
+      "target": "bellarmine_f1_wp_432",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_432",
+      "target": "bellarmine_f1_wp_433",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_433",
+      "target": "bellarmine_f1_wp_434",
+      "distance": 25.6,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_434",
+      "target": "bellarmine_f1_wp_435",
+      "distance": 25.7,
+      "edge_type": "hallway",
+      "accessible": true,
+      "is_active": true
+    },
+    {
+      "source": "bellarmine_f1_wp_435",
       "target": "bellarmine_f1_wp_436",
       "distance": 25.6,
       "edge_type": "hallway",
@@ -14840,118 +14700,6 @@
     },
     {
       "source": "bellarmine_f1_wp_436",
-      "target": "bellarmine_f1_wp_437",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_437",
-      "target": "bellarmine_f1_wp_438",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_438",
-      "target": "bellarmine_f1_wp_439",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_439",
-      "target": "bellarmine_f1_wp_440",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_440",
-      "target": "bellarmine_f1_wp_441",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_441",
-      "target": "bellarmine_f1_wp_442",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_442",
-      "target": "bellarmine_f1_wp_443",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_443",
-      "target": "bellarmine_f1_wp_444",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_444",
-      "target": "bellarmine_f1_wp_445",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_445",
-      "target": "bellarmine_f1_wp_446",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_446",
-      "target": "bellarmine_f1_wp_447",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_447",
-      "target": "bellarmine_f1_wp_448",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_448",
-      "target": "bellarmine_f1_wp_449",
-      "distance": 25.7,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_449",
-      "target": "bellarmine_f1_wp_450",
-      "distance": 25.6,
-      "edge_type": "hallway",
-      "accessible": true,
-      "is_active": true
-    },
-    {
-      "source": "bellarmine_f1_wp_450",
       "target": "bellarmine_f1_hall_s",
       "distance": 25.6,
       "edge_type": "hallway",
@@ -14960,14 +14708,14 @@
     },
     {
       "source": "bellarmine_f1_hall_mid",
-      "target": "bellarmine_f1_wp_451",
+      "target": "bellarmine_f1_wp_437",
       "distance": 27.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
-      "source": "bellarmine_f1_wp_451",
+      "source": "bellarmine_f1_wp_437",
       "target": "bellarmine_f1_elev",
       "distance": 27.61,
       "edge_type": "hallway",
@@ -15152,7 +14900,7 @@
     },
     {
       "source": "bellarmine_f0_g01",
-      "target": "bellarmine_f0_wp_391",
+      "target": "bellarmine_f0_wp_377",
       "distance": 100.43,
       "edge_type": "hallway",
       "accessible": true,
@@ -15160,7 +14908,7 @@
     },
     {
       "source": "bellarmine_f0_g03",
-      "target": "bellarmine_f0_wp_394",
+      "target": "bellarmine_f0_wp_380",
       "distance": 100.12,
       "edge_type": "hallway",
       "accessible": true,
@@ -15168,7 +14916,7 @@
     },
     {
       "source": "bellarmine_f0_g04",
-      "target": "bellarmine_f0_wp_397",
+      "target": "bellarmine_f0_wp_383",
       "distance": 90.14,
       "edge_type": "hallway",
       "accessible": true,
@@ -15176,7 +14924,7 @@
     },
     {
       "source": "bellarmine_f0_g06",
-      "target": "bellarmine_f0_wp_400",
+      "target": "bellarmine_f0_wp_386",
       "distance": 110.0,
       "edge_type": "hallway",
       "accessible": true,
@@ -15184,7 +14932,7 @@
     },
     {
       "source": "bellarmine_f0_g07",
-      "target": "bellarmine_f0_wp_400",
+      "target": "bellarmine_f0_wp_386",
       "distance": 70.0,
       "edge_type": "hallway",
       "accessible": true,
@@ -15192,7 +14940,7 @@
     },
     {
       "source": "bellarmine_f0_g11",
-      "target": "bellarmine_f0_wp_402",
+      "target": "bellarmine_f0_wp_388",
       "distance": 70.18,
       "edge_type": "hallway",
       "accessible": true,
@@ -15200,7 +14948,7 @@
     },
     {
       "source": "bellarmine_f0_g12",
-      "target": "bellarmine_f0_wp_402",
+      "target": "bellarmine_f0_wp_388",
       "distance": 120.1,
       "edge_type": "hallway",
       "accessible": true,
@@ -15208,7 +14956,7 @@
     },
     {
       "source": "bellarmine_f0_g23",
-      "target": "bellarmine_f0_wp_405",
+      "target": "bellarmine_f0_wp_391",
       "distance": 46.55,
       "edge_type": "hallway",
       "accessible": true,
@@ -15216,7 +14964,7 @@
     },
     {
       "source": "bellarmine_f0_g21",
-      "target": "bellarmine_f0_wp_407",
+      "target": "bellarmine_f0_wp_393",
       "distance": 45.11,
       "edge_type": "hallway",
       "accessible": true,
@@ -15224,7 +14972,7 @@
     },
     {
       "source": "bellarmine_f0_g19",
-      "target": "bellarmine_f0_wp_409",
+      "target": "bellarmine_f0_wp_395",
       "distance": 45.35,
       "edge_type": "hallway",
       "accessible": true,
@@ -15232,7 +14980,7 @@
     },
     {
       "source": "bellarmine_f0_g15",
-      "target": "bellarmine_f0_wp_407",
+      "target": "bellarmine_f0_wp_393",
       "distance": 145.49,
       "edge_type": "hallway",
       "accessible": true,
@@ -15240,7 +14988,7 @@
     },
     {
       "source": "bellarmine_f0_g17",
-      "target": "bellarmine_f0_wp_411",
+      "target": "bellarmine_f0_wp_397",
       "distance": 145.07,
       "edge_type": "hallway",
       "accessible": true,
@@ -15248,7 +14996,7 @@
     },
     {
       "source": "bellarmine_f0_g31",
-      "target": "bellarmine_f0_wp_414",
+      "target": "bellarmine_f0_wp_400",
       "distance": 145.54,
       "edge_type": "hallway",
       "accessible": true,
@@ -15256,7 +15004,7 @@
     },
     {
       "source": "bellarmine_f0_g51",
-      "target": "bellarmine_f0_wp_409",
+      "target": "bellarmine_f0_wp_395",
       "distance": 80.55,
       "edge_type": "hallway",
       "accessible": true,
@@ -15264,7 +15012,7 @@
     },
     {
       "source": "bellarmine_f0_g52",
-      "target": "bellarmine_f0_wp_409",
+      "target": "bellarmine_f0_wp_395",
       "distance": 155.28,
       "edge_type": "hallway",
       "accessible": true,
@@ -15272,7 +15020,7 @@
     },
     {
       "source": "bellarmine_f0_g60",
-      "target": "bellarmine_f0_wp_405",
+      "target": "bellarmine_f0_wp_391",
       "distance": 100.71,
       "edge_type": "hallway",
       "accessible": true,
@@ -15280,7 +15028,7 @@
     },
     {
       "source": "bellarmine_f0_g70k",
-      "target": "bellarmine_f0_wp_402",
+      "target": "bellarmine_f0_wp_388",
       "distance": 70.71,
       "edge_type": "hallway",
       "accessible": true,
@@ -15288,7 +15036,7 @@
     },
     {
       "source": "bellarmine_f1_112",
-      "target": "bellarmine_f1_wp_445",
+      "target": "bellarmine_f1_wp_431",
       "distance": 110.01,
       "edge_type": "hallway",
       "accessible": true,
@@ -15296,7 +15044,7 @@
     },
     {
       "source": "bellarmine_f1_113",
-      "target": "bellarmine_f1_wp_449",
+      "target": "bellarmine_f1_wp_435",
       "distance": 110.01,
       "edge_type": "hallway",
       "accessible": true,
@@ -15304,7 +15052,7 @@
     },
     {
       "source": "bellarmine_f1_115",
-      "target": "bellarmine_f1_wp_449",
+      "target": "bellarmine_f1_wp_435",
       "distance": 105.01,
       "edge_type": "hallway",
       "accessible": true,
@@ -15312,7 +15060,7 @@
     },
     {
       "source": "bellarmine_f1_116",
-      "target": "bellarmine_f1_wp_445",
+      "target": "bellarmine_f1_wp_431",
       "distance": 105.01,
       "edge_type": "hallway",
       "accessible": true,
@@ -15320,7 +15068,7 @@
     },
     {
       "source": "bellarmine_f1_117",
-      "target": "bellarmine_f1_wp_442",
+      "target": "bellarmine_f1_wp_428",
       "distance": 105.15,
       "edge_type": "hallway",
       "accessible": true,
@@ -15328,7 +15076,7 @@
     },
     {
       "source": "bellarmine_f1_118",
-      "target": "bellarmine_f1_wp_440",
+      "target": "bellarmine_f1_wp_426",
       "distance": 53.09,
       "edge_type": "hallway",
       "accessible": true,
@@ -15336,7 +15084,7 @@
     },
     {
       "source": "bellarmine_f1_119",
-      "target": "bellarmine_f1_wp_439",
+      "target": "bellarmine_f1_wp_425",
       "distance": 105.74,
       "edge_type": "hallway",
       "accessible": true,
@@ -15344,7 +15092,7 @@
     },
     {
       "source": "bellarmine_f1_120",
-      "target": "bellarmine_f1_wp_437",
+      "target": "bellarmine_f1_wp_423",
       "distance": 105.01,
       "edge_type": "hallway",
       "accessible": true,
@@ -15360,7 +15108,7 @@
     },
     {
       "source": "bellarmine_f1_122",
-      "target": "bellarmine_f1_wp_434",
+      "target": "bellarmine_f1_wp_420",
       "distance": 105.0,
       "edge_type": "hallway",
       "accessible": true,
@@ -17296,72 +17044,72 @@
     },
     {
       "source": "barbelin_f0_G02",
-      "target": "barbelin_f0_wp_264",
-      "distance": 79.52,
+      "target": "barbelin_f0_wp_239",
+      "distance": 34.45,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08",
-      "target": "barbelin_f0_wp_264",
-      "distance": 114.65,
+      "target": "barbelin_f0_wp_233",
+      "distance": 50.4,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08A",
-      "target": "barbelin_f0_wp_264",
-      "distance": 100.52,
+      "target": "barbelin_f0_wp_235",
+      "distance": 75.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08B",
-      "target": "barbelin_f0_wp_264",
-      "distance": 92.41,
+      "target": "barbelin_f0_hall_c",
+      "distance": 73.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08C",
-      "target": "barbelin_f0_wp_264",
-      "distance": 93.41,
+      "target": "barbelin_f0_wp_237",
+      "distance": 74.34,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08D",
-      "target": "barbelin_f0_wp_264",
-      "distance": 37.3,
+      "target": "barbelin_f0_wp_237",
+      "distance": 8.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08E",
-      "target": "barbelin_f0_wp_264",
-      "distance": 34.04,
+      "target": "barbelin_f0_hall_c",
+      "distance": 16.44,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G08F",
-      "target": "barbelin_f0_wp_264",
-      "distance": 47.96,
+      "target": "barbelin_f0_wp_235",
+      "distance": 17.05,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G09",
-      "target": "barbelin_f0_wp_264",
-      "distance": 135.26,
+      "target": "barbelin_f0_wp_233",
+      "distance": 81.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17369,7 +17117,7 @@
     {
       "source": "barbelin_f0_G10",
       "target": "barbelin_f0_wp_231",
-      "distance": 135.73,
+      "distance": 45.84,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17377,7 +17125,7 @@
     {
       "source": "barbelin_f0_G10B",
       "target": "barbelin_f0_wp_230",
-      "distance": 94.59,
+      "distance": 6.96,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17385,7 +17133,7 @@
     {
       "source": "barbelin_f0_G10D",
       "target": "barbelin_f0_wp_231",
-      "distance": 93.25,
+      "distance": 8.66,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17393,7 +17141,7 @@
     {
       "source": "barbelin_f0_G12A",
       "target": "barbelin_f0_wp_230",
-      "distance": 124.65,
+      "distance": 35.47,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17401,31 +17149,31 @@
     {
       "source": "barbelin_f0_G12B",
       "target": "barbelin_f0_hall_w",
-      "distance": 129.82,
+      "distance": 47.66,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G15",
-      "target": "barbelin_f0_wp_260",
-      "distance": 24.1,
+      "target": "barbelin_f0_wp_257",
+      "distance": 40.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G20",
-      "target": "barbelin_f0_wp_256",
-      "distance": 43.8,
+      "target": "barbelin_f0_wp_253",
+      "distance": 91.88,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G20A",
-      "target": "barbelin_f0_wp_255",
-      "distance": 68.94,
+      "target": "barbelin_f0_wp_253",
+      "distance": 118.36,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17433,87 +17181,87 @@
     {
       "source": "barbelin_f0_G22A",
       "target": "barbelin_f0_hall_sw",
-      "distance": 26.06,
+      "distance": 103.63,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G22B",
-      "target": "barbelin_f0_wp_253",
-      "distance": 118.6,
+      "target": "barbelin_f0_wp_252",
+      "distance": 185.35,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G22C",
-      "target": "barbelin_f0_wp_254",
-      "distance": 61.55,
+      "target": "barbelin_f0_wp_251",
+      "distance": 125.31,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G26",
-      "target": "barbelin_f0_wp_252",
-      "distance": 111.76,
+      "target": "barbelin_f0_hall_sw",
+      "distance": 128.01,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G30",
-      "target": "barbelin_f0_wp_259",
-      "distance": 59.35,
+      "target": "barbelin_f0_wp_256",
+      "distance": 34.94,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G30A",
-      "target": "barbelin_f0_wp_250",
-      "distance": 34.12,
+      "target": "barbelin_f0_hall_sw",
+      "distance": 35.53,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G31",
-      "target": "barbelin_f0_wp_256",
-      "distance": 27.5,
+      "target": "barbelin_f0_wp_252",
+      "distance": 27.96,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G31A",
-      "target": "barbelin_f0_wp_260",
-      "distance": 10.11,
+      "target": "barbelin_f0_wp_257",
+      "distance": 9.61,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G31B",
-      "target": "barbelin_f0_wp_259",
-      "distance": 14.39,
+      "target": "barbelin_f0_wp_256",
+      "distance": 10.13,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G31C",
-      "target": "barbelin_f0_wp_258",
-      "distance": 34.37,
+      "target": "barbelin_f0_wp_254",
+      "distance": 10.02,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f0_G32",
-      "target": "barbelin_f0_wp_250",
-      "distance": 8.28,
+      "target": "barbelin_f0_hall_sw",
+      "distance": 10.16,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17521,7 +17269,7 @@
     {
       "source": "barbelin_f0_G34",
       "target": "barbelin_f0_wp_249",
-      "distance": 27.65,
+      "distance": 28.27,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17529,7 +17277,7 @@
     {
       "source": "barbelin_f0_G36B",
       "target": "barbelin_f0_wp_246",
-      "distance": 11.61,
+      "distance": 10.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17537,7 +17285,7 @@
     {
       "source": "barbelin_f0_G36C",
       "target": "barbelin_f0_wp_245",
-      "distance": 10.39,
+      "distance": 10.6,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17545,7 +17293,7 @@
     {
       "source": "barbelin_f0_G36D",
       "target": "barbelin_f0_wp_245",
-      "distance": 16.21,
+      "distance": 14.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17553,7 +17301,7 @@
     {
       "source": "barbelin_f0_G36E",
       "target": "barbelin_f0_wp_243",
-      "distance": 15.04,
+      "distance": 15.93,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17569,7 +17317,7 @@
     {
       "source": "barbelin_f0_G44A",
       "target": "barbelin_f0_wp_241",
-      "distance": 11.51,
+      "distance": 11.16,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17584,80 +17332,80 @@
     },
     {
       "source": "barbelin_f1_102",
-      "target": "barbelin_f1_wp_308",
-      "distance": 88.63,
+      "target": "barbelin_f1_wp_270",
+      "distance": 67.27,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_104",
-      "target": "barbelin_f1_wp_308",
-      "distance": 34.29,
+      "target": "barbelin_f1_hall_c",
+      "distance": 15.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108",
-      "target": "barbelin_f1_wp_308",
-      "distance": 78.28,
+      "target": "barbelin_f1_wp_268",
+      "distance": 42.94,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108A",
-      "target": "barbelin_f1_wp_266",
-      "distance": 104.4,
+      "target": "barbelin_f1_wp_264",
+      "distance": 17.85,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108B",
-      "target": "barbelin_f1_wp_267",
-      "distance": 145.53,
+      "target": "barbelin_f1_wp_265",
+      "distance": 55.76,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108C",
-      "target": "barbelin_f1_wp_308",
-      "distance": 124.41,
+      "target": "barbelin_f1_wp_266",
+      "distance": 61.5,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108D",
-      "target": "barbelin_f1_wp_308",
-      "distance": 108.17,
+      "target": "barbelin_f1_wp_267",
+      "distance": 61.51,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108E",
-      "target": "barbelin_f1_wp_308",
-      "distance": 87.18,
+      "target": "barbelin_f1_wp_269",
+      "distance": 62.33,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108F",
-      "target": "barbelin_f1_wp_308",
-      "distance": 74.51,
+      "target": "barbelin_f1_hall_c",
+      "distance": 55.82,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_108G",
-      "target": "barbelin_f1_wp_308",
-      "distance": 48.03,
+      "target": "barbelin_f1_wp_269",
+      "distance": 21.09,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17665,7 +17413,7 @@
     {
       "source": "barbelin_f1_110",
       "target": "barbelin_f1_hall_w",
-      "distance": 130.86,
+      "distance": 41.64,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17673,7 +17421,7 @@
     {
       "source": "barbelin_f1_110A",
       "target": "barbelin_f1_hall_w",
-      "distance": 114.96,
+      "distance": 47.41,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17681,7 +17429,7 @@
     {
       "source": "barbelin_f1_110B",
       "target": "barbelin_f1_hall_w",
-      "distance": 124.39,
+      "distance": 60.2,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17689,7 +17437,7 @@
     {
       "source": "barbelin_f1_110C",
       "target": "barbelin_f1_hall_w",
-      "distance": 172.2,
+      "distance": 92.91,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17697,7 +17445,7 @@
     {
       "source": "barbelin_f1_110D",
       "target": "barbelin_f1_hall_w",
-      "distance": 153.09,
+      "distance": 66.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17705,31 +17453,31 @@
     {
       "source": "barbelin_f1_110E",
       "target": "barbelin_f1_hall_w",
-      "distance": 152.42,
+      "distance": 62.54,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_110F",
-      "target": "barbelin_f1_wp_265",
-      "distance": 150.82,
+      "target": "barbelin_f1_wp_263",
+      "distance": 60.89,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_110G",
-      "target": "barbelin_f1_wp_265",
-      "distance": 162.03,
+      "target": "barbelin_f1_wp_263",
+      "distance": 72.35,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_110H",
-      "target": "barbelin_f1_wp_265",
-      "distance": 113.3,
+      "target": "barbelin_f1_wp_263",
+      "distance": 25.03,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17737,62 +17485,62 @@
     {
       "source": "barbelin_f1_110J",
       "target": "barbelin_f1_hall_w",
-      "distance": 112.52,
+      "distance": 24.74,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_119",
-      "target": "barbelin_f1_wp_295",
-      "distance": 5.1,
+      "target": "barbelin_f1_wp_288",
+      "distance": 42.32,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_119A",
-      "target": "barbelin_f1_wp_296",
-      "distance": 10.28,
+      "target": "barbelin_f1_wp_289",
+      "distance": 42.92,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_119B",
-      "target": "barbelin_f1_wp_297",
-      "distance": 19.47,
+      "target": "barbelin_f1_wp_289",
+      "distance": 12.14,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_119C",
-      "target": "barbelin_f1_wp_295",
-      "distance": 46.9,
+      "target": "barbelin_f1_wp_286",
+      "distance": 12.28,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_119D",
-      "target": "barbelin_f1_wp_293",
-      "distance": 61.31,
+      "target": "barbelin_f1_wp_285",
+      "distance": 15.18,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_119E",
-      "target": "barbelin_f1_wp_293",
-      "distance": 39.02,
+      "target": "barbelin_f1_wp_285",
+      "distance": 35.89,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_121",
-      "target": "barbelin_f1_wp_303",
+      "target": "barbelin_f1_wp_299",
       "distance": 59.48,
       "edge_type": "hallway",
       "accessible": true,
@@ -17800,7 +17548,7 @@
     },
     {
       "source": "barbelin_f1_121A",
-      "target": "barbelin_f1_wp_301",
+      "target": "barbelin_f1_wp_297",
       "distance": 72.46,
       "edge_type": "hallway",
       "accessible": true,
@@ -17808,7 +17556,7 @@
     },
     {
       "source": "barbelin_f1_121C",
-      "target": "barbelin_f1_wp_303",
+      "target": "barbelin_f1_wp_299",
       "distance": 103.28,
       "edge_type": "hallway",
       "accessible": true,
@@ -17816,15 +17564,15 @@
     },
     {
       "source": "barbelin_f1_121D",
-      "target": "barbelin_f1_hall_e",
-      "distance": 85.23,
+      "target": "barbelin_f1_wp_300",
+      "distance": 118.46,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_121G",
-      "target": "barbelin_f1_wp_304",
+      "target": "barbelin_f1_wp_300",
       "distance": 65.53,
       "edge_type": "hallway",
       "accessible": true,
@@ -17864,7 +17612,7 @@
     },
     {
       "source": "barbelin_f1_121L",
-      "target": "barbelin_f1_wp_304",
+      "target": "barbelin_f1_wp_300",
       "distance": 34.13,
       "edge_type": "hallway",
       "accessible": true,
@@ -17872,32 +17620,32 @@
     },
     {
       "source": "barbelin_f1_122",
-      "target": "barbelin_f1_wp_288",
-      "distance": 10.08,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 92.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122A",
-      "target": "barbelin_f1_wp_287",
-      "distance": 38.1,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 93.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122B",
-      "target": "barbelin_f1_wp_287",
-      "distance": 63.74,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 104.08,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122C",
-      "target": "barbelin_f1_wp_288",
-      "distance": 107.07,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 151.07,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17905,7 +17653,7 @@
     {
       "source": "barbelin_f1_122D",
       "target": "barbelin_f1_hall_sw",
-      "distance": 71.95,
+      "distance": 143.86,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17913,7 +17661,7 @@
     {
       "source": "barbelin_f1_122E",
       "target": "barbelin_f1_hall_sw",
-      "distance": 39.52,
+      "distance": 134.62,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -17921,159 +17669,159 @@
     {
       "source": "barbelin_f1_122F",
       "target": "barbelin_f1_hall_sw",
-      "distance": 5.68,
+      "distance": 124.74,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122G",
-      "target": "barbelin_f1_wp_290",
-      "distance": 20.75,
+      "target": "barbelin_f1_wp_283",
+      "distance": 121.73,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122H",
-      "target": "barbelin_f1_wp_289",
-      "distance": 45.68,
+      "target": "barbelin_f1_wp_283",
+      "distance": 151.53,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122J",
-      "target": "barbelin_f1_wp_289",
-      "distance": 63.07,
+      "target": "barbelin_f1_wp_283",
+      "distance": 171.3,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122K",
-      "target": "barbelin_f1_hall_sw",
-      "distance": 85.27,
+      "target": "barbelin_f1_wp_283",
+      "distance": 195.37,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122L",
-      "target": "barbelin_f1_hall_sw",
-      "distance": 101.69,
+      "target": "barbelin_f1_wp_283",
+      "distance": 214.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122M",
-      "target": "barbelin_f1_hall_sw",
-      "distance": 115.25,
+      "target": "barbelin_f1_wp_283",
+      "distance": 231.54,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122N",
-      "target": "barbelin_f1_wp_289",
-      "distance": 139.28,
+      "target": "barbelin_f1_wp_285",
+      "distance": 234.14,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122P",
-      "target": "barbelin_f1_wp_291",
-      "distance": 116.35,
+      "target": "barbelin_f1_wp_286",
+      "distance": 199.19,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122Q",
-      "target": "barbelin_f1_wp_291",
-      "distance": 97.44,
+      "target": "barbelin_f1_wp_286",
+      "distance": 178.52,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122R",
-      "target": "barbelin_f1_wp_291",
-      "distance": 80.26,
+      "target": "barbelin_f1_wp_286",
+      "distance": 157.06,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122S",
-      "target": "barbelin_f1_wp_292",
-      "distance": 54.64,
+      "target": "barbelin_f1_wp_286",
+      "distance": 131.42,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122T",
-      "target": "barbelin_f1_wp_292",
-      "distance": 32.7,
+      "target": "barbelin_f1_wp_286",
+      "distance": 107.05,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_122U",
-      "target": "barbelin_f1_wp_292",
-      "distance": 23.51,
+      "target": "barbelin_f1_wp_286",
+      "distance": 92.39,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_124",
-      "target": "barbelin_f1_wp_285",
-      "distance": 6.08,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 32.79,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_124A",
-      "target": "barbelin_f1_wp_283",
-      "distance": 45.64,
+      "target": "barbelin_f1_wp_281",
+      "distance": 45.46,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_124C",
-      "target": "barbelin_f1_wp_285",
-      "distance": 75.66,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 77.7,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_124D",
-      "target": "barbelin_f1_wp_285",
-      "distance": 78.05,
+      "target": "barbelin_f1_hall_sw",
+      "distance": 86.23,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_125",
-      "target": "barbelin_f1_wp_284",
-      "distance": 34.84,
+      "target": "barbelin_f1_wp_282",
+      "distance": 11.86,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f1_126",
-      "target": "barbelin_f1_wp_282",
-      "distance": 49.87,
+      "target": "barbelin_f1_wp_280",
+      "distance": 49.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18104,7 +17852,7 @@
     },
     {
       "source": "barbelin_f1_144B",
-      "target": "barbelin_f1_wp_276",
+      "target": "barbelin_f1_wp_274",
       "distance": 126.78,
       "edge_type": "hallway",
       "accessible": true,
@@ -18112,7 +17860,7 @@
     },
     {
       "source": "barbelin_f1_144C",
-      "target": "barbelin_f1_wp_276",
+      "target": "barbelin_f1_wp_274",
       "distance": 124.0,
       "edge_type": "hallway",
       "accessible": true,
@@ -18120,7 +17868,7 @@
     },
     {
       "source": "barbelin_f1_146",
-      "target": "barbelin_f1_wp_299",
+      "target": "barbelin_f1_wp_295",
       "distance": 13.59,
       "edge_type": "hallway",
       "accessible": true,
@@ -18128,8 +17876,8 @@
     },
     {
       "source": "barbelin_f2_211",
-      "target": "barbelin_f2_wp_309",
-      "distance": 115.13,
+      "target": "barbelin_f2_wp_302",
+      "distance": 25.19,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18137,7 +17885,7 @@
     {
       "source": "barbelin_f2_211A",
       "target": "barbelin_f2_hall_w",
-      "distance": 125.28,
+      "distance": 47.39,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18145,175 +17893,175 @@
     {
       "source": "barbelin_f2_211B",
       "target": "barbelin_f2_hall_w",
-      "distance": 144.63,
+      "distance": 55.13,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211C",
-      "target": "barbelin_f2_wp_309",
-      "distance": 140.27,
+      "target": "barbelin_f2_wp_302",
+      "distance": 50.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211D",
-      "target": "barbelin_f2_wp_310",
-      "distance": 145.75,
+      "target": "barbelin_f2_wp_303",
+      "distance": 55.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211E",
-      "target": "barbelin_f2_wp_353",
-      "distance": 135.63,
+      "target": "barbelin_f2_wp_304",
+      "distance": 58.54,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211F",
-      "target": "barbelin_f2_wp_353",
-      "distance": 90.08,
+      "target": "barbelin_f2_wp_306",
+      "distance": 34.42,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211G",
-      "target": "barbelin_f2_wp_353",
-      "distance": 93.01,
+      "target": "barbelin_f2_wp_307",
+      "distance": 56.31,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211H",
-      "target": "barbelin_f2_wp_353",
-      "distance": 76.78,
+      "target": "barbelin_f2_wp_308",
+      "distance": 51.11,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211J",
-      "target": "barbelin_f2_wp_353",
-      "distance": 69.66,
+      "target": "barbelin_f2_hall_c",
+      "distance": 51.14,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211K",
-      "target": "barbelin_f2_wp_353",
-      "distance": 50.88,
+      "target": "barbelin_f2_hall_c",
+      "distance": 32.09,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211L",
-      "target": "barbelin_f2_wp_353",
-      "distance": 33.77,
+      "target": "barbelin_f2_wp_309",
+      "distance": 9.52,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211M",
-      "target": "barbelin_f2_wp_353",
-      "distance": 29.1,
+      "target": "barbelin_f2_hall_c",
+      "distance": 13.12,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211N",
-      "target": "barbelin_f2_wp_353",
-      "distance": 43.16,
+      "target": "barbelin_f2_wp_308",
+      "distance": 12.85,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211P",
-      "target": "barbelin_f2_wp_353",
-      "distance": 48.96,
+      "target": "barbelin_f2_wp_307",
+      "distance": 14.22,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211Q",
-      "target": "barbelin_f2_wp_353",
-      "distance": 75.9,
+      "target": "barbelin_f2_wp_306",
+      "distance": 5.1,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211R",
-      "target": "barbelin_f2_wp_312",
-      "distance": 99.5,
+      "target": "barbelin_f2_wp_305",
+      "distance": 13.09,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211S",
-      "target": "barbelin_f2_wp_311",
-      "distance": 99.01,
+      "target": "barbelin_f2_wp_304",
+      "distance": 12.78,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211T",
-      "target": "barbelin_f2_wp_310",
-      "distance": 98.9,
+      "target": "barbelin_f2_wp_303",
+      "distance": 11.94,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_211U",
-      "target": "barbelin_f2_wp_309",
-      "distance": 98.74,
+      "target": "barbelin_f2_wp_302",
+      "distance": 10.56,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_220",
-      "target": "barbelin_f2_wp_337",
-      "distance": 23.36,
+      "target": "barbelin_f2_wp_325",
+      "distance": 98.05,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222",
-      "target": "barbelin_f2_wp_334",
-      "distance": 17.13,
+      "target": "barbelin_f2_wp_322",
+      "distance": 96.54,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222A",
-      "target": "barbelin_f2_wp_332",
-      "distance": 14.31,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 63.46,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222B",
-      "target": "barbelin_f2_wp_333",
-      "distance": 152.35,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 185.47,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18321,7 +18069,7 @@
     {
       "source": "barbelin_f2_222C",
       "target": "barbelin_f2_hall_sw",
-      "distance": 89.68,
+      "distance": 152.73,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18329,7 +18077,7 @@
     {
       "source": "barbelin_f2_222D",
       "target": "barbelin_f2_hall_sw",
-      "distance": 53.82,
+      "distance": 139.14,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18337,159 +18085,159 @@
     {
       "source": "barbelin_f2_222E",
       "target": "barbelin_f2_hall_sw",
-      "distance": 13.74,
+      "distance": 129.03,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222F",
-      "target": "barbelin_f2_wp_334",
-      "distance": 30.11,
+      "target": "barbelin_f2_wp_322",
+      "distance": 143.27,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222G",
-      "target": "barbelin_f2_hall_sw",
-      "distance": 38.83,
+      "target": "barbelin_f2_wp_322",
+      "distance": 159.34,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222H",
-      "target": "barbelin_f2_hall_sw",
-      "distance": 58.09,
+      "target": "barbelin_f2_wp_322",
+      "distance": 180.81,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222J",
-      "target": "barbelin_f2_hall_sw",
-      "distance": 77.55,
+      "target": "barbelin_f2_wp_322",
+      "distance": 200.88,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222K",
-      "target": "barbelin_f2_hall_sw",
-      "distance": 107.54,
+      "target": "barbelin_f2_wp_322",
+      "distance": 227.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222L",
-      "target": "barbelin_f2_hall_sw",
-      "distance": 123.16,
+      "target": "barbelin_f2_wp_323",
+      "distance": 232.77,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222M",
-      "target": "barbelin_f2_wp_334",
-      "distance": 133.26,
+      "target": "barbelin_f2_wp_325",
+      "distance": 230.44,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222N",
-      "target": "barbelin_f2_wp_336",
-      "distance": 115.9,
+      "target": "barbelin_f2_wp_325",
+      "distance": 199.84,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222P",
-      "target": "barbelin_f2_wp_336",
-      "distance": 95.21,
+      "target": "barbelin_f2_wp_325",
+      "distance": 178.04,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222Q",
-      "target": "barbelin_f2_wp_336",
-      "distance": 76.79,
+      "target": "barbelin_f2_wp_326",
+      "distance": 154.71,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222R",
-      "target": "barbelin_f2_wp_337",
-      "distance": 57.61,
+      "target": "barbelin_f2_wp_325",
+      "distance": 134.8,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222S",
-      "target": "barbelin_f2_wp_336",
-      "distance": 37.3,
+      "target": "barbelin_f2_wp_325",
+      "distance": 121.92,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_222T",
-      "target": "barbelin_f2_wp_335",
-      "distance": 12.45,
+      "target": "barbelin_f2_wp_323",
+      "distance": 103.28,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_224",
-      "target": "barbelin_f2_wp_333",
-      "distance": 44.24,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 99.37,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_225",
-      "target": "barbelin_f2_wp_339",
-      "distance": 31.44,
+      "target": "barbelin_f2_wp_326",
+      "distance": 29.12,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_226",
-      "target": "barbelin_f2_wp_330",
-      "distance": 33.13,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 39.48,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_226A",
-      "target": "barbelin_f2_wp_329",
-      "distance": 65.11,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 64.91,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_226B",
-      "target": "barbelin_f2_wp_330",
-      "distance": 79.25,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 85.79,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_226C",
-      "target": "barbelin_f2_wp_331",
-      "distance": 37.81,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 59.28,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18497,143 +18245,143 @@
     {
       "source": "barbelin_f2_227",
       "target": "barbelin_f2_hall_e",
-      "distance": 393.1,
+      "distance": 352.97,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_228",
-      "target": "barbelin_f2_wp_329",
-      "distance": 4.09,
+      "target": "barbelin_f2_hall_sw",
+      "distance": 3.07,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_230",
-      "target": "barbelin_f2_wp_328",
-      "distance": 35.22,
+      "target": "barbelin_f2_wp_320",
+      "distance": 35.54,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_230A",
-      "target": "barbelin_f2_wp_327",
-      "distance": 70.01,
+      "target": "barbelin_f2_wp_320",
+      "distance": 70.09,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_230B",
-      "target": "barbelin_f2_wp_328",
-      "distance": 66.04,
+      "target": "barbelin_f2_wp_321",
+      "distance": 66.0,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_230C",
-      "target": "barbelin_f2_wp_328",
-      "distance": 34.43,
+      "target": "barbelin_f2_wp_321",
+      "distance": 34.08,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_232",
-      "target": "barbelin_f2_wp_326",
-      "distance": 36.99,
+      "target": "barbelin_f2_wp_319",
+      "distance": 36.72,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_232A",
-      "target": "barbelin_f2_wp_326",
-      "distance": 79.49,
+      "target": "barbelin_f2_wp_319",
+      "distance": 79.36,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_234",
-      "target": "barbelin_f2_wp_326",
-      "distance": 42.93,
+      "target": "barbelin_f2_wp_319",
+      "distance": 43.09,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236",
-      "target": "barbelin_f2_wp_325",
-      "distance": 35.91,
+      "target": "barbelin_f2_wp_318",
+      "distance": 35.82,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236A",
-      "target": "barbelin_f2_wp_325",
-      "distance": 46.95,
+      "target": "barbelin_f2_wp_318",
+      "distance": 47.18,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236B",
-      "target": "barbelin_f2_wp_325",
-      "distance": 65.97,
+      "target": "barbelin_f2_wp_318",
+      "distance": 66.05,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_236C",
-      "target": "barbelin_f2_wp_325",
-      "distance": 78.03,
+      "target": "barbelin_f2_wp_318",
+      "distance": 77.88,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238",
-      "target": "barbelin_f2_wp_323",
-      "distance": 33.25,
+      "target": "barbelin_f2_wp_316",
+      "distance": 33.19,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238A",
-      "target": "barbelin_f2_wp_323",
-      "distance": 75.1,
+      "target": "barbelin_f2_wp_316",
+      "distance": 75.18,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238B",
-      "target": "barbelin_f2_wp_324",
-      "distance": 66.94,
+      "target": "barbelin_f2_wp_316",
+      "distance": 67.02,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_238C",
-      "target": "barbelin_f2_wp_324",
-      "distance": 34.84,
+      "target": "barbelin_f2_wp_317",
+      "distance": 34.92,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_240",
-      "target": "barbelin_f2_wp_322",
-      "distance": 33.46,
+      "target": "barbelin_f2_wp_315",
+      "distance": 33.41,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18672,7 +18420,7 @@
     },
     {
       "source": "barbelin_f2_244D",
-      "target": "barbelin_f2_wp_320",
+      "target": "barbelin_f2_wp_313",
       "distance": 114.34,
       "edge_type": "hallway",
       "accessible": true,
@@ -18680,15 +18428,15 @@
     },
     {
       "source": "barbelin_f2_244E",
-      "target": "barbelin_f2_wp_320",
-      "distance": 88.66,
+      "target": "barbelin_f2_wp_313",
+      "distance": 88.64,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "barbelin_f2_244F",
-      "target": "barbelin_f2_wp_320",
+      "target": "barbelin_f2_wp_313",
       "distance": 68.69,
       "edge_type": "hallway",
       "accessible": true,
@@ -18696,7 +18444,7 @@
     },
     {
       "source": "barbelin_f2_246",
-      "target": "barbelin_f2_wp_344",
+      "target": "barbelin_f2_wp_335",
       "distance": 11.77,
       "edge_type": "hallway",
       "accessible": true,
@@ -18704,7 +18452,7 @@
     },
     {
       "source": "barbelin_f2_247",
-      "target": "barbelin_f2_wp_346",
+      "target": "barbelin_f2_wp_337",
       "distance": 63.51,
       "edge_type": "hallway",
       "accessible": true,
@@ -18712,7 +18460,7 @@
     },
     {
       "source": "barbelin_f2_253",
-      "target": "barbelin_f2_wp_348",
+      "target": "barbelin_f2_wp_339",
       "distance": 17.37,
       "edge_type": "hallway",
       "accessible": true,
@@ -18720,7 +18468,7 @@
     },
     {
       "source": "barbelin_f2_255",
-      "target": "barbelin_f2_wp_348",
+      "target": "barbelin_f2_wp_339",
       "distance": 4.69,
       "edge_type": "hallway",
       "accessible": true,
@@ -18728,7 +18476,7 @@
     },
     {
       "source": "barbelin_f2_257",
-      "target": "barbelin_f2_wp_349",
+      "target": "barbelin_f2_wp_340",
       "distance": 11.72,
       "edge_type": "hallway",
       "accessible": true,
@@ -18736,7 +18484,7 @@
     },
     {
       "source": "barbelin_f2_259",
-      "target": "barbelin_f2_wp_349",
+      "target": "barbelin_f2_wp_340",
       "distance": 7.3,
       "edge_type": "hallway",
       "accessible": true,
@@ -18744,7 +18492,7 @@
     },
     {
       "source": "barbelin_f2_263",
-      "target": "barbelin_f2_wp_350",
+      "target": "barbelin_f2_wp_341",
       "distance": 18.13,
       "edge_type": "hallway",
       "accessible": true,
@@ -18752,7 +18500,7 @@
     },
     {
       "source": "barbelin_f2_264",
-      "target": "barbelin_f2_wp_347",
+      "target": "barbelin_f2_wp_338",
       "distance": 37.61,
       "edge_type": "hallway",
       "accessible": true,
@@ -18760,7 +18508,7 @@
     },
     {
       "source": "barbelin_f2_265",
-      "target": "barbelin_f2_wp_350",
+      "target": "barbelin_f2_wp_341",
       "distance": 60.4,
       "edge_type": "hallway",
       "accessible": true,
@@ -18801,7 +18549,7 @@
     {
       "source": "barbelin_f3_M347A",
       "target": "barbelin_f3_hall_c",
-      "distance": 184.95,
+      "distance": 265.74,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18809,7 +18557,7 @@
     {
       "source": "barbelin_f3_M347B",
       "target": "barbelin_f3_hall_c",
-      "distance": 208.06,
+      "distance": 287.75,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
@@ -18872,15 +18620,15 @@
     },
     {
       "source": "barbelin_f4_361",
-      "target": "barbelin_f4_hall_e",
-      "distance": 192.67,
+      "target": "barbelin_f4_hall_se",
+      "distance": 248.65,
       "edge_type": "hallway",
       "accessible": true,
       "is_active": true
     },
     {
       "source": "bellarmine_f0_G10",
-      "target": "bellarmine_f0_wp_403",
+      "target": "bellarmine_f0_wp_389",
       "distance": 108.05,
       "edge_type": "hallway",
       "accessible": true,
@@ -18888,7 +18636,7 @@
     },
     {
       "source": "bellarmine_f0_G14",
-      "target": "bellarmine_f0_wp_406",
+      "target": "bellarmine_f0_wp_392",
       "distance": 152.27,
       "edge_type": "hallway",
       "accessible": true,
@@ -18896,7 +18644,7 @@
     },
     {
       "source": "bellarmine_f0_G30",
-      "target": "bellarmine_f0_wp_414",
+      "target": "bellarmine_f0_wp_400",
       "distance": 111.36,
       "edge_type": "hallway",
       "accessible": true,
@@ -18904,7 +18652,7 @@
     },
     {
       "source": "bellarmine_f0_G50",
-      "target": "bellarmine_f0_wp_411",
+      "target": "bellarmine_f0_wp_397",
       "distance": 114.07,
       "edge_type": "hallway",
       "accessible": true,
@@ -18912,7 +18660,7 @@
     },
     {
       "source": "bellarmine_f0_G61",
-      "target": "bellarmine_f0_wp_401",
+      "target": "bellarmine_f0_wp_387",
       "distance": 126.4,
       "edge_type": "hallway",
       "accessible": true,
@@ -18920,7 +18668,7 @@
     },
     {
       "source": "bellarmine_f1_101C",
-      "target": "bellarmine_f1_wp_423",
+      "target": "bellarmine_f1_wp_409",
       "distance": 159.93,
       "edge_type": "hallway",
       "accessible": true,
@@ -18928,7 +18676,7 @@
     },
     {
       "source": "bellarmine_f1_102C",
-      "target": "bellarmine_f1_wp_426",
+      "target": "bellarmine_f1_wp_412",
       "distance": 159.37,
       "edge_type": "hallway",
       "accessible": true,
@@ -18936,7 +18684,7 @@
     },
     {
       "source": "bellarmine_f1_105A",
-      "target": "bellarmine_f1_wp_430",
+      "target": "bellarmine_f1_wp_416",
       "distance": 128.45,
       "edge_type": "hallway",
       "accessible": true,
@@ -18944,7 +18692,7 @@
     },
     {
       "source": "bellarmine_f1_105B",
-      "target": "bellarmine_f1_wp_432",
+      "target": "bellarmine_f1_wp_418",
       "distance": 128.49,
       "edge_type": "hallway",
       "accessible": true,
@@ -18952,7 +18700,7 @@
     },
     {
       "source": "bellarmine_f1_106A",
-      "target": "bellarmine_f1_wp_433",
+      "target": "bellarmine_f1_wp_419",
       "distance": 126.91,
       "edge_type": "hallway",
       "accessible": true,
@@ -18960,7 +18708,7 @@
     },
     {
       "source": "bellarmine_f1_107A",
-      "target": "bellarmine_f1_wp_435",
+      "target": "bellarmine_f1_wp_421",
       "distance": 126.19,
       "edge_type": "hallway",
       "accessible": true,
@@ -18968,7 +18716,7 @@
     },
     {
       "source": "bellarmine_f1_108A",
-      "target": "bellarmine_f1_wp_436",
+      "target": "bellarmine_f1_wp_422",
       "distance": 125.2,
       "edge_type": "hallway",
       "accessible": true,
@@ -18976,7 +18724,7 @@
     },
     {
       "source": "bellarmine_f1_109A",
-      "target": "bellarmine_f1_wp_437",
+      "target": "bellarmine_f1_wp_423",
       "distance": 125.34,
       "edge_type": "hallway",
       "accessible": true,
@@ -18984,7 +18732,7 @@
     },
     {
       "source": "bellarmine_f1_110A",
-      "target": "bellarmine_f1_wp_439",
+      "target": "bellarmine_f1_wp_425",
       "distance": 125.57,
       "edge_type": "hallway",
       "accessible": true,
@@ -18992,7 +18740,7 @@
     },
     {
       "source": "bellarmine_f1_111A",
-      "target": "bellarmine_f1_wp_441",
+      "target": "bellarmine_f1_wp_427",
       "distance": 124.96,
       "edge_type": "hallway",
       "accessible": true,
